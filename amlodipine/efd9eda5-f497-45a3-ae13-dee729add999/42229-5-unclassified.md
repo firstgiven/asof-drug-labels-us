@@ -101,4 +101,4 @@ Manufactured by: InvaGen Pharmaceuticals, Inc. (a subsidiary of Cipla Ltd.) Haup
 
 Manufactured for: Exelan Pharmaceuticals, Inc. Boca Raton, FL 33432
 
-Rev: 06/20
+Rev: 12/2026
