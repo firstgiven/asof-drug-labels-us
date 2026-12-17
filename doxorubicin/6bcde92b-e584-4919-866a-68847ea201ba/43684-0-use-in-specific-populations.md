@@ -7,7 +7,7 @@ Pregnancy Category D
 Risk Summary
 
 Doxorubicin hydrochloride can cause fetal harm when administered to a pregnant woman.
-Doxorubicin hydrochloride was teratogenic and embryotoxic in rats and rabbits at doses approximately 0.07 times (based on body surface area) the recommended human dose of 60 mg/m2.
+Doxorubicin hydrochloride was teratogenic and embryotoxic in rats and rabbits at doses approximately 0.07 times (based on body surface area) the recommended human dose of 60 mg/m 2.
 If this drug is used during pregnancy, or if the patient becomes pregnant while taking this drug, apprise the patient of the potential hazard to a fetus.
 
 Animal Data

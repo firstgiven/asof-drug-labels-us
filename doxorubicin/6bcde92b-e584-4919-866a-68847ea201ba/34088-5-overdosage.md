@@ -1,7 +1,7 @@
 # 10 OVERDOSAGE
 
 Few cases of overdose have been described.
-A 58-year-old man with acute lymphoblastic leukemia received 10-fold overdose of doxorubicin hydrochloride (300 mg/m2) in one day.
+A 58-year-old man with acute lymphoblastic leukemia received 10-fold overdose of doxorubicin hydrochloride (300 mg/m 2) in one day.
 He was treated with charcoal filtration, hemopoietic growth factor (G-CSF), proton pump inhibitor and antimicrobial prophylaxis.
 The patient suffered sinus tachycardia, grade 4 neutropenia and thrombocytopenia for 11 days, severe mucositis and sepsis.
 The patient recovered completely 26 days after the overdose.

@@ -4,14 +4,14 @@
 
 Adjuvant Breast Cancer
 
-The recommended dose of doxorubicin hydrochloride is 60 mg/m2 administered as an intravenous bolus on day 1 of each 21-day treatment cycle, in combination with cyclophosphamide, for a total of four cycles [see Clinical Studies (14)].
+The recommended dose of doxorubicin hydrochloride is 60 mg/m 2administered as an intravenous bolus on day 1 of each 21-day treatment cycle, in combination with cyclophosphamide, for a total of four cycles [see Clinical Studies (14)].
 
 Metastatic Disease, Leukemia, or Lymphoma
 
-- The recommended dose of doxorubicin hydrochloride when used as a single agent is 60 to 75 mg/m2 intravenously every 21 days.
-- The recommended dose of doxorubicin hydrochloride, when administered in combination with other chemotherapy drugs, is 40 to 75 mg/m2 intravenously every 21 to 28 days.
+- The recommended dose of doxorubicin hydrochloride when used as a single agent is 60 to 75 mg/m 2intravenously every 21 days.
+- The recommended dose of doxorubicin hydrochloride, when administered in combination with other chemotherapy drugs, is 40 to 75 mg/m 2intravenously every 21 to 28 days.
 - Consider use of the lower doxorubicin dose in the recommended dose range or longer intervals between cycles for heavily pretreated patients, elderly patients, or obese patients.
-- Cumulative doses above 550 mg/m2 are associated with an increased risk of cardiomyopathy [see Warnings and Precautions (5.1)].
+- Cumulative doses above 550 mg/m 2are associated with an increased risk of cardiomyopathy [see Warnings and Precautions (5.1)].
 
 ## 2.2 Dose Modifications
 
@@ -80,7 +80,8 @@ Avoid contact with alkaline solutions which can lead to hydrolysis of doxorubici
 
 ## 2.4 Procedures for Proper Handling and Disposal
 
-Handle and dispose of doxorubicin hydrochloride consistent with recommendations for the handling and disposal of hazardous drugs.1
+Handle and dispose of doxorubicin hydrochloride consistent with recommendations for the handling and disposal of hazardous drugs.
+1
 
 Treat accidental contact with the skin or eyes immediately by copious lavage with water, or soap and water, or sodium bicarbonate solution.
 Do not abrade the skin by using a scrub brush.

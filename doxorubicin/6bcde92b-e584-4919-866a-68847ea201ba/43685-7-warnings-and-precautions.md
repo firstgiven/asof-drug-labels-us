@@ -8,16 +8,16 @@ Doxorubicin hydrochloride can result in myocardial damage, including acute left 
 The risk of cardiomyopathy is generally proportional to the cumulative exposure.
 Include prior doses of other anthracyclines or anthracenediones in calculations of total cumulative dosage for doxorubicin hydrochloride.
 Cardiomyopathy may develop during treatment or up to several years after completion of treatment and can include decrease in LVEF and signs and symptoms of congestive heart failure (CHF).
-The probability of developing cardiomyopathy is estimated to be 1 to 2% at a total cumulative dose of 300 mg/m2 of doxorubicin hydrochloride, 3 to 5% at a dose of 400 mg/m2, 5 to 8% at a dose of 450 mg/m2, and 6 to 20% at a dose of 500 mg/m2, when doxorubicin hydrochloride is administered every 3 weeks.
+The probability of developing cardiomyopathy is estimated to be 1 to 2% at a total cumulative dose of 300 mg/m 2of doxorubicin hydrochloride, 3 to 5% at a dose of 400 mg/m 2, 5 to 8% at a dose of 450 mg/m 2, and 6 to 20% at a dose of 500 mg/m 2, when doxorubicin hydrochloride is administered every 3 weeks.
 There is an additive or potentially synergistic increase in the risk of cardiomyopathy in patients who have received radiotherapy to the mediastinum or concomitant therapy with other known cardiotoxic agents such as cyclophosphamide and trastuzumab.
 
 Pericarditis and myocarditis have also been reported during or following doxorubicin hydrochloride treatment.
 
 Assess left ventricular cardiac function (e.g., MUGA or echocardiogram) prior to initiation of doxorubicin hydrochloride, during treatment to detect acute changes, and after treatment to detect delayed cardiotoxicity.
-Increase the frequency of assessments as the cumulative dose exceeds 300 mg/m2.
+Increase the frequency of assessments as the cumulative dose exceeds 300 mg/m 2.
 Use the same method of assessment of LVEF at all time points [see Use in Specific Populations (8.4)].
 
-Consider the use of dexrazoxane to reduce the incidence and severity of cardiomyopathy due to doxorubicin hydrochloride administration in patients who have received a cumulative doxorubicin hydrochloride dose of 300 mg/m2 and who will continue to receive doxorubicin hydrochloride.
+Consider the use of dexrazoxane to reduce the incidence and severity of cardiomyopathy due to doxorubicin hydrochloride administration in patients who have received a cumulative doxorubicin hydrochloride dose of 300 mg/m 2and who will continue to receive doxorubicin hydrochloride.
 
 Arrhythmias
 

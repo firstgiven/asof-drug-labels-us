@@ -26,4 +26,4 @@ In a randomized trial in women with metastatic breast cancer, initiation of dexr
 ## 7.5 6-Mercaptopurine
 
 Doxorubicin hydrochloride may potentiate 6-mercaptopurine-induced hepatotoxicity.
-In 11 patients with refractory leukemia treated with 6-mercaptopurine (500 mg/m2 intravenously daily for 5 days per cycle every 2 to 3 weeks) and doxorubicin hydrochloride (50 mg/m2 intravenous once per cycle every 2 to 3 weeks) alone or with vincristine and prednisone, all developed hepatic dysfunction manifested by elevations of total serum bilirubin, alkaline phosphatase and aspartate aminotransferase.
+In 11 patients with refractory leukemia treated with 6-mercaptopurine (500 mg/m 2intravenously daily for 5 days per cycle every 2 to 3 weeks) and doxorubicin hydrochloride (50 mg/m 2intravenous once per cycle every 2 to 3 weeks) alone or with vincristine and prednisone, all developed hepatic dysfunction manifested by elevations of total serum bilirubin, alkaline phosphatase and aspartate aminotransferase.

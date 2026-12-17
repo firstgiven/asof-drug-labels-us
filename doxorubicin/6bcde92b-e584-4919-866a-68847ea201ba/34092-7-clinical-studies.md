@@ -13,10 +13,10 @@ Results of these analyses for both DFS and OS are provided in Table 2 and Figure
 Table 2.
 Summary of Randomized Trials Comparing Doxorubicin Hydrochloride-Containing Regimens Versus CMF in Meta-Analysis
 
-| Study (starting year) | Regimens | No. of Cycles | No. of Patients | Doxorubicin Hydrochloride-Containing Regimens vs. CMF HRa hazard ratio of less than 1 indicates that the treatment with doxorubicin hydrochloride-containing regimens is associated with lower risk of disease recurrences or death compared to the treatment with CMF. (95% CI) |  |
+| Study (starting year) | Regimens | No. of Cycles | No. of Patients | Doxorubicin Hydrochloride-Containing Regimens vs. CMF HR a hazard ratio of less than 1 indicates that the treatment with doxorubicin hydrochloride-containing regimens is associated with lower risk of disease recurrences or death compared to the treatment with CMF.(95% CI) |  |
 | --- | --- | --- | --- | --- | --- |
 | DFS | OS |  |  |  |  |
-| NSABP B-15 (1984) | AC | 4 | 1,562Includes pooled data from patients who received either AC alone for 4 cycles, or who were treated with AC for 4 cycles followed by 3 cycles of CMF. | 0.93 (0.82 to 1.06) | 0.97 (0.83 to 1.12) |
+| NSABP B-15 (1984) | AC | 4 | 1,562 Includes pooled data from patients who received either AC alone for 4 cycles, or who were treated with AC for 4 cycles followed by 3 cycles of CMF. | 0.93 (0.82 to 1.06) | 0.97 (0.83 to 1.12) |
 | CMF | 6 | 776 |  |  |  |
 | SECSG 2 (1976) | FAC | 6 | 260 | 0.86 (0.66 to 1.13) | 0.93 (0.69 to 1.26) |
 | CMF | 6 | 268 |  |  |  |
@@ -24,13 +24,13 @@ Summary of Randomized Trials Comparing Doxorubicin Hydrochloride-Containing Regi
 | CMF | 12 | 113 |  |  |  |
 | SE Sweden BCG A (1980) | AC | 6 | 21 | 0.59 (0.22 to 1.61) | 0.53 (0.21 to 1.37) |
 | CMF | 6 | 22 |  |  |  |
-| NSABC Israel Br0283 (1983) | AVbCMFPatients received alternating cycles of AVb and CMF. | 4 6 | 55 | 0.91 (0.53 to 1.57) | 0.88 (0.47 to 1.63) |
+| NSABC Israel Br0283 (1983) | AVbCMF Patients received alternating cycles of AVb and CMF. | 4 6 | 55 | 0.91 (0.53 to 1.57) | 0.88 (0.47 to 1.63) |
 | CMF | 6 | 50 |  |  |  |
 | Austrian BCSG 3 (1984) | CMFVA | 6 | 121 | 1.07 (0.73 to 1.55) | 0.93 (0.64 to 1.35) |
 | CMF | 8 | 124 |  |  |  |
 | Combined Studies | Doxorubicin Hydrochloride-Containing Regimens |  | 2,157 | 0.91 (0.82 to 1.01) | 0.91 (0.81 to 1.03) |
 | CMF |  | 1,353 |  |  |  |
-| Abbreviations: DFS = disease free survival; OS = overall survival; AC = doxorubicin hydrochloride, cyclophosphamide; AVbCMF = doxorubicin hydrochloride, vinblastine, cyclophosphamide, methotrexate, 5-fluorouracil; CMF = cyclophosphamide, methotrexate, 5-fluorouracil; CMFVA = cyclophosphamide, methotrexate, 5-fluorouracil, vincristine, doxorubicin hydrochloride; FAC = 5-fluorouracil, doxorubicin hydrochloride, cyclophosphamide; FACV = 5-fluorouracil, doxorubicin hydrochloride, cyclophosphamide, vincristine; HR = hazard ratio; CI = confidence interval |  |  |  |  |  |
+| Abbreviations:DFS = disease free survival; OS = overall survival; AC = doxorubicin hydrochloride, cyclophosphamide; AVbCMF = doxorubicin hydrochloride, vinblastine, cyclophosphamide, methotrexate, 5-fluorouracil; CMF = cyclophosphamide, methotrexate, 5-fluorouracil; CMFVA = cyclophosphamide, methotrexate, 5-fluorouracil, vincristine, doxorubicin hydrochloride; FAC = 5-fluorouracil, doxorubicin hydrochloride, cyclophosphamide; FACV = 5-fluorouracil, doxorubicin hydrochloride, cyclophosphamide, vincristine; HR = hazard ratio; CI = confidence interval |  |  |  |  |  |
 
 Figure 1.
 Meta-analysis of Disease-Free Survival Figure 2.

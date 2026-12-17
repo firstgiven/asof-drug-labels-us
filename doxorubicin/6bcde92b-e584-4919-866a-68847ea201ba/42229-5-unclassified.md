@@ -1,6 +1,6 @@
 # Patient Information
 
-DOXOrubicin (dok-suh-roo-buh-sin) Hydrochloride Injection, USP
+DOXOrubicin(dok-s uh- roo-b uh-sin) Hydrochloride Injection, USP
 
 for intravenous use
 
@@ -8,8 +8,7 @@ What is the most important information I should know about Doxorubicin?
 
 Doxorubicin may cause serious side effects including:
 
-- Heart failure.
-  Doxorubicin may cause heart muscle damage that may lead to heart failure, which is a condition in which the heart does not pump well.
+- Heart failure.Doxorubicin may cause heart muscle damage that may lead to heart failure, which is a condition in which the heart does not pump well.
   Heart failure is irreversible in some cases and can lead to death.
   Heart failure can happen during your treatment with doxorubicin or months to years after stopping treatment.
   Your risk of heart muscle damage increases with higher total amounts of doxorubicin hydrochloride that you receive in your lifetime.
@@ -28,16 +27,13 @@ Tell your doctor if you get any of these symptoms of heart failure during or aft
 
 Your doctor will do tests to check the strength of your heart muscle before, during, and after your treatment with doxorubicin.
 
-- Risk of new cancers.
-  You may have an increased risk of developing certain blood cancers called acute myelogenous leukemia (AML) or myelodysplastic syndrome (MDS) after treatment with doxorubicin.
+- Risk of new cancers.You may have an increased risk of developing certain blood cancers called acute myelogenous leukemia (AML) or myelodysplastic syndrome (MDS) after treatment with doxorubicin.
   Talk with your doctor about your risk of developing new cancers if you take doxorubicin.
 
-- Skin damage near the vein where doxorubicin is given (injection site reaction).
-  Doxorubicin can damage the skin if it leaks out of the vein.
+- Skin damage near the vein where doxorubicin is given (injection site reaction).Doxorubicin can damage the skin if it leaks out of the vein.
   Symptoms of infusion reaction include blisters and skin sores at injection site which may require skin grafts.
 
-- Decreased blood cell counts.
-  Doxorubicin can cause a decrease in neutrophils (a type of white blood cells important in fighting bacterial infections) and platelets (important for clotting and to control bleeding).
+- Decreased blood cell counts.Doxorubicin can cause a decrease in neutrophils (a type of white blood cells important in fighting bacterial infections) and platelets (important for clotting and to control bleeding).
   This may lead to a serious infection, the need for blood transfusions, treatment in a hospital and death.
   Your doctor will check your blood cell count during your treatment with doxorubicin and after you have stopped your treatment.
   Call your doctor right away if you get a fever (temperature of 100.4 F or greater) or chills with shivering.
@@ -75,7 +71,7 @@ Before you receive doxorubicin, tell your doctor if you:
   You and your doctor should decide if you will receive doxorubicin or breastfeed.
   You should not do both.
 
-Tell your doctor about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.
+Tell your doctor about all the medicines you take,including prescription and over-the-counter medicines, vitamins, and herbal supplements.
 Doxorubicin can interact with other medicines.
 Do not start any new medicine before you talk with the doctor that prescribed doxorubicin.
 
@@ -98,8 +94,7 @@ This could affect your ability to father a child and cause birth defects.
 Talk to your healthcare provider if this is a concern for you.
 Talk to your healthcare provider about family planning options that might be right for you.
 
-Irreversible amenorrhea or early menopause.
-Your periods (menstrual cycle) may completely stop when you receive doxorubicin.
+Irreversible amenorrhea or early menopause.Your periods (menstrual cycle) may completely stop when you receive doxorubicin.
 Your periods may or may not return following treatment.
 Talk to your healthcare provider about family planning options that might be right for you.
 
@@ -141,9 +136,9 @@ For more information, call 1-800-818-4555.
 
 What are the ingredients of Doxorubicin?
 
-Active ingredient: doxorubicin hydrochloride
+Active ingredient:doxorubicin hydrochloride
 
-Inactive ingredients: 0.9% sodium chloride, water for injection and hydrochloric acid.
+Inactive ingredients:0.9% sodium chloride, water for injection and hydrochloric acid.
 
 This Patient Information has been approved by the U.S. Food and Drug Administration.
 

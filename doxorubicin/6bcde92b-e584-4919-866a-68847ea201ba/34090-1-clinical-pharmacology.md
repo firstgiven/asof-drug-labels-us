@@ -10,14 +10,14 @@ The interaction of doxorubicin with topoisomerase II to form DNA-cleavable compl
 
 Pharmacokinetic studies conducted in patients with various types of tumors have shown that doxorubicin follows multiphasic disposition after intravenous injection.
 The distribution half-life is approximately 5 minutes, while the terminal half-life is 20 to 48 hours.
-In four patients, doxorubicin demonstrated dose-independent pharmacokinetics across a dose range of 30 to 70 mg/m2.
+In four patients, doxorubicin demonstrated dose-independent pharmacokinetics across a dose range of 30 to 70 mg/m 2.
 
 Distribution
 
-Steady-state distribution volume ranges from 809 to 1214 L/m2.
+Steady-state distribution volume ranges from 809 to 1214 L/m 2.
 Binding of doxorubicin and its major metabolite, doxorubicinol, to plasma proteins is about 75% and is independent of plasma concentration of doxorubicin up to 1.1 mcg/mL.
 
-Doxorubicin was measured in the milk of one lactating patient after therapy with 70 mg/m2 of doxorubicin hydrochloride given as a 15-minute intravenous infusion.
+Doxorubicin was measured in the milk of one lactating patient after therapy with 70 mg/m 2of doxorubicin hydrochloride given as a 15-minute intravenous infusion.
 The peak milk concentration at 24 hours after treatment was 4.4-fold greater than the corresponding plasma concentration.
 
 Doxorubicin was detectable in the milk up to 72 hours.
@@ -32,7 +32,7 @@ The relative exposure of doxorubicinol, i.e., the ratio between the AUC of doxor
 
 Excretion
 
-Plasma clearance is in the range 324 to 809 mL/min/m2 and is predominately by metabolism and biliary excretion.
+Plasma clearance is in the range 324 to 809 mL/min/m 2and is predominately by metabolism and biliary excretion.
 Approximately 40% of the dose appears in the bile in 5 days, while only 5 to 12% of the drug and its metabolites appear in the urine during the same time period.
 In urine, <3% of the dose was recovered as doxorubicinol over 7 days.
 
@@ -41,14 +41,14 @@ There was a significant reduction in clearance without any change in volume of d
 
 Pediatric patients
 
-Following administration of doses ranging from 10 to 75 mg/m2 of doxorubicin hydrochloride to 60 children and adolescents ranging from 2 months to 20 years of age, doxorubicin clearance averaged 1443 ± 114 mL/min/m2.
-Further analysis demonstrated that clearance in 52 children greater than 2 years of age (1540 mL/min/m2) was increased compared with adults.
-However, clearance in infants younger than 2 years of age (813 mL/min/m2) was decreased compared with older children and approached the range of clearance values determined in adults [see Use in Specific Populations (8.4)].
+Following administration of doses ranging from 10 to 75 mg/m 2of doxorubicin hydrochloride to 60 children and adolescents ranging from 2 months to 20 years of age, doxorubicin clearance averaged 1443 ± 114 mL/min/m 2.
+Further analysis demonstrated that clearance in 52 children greater than 2 years of age (1540 mL/min/m 2) was increased compared with adults.
+However, clearance in infants younger than 2 years of age (813 mL/min/m 2) was decreased compared with older children and approached the range of clearance values determined in adults [see Use in Specific Populations (8.4)].
 
 Patient Gender
 
 There is no recommended dose adjustment based on gender.
-A published clinical study involving 6 men and 21 women with no prior anthracycline therapy reported a significantly higher median doxorubicin clearance in men compared to women (1088 mL/min/m2 versus 433 mL/min/m2).
+A published clinical study involving 6 men and 21 women with no prior anthracycline therapy reported a significantly higher median doxorubicin clearance in men compared to women (1088 mL/min/m 2versus 433 mL/min/m 2).
 However, the terminal half-life of doxorubicin was longer in men compared to women (54 versus 35 hours).
 
 Patients with hepatic impairment
