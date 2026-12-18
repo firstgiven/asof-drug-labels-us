@@ -20,7 +20,7 @@ Cardiovascular: Congestive heart failure, palpitations, syncope, ventricular ext
 
 Nervous System: Abnormal dreams, amnesia, depression, gait abnormality, hallucinations, insomnia, nervousness, paresthesia, personality change, somnolence, tinnitus, tremor.
 
-Gastrointestinal: Anorexia, constipation, diarrhea, dry mouth, dysgeusia, dyspepsia, mild elevations of SGOT, SGPT, LDH, and alkaline phosphatase (see WARNINGS,Acute Hepatic Injury), thirst, vomiting, weight increase.
+Gastrointestinal: Anorexia, constipation, diarrhea, dry mouth, dysgeusia, dyspepsia, mild elevations of SGOT, SGPT, LDH, and alkaline phosphatase (see WARNINGS, Acute Hepatic Injury), thirst, vomiting, weight increase.
 
 Dermatological: Petechiae, photosensitivity, pruritus, urticaria.
 
