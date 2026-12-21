@@ -31,7 +31,7 @@ Table 1: Ocular Adverse Reactions and Ocular Signs/Symptoms Reported by 5 to 15%
 | Burning | 7 | 8 |
 | Increased pigmentation of the Iris | 7 | 0 |
 
-1. Less than 1% of the patients treated with latanoprost ophthalmic solution required discontinuation of therapy because of intolerance to conjunctival hyperemia.
+Less than 1% of the patients treated with latanoprost ophthalmic solution required discontinuation of therapy because of intolerance to conjunctival hyperemia.
 
 Table 2: Adverse Reactions That Were Reported in 1 to 5% of Patients Receiving Latanoprost
 

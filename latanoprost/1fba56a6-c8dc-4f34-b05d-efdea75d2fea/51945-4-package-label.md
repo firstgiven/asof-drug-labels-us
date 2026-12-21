@@ -16,6 +16,8 @@ Rx Only
 
 STERILE
 
-125 mcg/2.5 mL
+125 mcg/2.5 mL*
+
+One 2.5 mL Bottle
 
 SANDOZ
