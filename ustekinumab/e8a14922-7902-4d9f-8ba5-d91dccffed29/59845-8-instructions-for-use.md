@@ -5,9 +5,9 @@ Read this Instructions for Use before you start using PYZCHIVA.
 A healthcare provider should show you how to prepare and give an injection of PYZCHIVA the right way.
 If you cannot give the injection: • ask a healthcare provider to help you, or • ask someone who has been trained by a healthcare provider to give the injections.
 Do not try to inject PYZCHIVA until you have been shown how to inject PYZCHIVA by a healthcare provider.
-Important information You Need to Know Before Injecting PYZCHIVA:
+Important Information You Need to Know Before Injecting PYZCHIVA:
 
-- For subcutaneous use only (inject directly under the skin)
+- For subcutaneous use only (inject directly under the skin).
 - Before you start, check the carton to make sure that it is the right dose.
   You will have either 45 mg or 90 mg as prescribed by the healthcare provider.
   - If the dose is 45 mg, you will receive one 45 mg prefilled syringe.
@@ -38,7 +38,7 @@ Storing PYZCHIVA prefilled syringes
 - Record the date when the prefilled syringe is removed from the refrigerator on the carton in the space provided.
 - You may return the prefilled syringe to the refrigerator 1 time only for a maximum of 60 days, either during the 35-day period or at the end of the 35-day period.
 - Record the date when the prefilled syringe is returned to the refrigerator on the carton.
-- Throw away (discard) the prefilled syringe if not used within 35 days of room temperature storage and you did not return it to the refrigerator, or if it has been returned to the refrigerator and is not used within 60 days.
+- Throw away (discard) the prefilled syringe if it is not used within 35 days of room temperature storage and you did not return it to the refrigerator, or if it has been returned to the refrigerator and is not used within 60 days.
 
 Keep PYZCHIVA and all medicines out of the reach of children.
 Gather the supplies you will need to prepare and to give the injection.
@@ -63,7 +63,7 @@ Step 1: Preparing the injection
 - Wash your hands well with soap and warm water.
 - Hold the prefilled syringe with the covered needle pointing upward.
 
-Step 2: Prepare the injection site
+Step 2: Preparing the injection site
 
 - Choose an injection site around the stomach area (abdomen), buttocks, upper legs (thighs).
   If a caregiver is giving the injection, the outer area of the upper arms may also be used.
@@ -129,7 +129,7 @@ If you receive two 45 mg prefilled syringes for a 90 mg dose, you will need to g
 Repeat Steps 1 to 3 for the second injection using a new syringe.
 Choose a different site for the second injection.
 
-Step 4: Disposing of the syringes.
+Step 4: Disposing of the syringes
 
 - Put the syringe in an FDA-cleared sharps disposal container right away after use.
   Do not throw away (dispose of) syringes in your household trash.
@@ -151,7 +151,7 @@ Manufactured by: Samsung Bioepis Co., Ltd., 76, Songdogyoyuk-ro, Yeonsu-gu, Inch
 Manufactured for: Sandoz Inc. Princeton, NJ 08540
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.
-Revised: 11/2025
+Revised: 12/2026
 
 INSTRUCTIONS FOR USE PYZCHIVA® (Piz-chi-va) (ustekinumab-ttwe)
 
@@ -166,13 +166,15 @@ If you cannot give the injection:
 - ask someone who has been trained by a healthcare provider to give the injections.
 
 Do not try to inject PYZCHIVA until you have been shown how to inject PYZCHIVA by a healthcare provider.
-Important information You Need to Know Before Injecting PYZCHIVA:
+Important Information You Need to Know Before Injecting PYZCHIVA:
 
 - For subcutaneous use only (inject directly under the skin)
-- Before you start, check the carton to make sure that it is the right dose.
+- Before you start, check the carton to make sure that the number of vials and strength is correct.
   You will have either 45 mg or 90 mg as prescribed by the healthcare provider.
-  - If the dose is 45 mg or less you will receive one 45 mg vial.
-  - If the dose is 90 mg, you will receive two 45 mg vials and you will need to give two injections, one right after the other.
+  - If the dose is 45 mg or less, you will receive one 45 mg vial.
+  - If the dose is more than 45 mg, you will receive two 45 mg vials and you will need to give two injections, one right after the other.
+  - Make sure you know the proper amount (volume) to remove from the vial(s) and type of syringe(s) needed for dosing.
+    If you do not know the amount or type of syringe(s) needed, contact your healthcare provider for further instructions.
 
 - Check the expiration date on the vial and carton.
   If the expiration date has passed, do not use it.
@@ -185,7 +187,7 @@ Important information You Need to Know Before Injecting PYZCHIVA:
   Shaking the vial may damage the PYZCHIVA medicine.
   If the vial has been shaken, do not use it.
   Get a new vial.
-- Do not use a PYZCHIVA vial more than one time, even if there is medicine left in the vial.
+- Do not use a PYZCHIVA vial more than 1 time, even if there is medicine left in the vial.
   After the rubber stopper is punctured, PYZCHIVA can become contaminated by harmful bacteria which could cause an infection if re-used.
   Therefore, throw away any unused PYZCHIVA after you give the injection.
 - Safely throw away (dispose of) PYZCHIVA vials, needles, and syringes after use.
@@ -220,7 +222,7 @@ Step 1: Preparing the injection.
 - Choose a well-lit, clean, flat work surface.
 - Wash your hands well with soap and warm water.
 
-Step 2: Preparing your injection site • Choose an injection site around the stomach area (abdomen), buttocks, and upper legs (thighs). • If a caregiver is giving the injection, the outer area of the upper arms may also be used.
+Step 2: Preparing the injection site • Choose an injection site around the stomach area (abdomen), buttocks, and upper legs (thighs). • If a caregiver is giving the injection, the outer area of the upper arms may also be used.
 (See Figure B) • Use a different injection site for each injection.
 Do not give an injection in an area of the skin that is tender, bruised, red or hard. • Clean the skin with an antiseptic wipe where you plan to give the injection. • Do not touch this area again before giving the injection.
 Let the skin dry before injecting. • Do not fan or blow on the clean area.
@@ -229,7 +231,7 @@ Figure B
 
 *Areas in gray are recommended injection sites.
 
-Step 3: Preparing the vial.
+Step 3: Preparing the vial
 
 - Remove the cap from the top of the vial.
   Throw away the cap but do not remove the rubber stopper.
@@ -306,7 +308,7 @@ Figure J
   Do not rub the injection site.
   You may cover the injection site with a small adhesive bandage, if necessary.
 
-If the dose is 90 mg, you will receive two 45 mg vials and you will need to give a second injection right after the first.
+If the dose is more than 45 mg, you will receive two 45 mg vials and you will need to give a second injection right after the first.
 Repeat Steps 1 to 5 using a new syringe.
 Choose a different site for the second injection.
 
@@ -335,7 +337,7 @@ Manufactured by: Samsung Bioepis Co., Ltd., 76, Songdogyoyuk-ro, Yeonsu-gu, Inch
 Manufactured for: Sandoz Inc. Princeton, NJ 08540
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.
-Revised: 11/2025
+Revised: 12/2026
 
 INSTRUCTIONS FOR USE PYZCHIVA® (Piz-chi-va) AUTOINJECTOR (ustekinumab-ttwe) injection, for subcutaneous use
 

@@ -3,14 +3,14 @@
 ## 5.1 Infections
 
 Ustekinumab products may increase the risk of infections and reactivation of latent infections.
-Serious bacterial, mycobacterial, fungal, and viral infections were observed in patients receiving ustekinumab products [see Adverse Reactions (6.1, 6.3)].
+Serious bacterial, mycobacterial, fungal, and viral infections were observed in patients receiving ustekinumab products [see Adverse Reactions (6.1, 6.2)].
 
 Serious infections requiring hospitalization, or otherwise clinically significant infections, reported in clinical trials included the following:
 
 - Plaque Psoriasis: diverticulitis, cellulitis, pneumonia, appendicitis, cholecystitis, sepsis, osteomyelitis, viral infections, gastroenteritis and urinary tract infections.
 - Psoriatic arthritis: cholecystitis.
-- Crohn's disease: anal abscess, gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeria meningitis.
-- Ulcerative colitis: gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeriosis.
+- Crohn's disease in adults: anal abscess, gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeria meningitis.
+- Ulcerative colitis in adults: gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeriosis.
 
 Avoid initiating treatment with PYZCHIVA in patients with any clinically important active infection until the infection resolves or is adequately treated.
 Consider the risks and benefits of treatment prior to initiating use of PYZCHIVA in patients with a chronic infection or a history of recurrent infection.
@@ -38,7 +38,7 @@ Closely monitor patients receiving PYZCHIVA for signs and symptoms of active tub
 
 Ustekinumab products are immunosuppressants and may increase the risk of malignancy.
 Malignancies were reported among subjects who received ustekinumab in clinical trials [see Adverse Reactions (6.1)].
-In rodent models, inhibition of IL-12/IL-23p40 increased the risk of malignancy [see Nonclinical Toxicology (13)].
+In rodent models, inhibition of IL-12/IL-23p40 increased the risk of malignancy [see Nonclinical Toxicology (13.1)].
 
 The safety of ustekinumab products has not been evaluated in patients who have a history of malignancy or who have a known malignancy.
 There have been post-marketing reports of the rapid appearance of multiple cutaneous squamous cell carcinomas in patients receiving ustekinumab products who had pre-existing risk factors for developing non-melanoma skin cancer.
@@ -48,7 +48,7 @@ Closely follow patients greater than 60 years of age, those with a medical histo
 ## 5.5 Serious Hypersensitivity Reactions
 
 Serious hypersensitivity reactions, including anaphylaxis and angioedema, have been reported with ustekinumab products in clinical trials and postmarketing.
-Some serious hypersensitivity reactions have occurred during the first intravenous dose of ustekinumab products [see Adverse Reactions (6.1, 6.3)].
+Some serious hypersensitivity reactions have occurred during the first intravenous dose of ustekinumab products [see Adverse Reactions (6.1, 6.2)].
 
 If a severe or clinically significant hypersensitivity reaction occurs, discontinue PYZCHIVA immediately and initiate appropriate medical treatment [see Contraindications (4)].
 
@@ -78,4 +78,4 @@ Cases of interstitial pneumonia, eosinophilic pneumonia and cryptogenic organizi
 Clinical presentations included cough, dyspnea, and interstitial infiltrates following one to three doses.
 Serious outcomes have included respiratory failure and prolonged hospitalization.
 Patients improved with discontinuation of therapy and in certain cases administration of corticosteroids.
-If diagnosis is confirmed, discontinue PYZCHIVA and institute appropriate treatment [see Adverse Reactions (6.3)].
+If diagnosis is confirmed, discontinue PYZCHIVA and institute appropriate treatment [see Adverse Reactions (6.2)].

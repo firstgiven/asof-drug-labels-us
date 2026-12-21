@@ -8,7 +8,7 @@ Subcutaneous Adult Dosage Regimen
 - For patients weighing more than 100 kg, the recommended dosage is 90 mg initially and 4 weeks later, followed by 90 mg every 12 weeks.
 
 In subjects weighing more than 100 kg, 45 mg was also shown to be efficacious.
-However, 90 mg resulted in greater efficacy in these subjects [see Clinical Studies (14)].
+However, 90 mg resulted in greater efficacy in these subjects [see Clinical Studies (14.1)].
 
 Subcutaneous Pediatric Dosage Regimen
 
@@ -28,7 +28,7 @@ For pediatric patients weighing less than 60 kg, the administration volume for t
 
 Table 2: Injection Volumes of PYZCHIVA 45 mg/0.5 mL Vials for Pediatric Patients 6 Years of Age and Older with Plaque Psoriasis and Pediatric Patients 6 Years of Age and Older with Psoriatic Arthritis* Weighing Less Than 60 kg
 
-| Body Weight (kg) at the time of dosing | Dose (mg) | Volume of injection (mL) |
+| Body Weight (kg) at the Time of Dosing | Dose (mg) | Volume of Injection (mL) |
 | --- | --- | --- |
 | 15 | 11.3 | 0.12 |
 | 16 | 12 | 0.13 |
@@ -51,7 +51,7 @@ Table 2: Injection Volumes of PYZCHIVA 45 mg/0.5 mL Vials for Pediatric Patients
 | 33 | 24.8 | 0.27 |
 | 34 | 25.5 | 0.28 |
 | 35 | 26.3 | 0.29 |
-| 36 | 27 | 0.30 |
+| 36 | 27 | 0.3 |
 | 37 | 27.8 | 0.31 |
 | 38 | 28.5 | 0.32 |
 | 39 | 29.3 | 0.32 |
@@ -63,7 +63,7 @@ Table 2: Injection Volumes of PYZCHIVA 45 mg/0.5 mL Vials for Pediatric Patients
 | 45 | 33.8 | 0.37 |
 | 46 | 34.5 | 0.38 |
 | 47 | 35.3 | 0.39 |
-| 48 | 36 | 0.40 |
+| 48 | 36 | 0.4 |
 | 49 | 36.8 | 0.41 |
 | 50 | 37.5 | 0.42 |
 | 51 | 38.3 | 0.42 |
@@ -101,25 +101,43 @@ Table 3: Recommended Dose of PYZCHIVA for Subcutaneous Injection in Pediatric Pa
 
 * For pediatric patients weighing less than 60 kg, the administration volume for the recommended dose (0.75 mg/kg) is shown in Table 2; withdraw the appropriate volume from the vial.
 
-## 2.3 Recommended Dosage in Crohn's Disease and Ulcerative Colitis
+## 2.3 Recommended Adult Dosage in Crohn's Disease
 
 Intravenous Induction Adult Dosage Regimen
 
-A single intravenous infusion dose of PYZCHIVA using the weight-based dosage regimen specified in Table 4 [see Dosage and Administration (2.5)].
+The recommended induction dosage is a single intravenous infusion using the weight-based dosage regimen specified in Table 4 [see Dosage and Administration (2.6)].
 
-Table 4: Initial Intravenous Dosage of PYZCHIVA
+Table 4: Initial Intravenous Dose of PYZCHIVA in Adult Patients with Crohn's Disease
 
-| Body Weight of Patient at the time of dosing | Dose | Number of 130 mg/26 mL (5 mg/mL) PYZCHIVA vials |
-| --- | --- | --- |
-| 55 kg or less | 260 mg | 2 |
-| more than 55 kg to 85 kg | 390 mg | 3 |
-| more than 85 kg | 520 mg | 4 |
+| Body Weight of Patient at the Time of Dosing | Dose |
+| --- | --- |
+| 55 kg or less | 260 mg |
+| greater than 55 kg to 85 kg | 390 mg |
+| greater than 85 kg | 520 mg |
 
 Subcutaneous Maintenance Adult Dosage Regimen
 
 The recommended maintenance dosage is a subcutaneous 90 mg dose administered 8 weeks after the initial intravenous dose, then every 8 weeks thereafter.
 
-## 2.4 General Considerations for Administration
+## 2.4 Recommended Adult Dosage in Ulcerative Colitis
+
+Intravenous Induction Adult Dosage Regimen
+
+The recommended induction dosage is a single intravenous infusion using the weight-based dosage regimen specified in Table 5 [see Dosage and Administration (2.6)].
+
+Table 5: Initial Intravenous Dosage of PYZCHIVA in Adult Patients with Ulcerative Colitis
+
+| Body Weight of Patient at the Time of Dosing | Dose |
+| --- | --- |
+| 55 kg or less | 260 mg |
+| greater than 55 kg to 85 kg | 390 mg |
+| greater than 85 kg | 520 mg |
+
+Subcutaneous Maintenance Adult Dosage Regimen
+
+The recommended maintenance dosage is a subcutaneous 90 mg dose administered 8 weeks after the initial intravenous dose, then every 8 weeks thereafter.
+
+## 2.5 General Considerations for Administration
 
 - PYZCHIVA is intended for use under the guidance and supervision of a healthcare provider.
   PYZCHIVA should only be administered to patients who will be closely monitored and have regular follow-up visits with a healthcare provider.
@@ -134,35 +152,36 @@ The recommended maintenance dosage is a subcutaneous 90 mg dose administered 8 w
   Do not use PYZCHIVA if it is discolored or cloudy, or if other particulate matter is present.
   PYZCHIVA does not contain preservatives; therefore, discard any unused product remaining in the vial, syringe and/or PYZCHIVA AUTOINJECTOR.
 
-## 2.5 Preparation and Administration of PYZCHIVA 130 mg/26 mL (5 mg/mL) Vial for Intravenous Infusion (Crohn's Disease and Ulcerative Colitis)
+## 2.6 Preparation and Administration of PYZCHIVA 130 mg/26 mL (5 mg/mL) Vial for Intravenous Infusion (Crohn's Disease and Ulcerative Colitis)
 
 PYZCHIVA solution for intravenous infusion must be diluted, prepared and infused by a healthcare professional using aseptic technique.
 
-1. Calculate the dose and the number of PYZCHIVA vials needed based on patient weight (Table 4).
+1. Calculate the dose and the number of PYZCHIVA vials needed based on patient weight (see Table 4 and Table 5 above).
    Each 26 mL vial of PYZCHIVA contains 130 mg of ustekinumab-ttwe.
-2. Withdraw, and then discard a volume of the 0.9% Sodium Chloride Injection, USP from the 250 mL infusion bag equal to the volume of PYZCHIVA to be added (discard 26 mL sodium chloride for each vial of PYZCHIVA needed, for 2 vials- discard 52 mL, for 3 vials- discard 78 mL, 4 vials- discard 104 mL).
-   Alternatively, a 250 mL infusion bag containing 0.45% Sodium Chloride Injection, USP may be used.
-3. Withdraw 26 mL of PYZCHIVA from each vial needed and add it to the 250 mL infusion bag.
-   The final volume in the infusion bag should be 250 mL.
-   Gently mix.
-   Protect from light.
+2. Obtain the appropriate infusion solution (0.45% or 0.9% Sodium Chloride Injection, USP) in a 250 mL infusion bag.
+   Withdraw, and discard a volume of the infusion solution equal to the volume of PYZCHIVA to be added.
+3. Add the volume of PYZCHIVA solution equal to the calculated dose of PYZCHIVA to the infusion solution and gently mix.
 4. Visually inspect the diluted solution before infusion.
    Do not use if visibly opaque particles, discoloration or foreign particles are observed.
 5. Infuse the diluted solution over a period of at least one hour.
-   Once diluted in the infusion bag, the infusion should be completely administered within 36 hours at room temperature up to 30°C (86°F).
+   Once diluted, the infusion should be completely administered within the storage time (see Storage below).
 6. Use only an infusion set with an in-line, sterile, non-pyrogenic, low protein-binding filter (pore size 0.2 micrometer).
 7. Do not infuse PYZCHIVA concomitantly in the same intravenous line with other agents.
 8. PYZCHIVA does not contain preservatives.
-   Each vial is for one-time use in only one patient.
+   Each vial is for a one-time use in only one patient.
    Discard any remaining solution.
    Dispose any unused medicinal product in accordance with local requirements.
+9. Discard any unused portion of the infusion solution.
 
 Storage
 
+Do not freeze.
+Protect from light.
+
+Storage time at room temperature or refrigerated begins once the diluted solution has been prepared.
+
+250 mL infusion bag:
+
 - The diluted infusion solution may be kept at room temperature up to 30°C (86°F) for up to 36 hours including infusion period.
 - If necessary, the diluted infusion solution may be stored refrigerated at 2ºC to 8ºC (36ºF to 46ºF) for up to 15 days.
-  After removal from refrigeration, the diluted solution may be stored at room temperature at up to 30°C (86°F) for an additional 24 hours including infusion period.
-  Storage time at refrigerated or room temperature begins once the diluted solution has been prepared.
-  Do not freeze.
-  Protect from light.
-  Discard any unused portion of the infusion solution.
+  After removal from refrigeration, the diluted solution may be stored at room temperature at up to 30°C (86°F) for an additional 24 hours including the infusion period.
