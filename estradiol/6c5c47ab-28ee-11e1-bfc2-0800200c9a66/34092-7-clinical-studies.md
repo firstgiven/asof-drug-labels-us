@@ -82,20 +82,20 @@ Table 3: Relative Risk and Risk Difference Observed in the WHI Estrogen-Alone Tr
 Timing of the initiation of estrogen-alone therapy relative to the start of menopause may affect the overall risk benefit profile.
 The study results for women 50-59 years old in the WHI estrogen-alone trial are shown in Table 4.
 
-Table 4: Relative Risk and Risk Difference Observed Among Women 50-59 Years of Age in the WHI Estrogen Alone Trial at a Median of 7.2 Yearsa,b
+Table 4: Relative Risk and Risk Difference Observed Among Women 50-59 Years of Age in the WHI Estrogen – Alone Trial at a Median of 7.2 Yearsa,b
 
-| Event | Relative Ratio (95% CI)c | Risk Difference (CE vs placebo/10,000 WYs) |
+| Event | Relative Ratio (95% CI)c | Risk Difference (CE vs placebo/10,000 WYs)d |
 | --- | --- | --- |
 | CHD events Non-fatal MI CHD death | 0.60 (0.35-1.04) 0.55 (0.31-1.00) 0.80 (0.32-2.04) | -11 (17 vs 28) -11 (14 vs 25) -1 (7 vs 8) |
 | All Strokes | 0.99 (0.53-1.85) | -1 (16 vs 17) |
-| Deep vein thrombosisd | 1.66 (0.75-3.67) | 5 (13 vs 8) |
-| Pulmonary embolism | 1.53 (0.63-3.75) | 4 (10 vs 6) |
-| Invasive breast cancere | 0.82 (0.50-1.34) | -5 (24 vs 29) |
+| Deep vein thrombosise | 1.66 (0.75-3.67) | 5 (13 vs 8) |
+| Pulmonary embolism | 1.53 (0.63-3.75) | 3 (10 vs 6) |
+| Invasive breast cancerf | 0.82 (0.50-1.34) | -5 (24 vs 29) |
 | Colorectal cancer | 0.71 (0.30-1.67) | -3 (7 vs 10) |
 | Hip fracture | 5.01 (0.59-42.91) | 3 (1 vs 3) |
-| Vertebral fracturesd | 0.50 (0.17-1.47) | -4 (4 vs 8) |
-| Total fracturesd | 0.90 (0.72-1.11) | -16 (133 vs 149) |
-| Overall mortalityc,f | 0.70 (0.46-1.09) | -11 (29 vs 40) |
+| Vertebral fracturese | 0.50 (0.17-1.47) | -4 (4 vs 8) |
+| Total fracturese | 0.90 (0.72-1.11) | -16 (133 vs 149) |
+| Overall mortality | 0.70 (0.46-1.09) | -11 (29 vs 40) |
 | Global Indexg | 0.84 (0.66-1.07) | -19 (98 vs 117) |
 | a Adapted from 2013 WHI trial (CE n=1,639; placebo n=1,674). WHI publications can be viewed at www.nhlbi.nih.gov/whi. b Results are based on centrally adjudicated data. c In the WHI studies, hazard ratios were estimated using Cox proportional hazards models comparing treatment to placebo; however, they are described here as relative risks. Nominal confidence intervals unadjusted for multiple looks and multiple comparisons. d The integer representation of the risk difference may not be the numerical difference of the drug vs placebo risk due to calculations performed prior to rounding. e Not included in “global index.” f Includes metastatic and non-metastatic breast cancer with the exception of in situ cancer. g A subset of the events was combined in a “global index,” defined as the earliest occurrence of CHD events, invasive breast cancer, stroke, PE, colorectal cancer, hip fracture, or death due to other causes. |  |  |
 

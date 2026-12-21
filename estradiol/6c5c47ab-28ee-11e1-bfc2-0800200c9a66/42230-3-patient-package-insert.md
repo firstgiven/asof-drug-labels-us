@@ -51,7 +51,7 @@ Before you use MINIVELLE, tell your healthcare provider about all of your medica
 - have any unusual vaginal bleeding Vaginal bleeding after menopause may be a warning sign of cancer of the uterus (womb).
   Your healthcare provider should check any unusual vaginal bleeding to find out the cause.
 - have any other medical conditions that may become worse while you are using MINIVELLE Your healthcare provider may need to check you more carefully if you have certain conditions such as asthma (wheezing), diabetes, epilepsy (seizures), migraine, endometriosis, lupus, angioedema (swelling of the face and tongue), problems with your heart, liver, thyroid, kidneys, or have high calcium levels in your blood.
-- are going to have surgery or will be on bed rest Your healthcare provider will let you know if you need to stop using MINIVELLE.
+- are going to have surgery or will be on bed rest Your healthcare provider will let you know if you need to stop using MINIVELLE
 - are pregnant or think you may be pregnant.
   MINIVELLE is not for pregnant women.
 - are breast feeding The hormone in MINIVELLE can pass into your breast milk.
@@ -96,7 +96,7 @@ Serious, but less common side effects include:
 - breast cancer
 - cancer of the lining of the uterus (womb)
 - cancer of the ovary
-- dementia (for persons 65 years and older)
+- dementia (for persons age 65 years and older)
 - high or low blood calcium
 - gallbladder disease
 - visual abnormalities

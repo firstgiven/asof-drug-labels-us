@@ -36,10 +36,10 @@ Table 2: Mean (SD) Serum Pharmacokinetic Parameters of Baseline-Uncorrected Estr
 
 | Parameter | 0.1 mg/day | 0.05 mg/day | 0.025 mg/day |
 | --- | --- | --- | --- |
-| AUC 84 (pg·hr/mL) | 5875 (1857) | 3057 (980) | 1763 (600) |
-| AUC 120 (pg·hr/mL) | 6252 (1938) | 3320 (1038) | 1979 (648) |
-| C max (pg/mL) | 117 (39.3) | 56.6 (17.6) | 30.3 (11.1) |
-| T max (hr) a | 24.0 (8-60) | 24.0 (8-60) | 36.0 (8-84) |
+| AUC84 (pg·hr/mL) | 5875 (1857) | 3057 (980) | 1763 (600) |
+| AUC120 (pg·hr/mL) | 6252 (1938) | 3320 (1038) | 1979 (648) |
+| Cmax (pg/mL) | 117 (39.3) | 56.6 (17.6) | 30.3 (11.1) |
+| Tmax (hr) a | 24.0 (8-60) | 24.0 (8-60) | 36.0 (8-84) |
 | a Median (minimum-maximum) |  |  |  |
 
 Figure 1 illustrates the mean baseline-uncorrected estradiol serum concentrations of MINIVELLE at three different strengths.

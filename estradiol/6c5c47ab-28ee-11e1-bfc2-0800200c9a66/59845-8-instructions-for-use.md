@@ -72,6 +72,6 @@ This Patient Information and Instructions for Use have been approved by the U.S.
 
 Manufactured by: Noven Pharmaceuticals Inc. Miami, FL 33186
 
-Approved (0X/2026)
+Approved (10/2026)
 
 102455-7
