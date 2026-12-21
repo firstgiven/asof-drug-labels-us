@@ -72,6 +72,6 @@ Distributed by: Grove Pharmaceuticals Miami, FL 33186
 
 Approved 10/2026
 
-Vivelle® is a registered trademark of Sandoz Inc.
+VIVELLE is a trademark of Sandoz Inc.
 
 102631-4
