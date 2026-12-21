@@ -21,6 +21,8 @@ The improvement in walk distance was apparent after 4 weeks of treatment and was
 Figure 3.
 Change from Baseline in 6-Minute Walk Distance (meters) at Weeks 4, 8, and 12 in SUPER-1: Mean (95% Confidence Interval)
 
+\
+
 Figure 4 displays subgroup efficacy analyses in SUPER-1 for the change from baseline in 6-Minute Walk Distance at Week 12 including baseline walk distance, disease etiology, functional class, gender, age, and hemodynamic parameters.
 
 Figure 4.

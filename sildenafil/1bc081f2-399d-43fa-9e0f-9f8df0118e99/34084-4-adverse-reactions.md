@@ -18,7 +18,7 @@ The overall frequency of discontinuation in sildenafil citrate-treated patients 
 The overall frequency of discontinuation for placebo was 3%.
 
 Table 1.
-Most Common Adverse Reactions in Patients Treated with sildenafil tablets 20 mg, 40 mg, 80 mg and Placebo three times per day in SUPER-1 (More Frequent in sildenafil-Treated Patients than Placebo-Treated Patients)
+Most Common Adverse Reactions in Patients Treated with Sildenafil tablets 20 mg, 40 mg, 80 mg and Placebo Three Times Per Day in SUPER-1 (More Frequent in Sildenafil-Treated Patients than Placebo-Treated Patients)
 
 |  | Sildenafil tablets 20 mg (n = 69) | Sildenafil tablets 40 mg (n = 67) | Sildenafil tablets 80 mg (n = 71) | Placebo(n = 70) |
 | --- | --- | --- | --- | --- |
