@@ -12,9 +12,8 @@ Healthcare providers are encouraged to advise patients to register by contacting
 
 Risk Summary
 
-Neonates born to mothers using benzodiazepines late in pregnancy have been reported to experience symptoms of sedation and/or neonatal withdrawal [see Warnings and Precautions (5.10) and Clinical Considerations].
-Available data from published observational studies of pregnant women exposed to benzodiazepines do not support a clear association with benzodiazepines and major birth defects (see Data).
-There are risks to the mother and fetus associated with untreated epilepsy during pregnancy (see Clinical Considerations).
+Neonates born to mothers using benzodiazepines late in pregnancy have been reported to experience symptoms of sedation and/or neonatal withdrawal [see Warnings and Precautions (5.10)and Clinical Considerations].
+Available data from published observational studies of pregnant women exposed to benzodiazepines do not support a clear association with benzodiazepines and major birth defects (see Data).There are risks to the mother and fetus associated with untreated epilepsy during pregnancy (see Clinical Considerations).
 
 In animal studies, administration of diazepam during the organogenesis period of pregnancy resulted in increased incidences of fetal malformations at doses greater than those used clinically.
 Data for diazepam and other benzodiazepines suggest the possibility of increased neuronal cell death and long-term effects on neurobehavioral and immunological function based on findings in animals following prenatal or early postnatal exposure at clinically relevant doses (see Data).
@@ -48,7 +47,7 @@ In addition, recent case-control and cohort studies of benzodiazepine use during
 
 Animal Data
 
-Diazepam has been shown to cause malformations when administered orally to pregnant mice and hamsters during the period of organogenesis at doses of 100 mg/kg/day or greater, approximately 12 and 20 times the maximum recommended human dose (MRHD) based on mg/m2 body surface area, respectively.
+Diazepam has been shown to cause malformations when administered orally to pregnant mice and hamsters during the period of organogenesis at doses of 100 mg/kg/day or greater, approximately 12 and 20 times the maximum recommended human dose (MRHD) based on mg/m 2body surface area, respectively.
 Cleft palate and encephalopathy were the most common and consistently reported malformations produced at maternally toxic doses of diazepam.
 Rodent studies have indicated that prenatal exposure to diazepam doses similar to those used clinically can produce long-term changes in cellular immune responses, brain neurochemistry, and behavior.
 
@@ -59,8 +58,7 @@ The window of vulnerability to these changes in rats (postnatal days 0-14) inclu
 
 Risk Summary
 
-Diazepam and its active metabolite, N-methyldiazepam, are present in breastmilk.
-There are reports of sedation, poor feeding and poor weight gain in infants exposed to benzodiazepines through breast milk (see Clinical Considerations).
+Diazepam and its active metabolite, N-methyldiazepam, are present in breastmilk.There are reports of sedation, poor feeding and poor weight gain in infants exposed to benzodiazepines through breast milk (see Clinical Considerations).
 There are no data on the effects of diazepam and/or its active metabolite on milk production.
 The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for VALIUM and any potential adverse effects on the breastfed infant from VALIUM or from the underlying maternal condition.
 

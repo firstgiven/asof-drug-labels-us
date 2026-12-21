@@ -2,7 +2,7 @@
 
 ## 12.1 Mechanism of Action
 
-The mechanism of action of diazepam for the listed indications [see Indications and Usage (1)] is thought to involve potentiation of gamma aminobutyric acid (GABA), an inhibitory neurotransmitter, resulting from binding at the benzodiazepine site of the GABAA receptor.
+The mechanism of action of diazepam for the listed indications [see Indications and Usage (1)] is thought to involve potentiation of gamma aminobutyric acid (GABA), an inhibitory neurotransmitter, resulting from binding at the benzodiazepine site of the GABA Areceptor.
 
 ## 12.2 Pharmacodynamics
 
@@ -25,7 +25,7 @@ Effect of Food
 Absorption is delayed and decreased when administered with a moderate fat meal.
 In the presence of food, mean lag times are approximately 45 minutes as compared with 15 minutes when fasting.
 There is also an increase in the average time to achieve peak concentrations to about 2.5 hours in the presence of food as compared with 1.25 hours when fasting.
-This results in an average decrease in Cmax of 20% in addition to a 27% decrease in AUC (range 15% to 50%) when administered with food.
+This results in an average decrease in C maxof 20% in addition to a 27% decrease in AUC (range 15% to 50%) when administered with food.
 
 Distribution
 
@@ -105,8 +105,8 @@ Combined hormonal contraceptives appear to reduce the clearance and prolong elim
 
 Proton pump inhibitors such as omeprazole, esomeprazole, lansoprazole, pantoprazole may increase the diazepam AUC.
 
-The histamine H2-receptor antagonist cimetidine, an inhibitor of multiple CYP isozymes, including CYP3A4 and CYP2C19, reduces the clearance of diazepam and of desmethyl-diazepam and results in higher exposure and a prolonged elimination half-life of diazepam and its main metabolite [see Drug Interactions (7.3)].
-No such pharmacokinetic interaction was seen with the H2-receptor antagonists ranitidine and famotidine.
+The histamine H 2-receptor antagonist cimetidine, an inhibitor of multiple CYP isozymes, including CYP3A4 and CYP2C19, reduces the clearance of diazepam and of desmethyl-diazepam and results in higher exposure and a prolonged elimination half-life of diazepam and its main metabolite [see Drug Interactions (7.3)].
+No such pharmacokinetic interaction was seen with the H 2-receptor antagonists ranitidine and famotidine.
 
 Disulfiram inhibits the metabolism of diazepam and likely the further metabolism of diazepam's active metabolites.
 

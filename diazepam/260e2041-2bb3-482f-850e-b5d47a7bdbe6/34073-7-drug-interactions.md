@@ -20,10 +20,10 @@ Table 3 describes drug interactions where concomitant use of another drug affect
 
 Table 3: Concomitant Use of Other Drugs That Affect VALIUM
 
-| CYP3A4 or CYP2C19 InhibitorsSee www.fda.gov/CYPandTransporterInteractingDrugs for examples of CYP3A4 and CYP2C19 inhibitors and inducers. |  |
+| CYP3A4 or CYP2C19 Inhibitors |  |
 | --- | --- |
 | Prevention or Management | Based on tolerability, consider reducing the dosage of VALIUM during concomitant use with CYP3A4 or CYP2C19 inhibitors. Avoid food or drink containing grapefruit juice during treatment with VALIUM. |
 | Mechanism and Clinical Effect(s) | Concomitant use of CYP3A4 or CYP2C19 inhibitors with VALIUM increases the exposure of VALIUM and may lead to increased and prolonged sedation. |
-| CYP3A4 or CYP2C19 Inducers |  |
+| CYP3A4 or CYP2C19 InducersSee www.fda.gov/CYPandTransporterInteractingDrugs for examples of CYP3A4 and CYP2C19 inhibitors and inducers. |  |
 | Prevention or Management | Based on clinical response, consider increasing the dosage of VALIUM during concomitant use with CYP3A4 or CYP2C19 inducers. |
 | Mechanism and Clinical Effect(s) | Concomitant use of VALIUM with CYP3A4 or CYP2C19 inducers may decrease the exposure of VALIUM and lead to decreased efficacy. |

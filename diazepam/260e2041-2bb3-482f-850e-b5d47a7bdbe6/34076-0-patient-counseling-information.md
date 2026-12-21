@@ -58,3 +58,8 @@ Lactation
 Counsel patients that diazepam, the active ingredient in VALIUM, is excreted in breast milk.
 Instruct patients to inform their healthcare provider if they are breastfeeding or intend to breastfeed.
 Instruct breastfeeding patients who take VALIUM to monitor their infants for excessive sedation, poor feeding and poor weight gain, and to seek medical attention if they notice these signs [see Use in Specific Populations (8.2)].
+
+Distributed by: Waylis Therapeutics LLC Rahway, NJ 07065 248-313-9675
+
+©2026 Waylis Therapeutics LLC.
+All rights reserved.

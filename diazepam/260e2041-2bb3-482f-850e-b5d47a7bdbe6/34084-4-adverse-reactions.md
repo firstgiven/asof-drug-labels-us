@@ -22,9 +22,9 @@ The following adverse reactions have also been reported:
 
 Blood and lymphatic disorders: neutropenia
 
-Eye disorders: blurred vision, diplopia
+Eye disorders:blurred vision, diplopia
 
-Gastrointestinal disorders: changes in salivation, including dry mouth and hypersalivation, gastrointestinal disturbances, constipation, nausea
+Gastrointestinal disorders:changes in salivation, including dry mouth and hypersalivation, gastrointestinal disturbances, constipation, nausea
 
 Hepatobiliary disorders: jaundice
 
@@ -37,13 +37,13 @@ Nervous system disorders: vertigo, dizziness, dysarthria, tremor, headache
 
 Changes in EEG patterns, usually low-voltage fast activity, have been observed in patients during and after VALIUM therapy.
 
-Psychiatric disorders: disorientation, confusional state, decreased alertness, inappropriate behavior, emotional and mood disturbances, depression, acute hyperexcited states, hyperactivity, restlessness, stimulation, anxiety, nervousness, aggressiveness, agitation, anger, hostility, irritability, psychoses, delusions, hallucinations, insomnia, sleep disturbances, abnormal dreams, nightmares
+Psychiatric disorders:disorientation, confusional state, decreased alertness, inappropriate behavior, emotional and mood disturbances, depression, acute hyperexcited states, hyperactivity, restlessness, stimulation, anxiety, nervousness, aggressiveness, agitation, anger, hostility, irritability, psychoses, delusions, hallucinations, insomnia, sleep disturbances, abnormal dreams, nightmares
 
 Anterograde amnesia has been reported, with the risk increasing at higher dosages.
 Amnestic effects may be associated with inappropriate behavior.
 
-Skin and subcutaneous tissue disorders: skin reactions
+Skin and subcutaneous tissue disorders:skin reactions
 
-Urogenital disorders: incontinence, changes in libido, urinary retention
+Urogenital disorders:incontinence, changes in libido, urinary retention
 
-Vascular disorders: hypotension
+Vascular disorders:hypotension

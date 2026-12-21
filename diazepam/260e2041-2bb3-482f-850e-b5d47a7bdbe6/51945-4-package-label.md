@@ -2,7 +2,7 @@
 
 NDC 80725-004-01
 
-Valium® (diazepam) Tablets
+Valium ® (diazepam) Tablets
 
 CIV
 
@@ -12,7 +12,7 @@ PHARMACIST: DISPENSE THE ACCOMPANYING MEDICATION GUIDE TO EACH PATIENT.
 
 100 tablets
 
-Rx only
+R xonly
 
 Waylis THERAPEUTICS
 
@@ -22,7 +22,7 @@ Waylis THERAPEUTICS
 
 NDC 80725-005-01
 
-Valium® (diazepam) Tablets
+Valium ® (diazepam) Tablets
 
 CIV
 
@@ -32,7 +32,7 @@ PHARMACIST: DISPENSE THE ACCOMPANYING MEDICATION GUIDE TO EACH PATIENT.
 
 100 tablets
 
-Rx only
+R xonly
 
 Waylis THERAPEUTICS
 
@@ -42,7 +42,7 @@ Waylis THERAPEUTICS
 
 NDC 80725-006-01
 
-Valium® (diazepam) Tablets
+Valium ® (diazepam) Tablets
 
 CIV
 
@@ -52,7 +52,7 @@ PHARMACIST: DISPENSE THE ACCOMPANYING MEDICATION GUIDE TO EACH PATIENT.
 
 100 tablets
 
-Rx only
+R xonly
 
 Waylis THERAPEUTICS
 

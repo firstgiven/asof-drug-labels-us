@@ -8,8 +8,9 @@ Table 1: Recommended Dosage in Adults Less than 65 Years of Age
 
 | Indication | Recommended Oral Dosage |
 | --- | --- |
+| Treatment of anxiety disorders | 2 mg to 10 mg, two to four times daily |
 | Short-term treatment of anxiety symptoms | 2 mg to 10 mg, two to four times daily |
-| Treatment of acute alcohol withdrawal[see Indications and Usage (1) for the complete indication] | 10 mg, three to four times during the first 24 hours; after 24 hours reduce dosage to 5 mg, three to four times daily, as needed. The recommended dosage is intended for most patients. However, based on severity of symptoms, some patients may require higher dosages. In such cases, increase the dosage gradually, as needed and tolerated, to reduce the risk of adverse reactions. |
+| Treatment of acute alcohol withdrawal [see Indications and Usage (1) for the complete indication] | 10 mg, three to four times during the first 24 hours; after 24 hours reduce dosage to 5 mg, three to four times daily, as needed. The recommended dosage is intended for most patients. However, based on severity of symptoms, some patients may require higher dosages. In such cases, increase the dosage gradually, as needed and tolerated, to reduce the risk of adverse reactions. |
 | Adjunctive treatment of skeletal muscle spasm | 2 mg to 10 mg, three to four times daily |
 | Adjunctive treatment of seizure disorders | 2 mg to 10 mg, two to four times daily |
 

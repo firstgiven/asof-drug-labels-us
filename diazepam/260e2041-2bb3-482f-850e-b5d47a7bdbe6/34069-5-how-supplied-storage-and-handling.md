@@ -8,7 +8,7 @@ VALIUM are round, flat-faced scored tablets with a V-shaped perforation and beve
 | --- | --- | --- | --- |
 | 2 mg | white | 2 and VALIUM® on the outside edge and vertically scored on reverse side | NDC 80725-004-01 |
 | 5 mg | yellow | 5 and VALIUM® on the outside edge and vertically scored on reverse side | NDC 80725-005-01 |
-| 10 mg | blue | 10 and VALIUM® on the outside edge and vertically scored on reverse side | NDC 80725-006-01 |
+| 10 mg | blue | 10 and VALIUM ®on the outside edge and vertically scored on reverse side | NDC 80725-006-01 |
 
 Storage and Handling
 
