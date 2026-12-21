@@ -6,7 +6,7 @@ This information does not take the place of talking with your healthcare provide
 
 Important information:
 
-- •Follow your healthcare provider's instructions for the dose of voriconazole to take.
+- •Follow your healthcare provider’s instructions for the dose of voriconazole to take.
 - •Ask your healthcare provider or pharmacist if you are not sure how to take voriconazole.
 - •Voriconazole for oral suspension is a liquid form of voriconazole.
   Your pharmacist will mix (reconstitute) the medicine before it is dispensed to you.

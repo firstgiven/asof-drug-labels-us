@@ -30,13 +30,13 @@ Table 1: Recommended Dosing Regimen (Adults)
 | --- | --- | --- | --- |
 |  | Intravenous infusion | Intravenous infusion | Oral suspensionAdult patients who weigh less than 40 kg should receive half of the oral maintenance dose. |
 | Invasive AspergillosisIn a clinical study of IA, the median duration of intravenous voriconazole therapy was 10 days (range 2 to 85 days). The median duration of oral voriconazole therapy was 76 days (range 2 to 232 days) (14.1). | 6 mg/kg every 12 hours for the first 24 hours | 4 mg/kg every 12 hours | 5 mL every 12 hours |
-| Candidemia in nonneutropenic patients and other deep tissue Candida infections | 6 mg/kg every 12 hours for the first 24 hours | 3–4 mg/kg every 12 hoursIn clinical trials, patients with candidemia received 3 mg/kg intravenous infusion every 12 hours as primary therapy, while patients with other deep tissue Candida infections received 4 mg/kg every 12 hours as salvage therapy. Appropriate dose should be based on the severity and nature of the infection. | 5 mL every 12 hours |
+| Candidemia in nonneutropenic patients and other deep tissue Candida infections | 6 mg/kg every 12 hours for the first 24 hours | 3-4 mg/kg every 12 hoursIn clinical trials, patients with candidemia received 3 mg/kg intravenous infusion every 12 hours as primary therapy, while patients with other deep tissue Candida infections received 4 mg/kg every 12 hours as salvage therapy. Appropriate dose should be based on the severity and nature of the infection. | 5 mL every 12 hours |
 | Esophageal Candidiasis | Not EvaluatedNot evaluated in patients with EC. | Not Evaluated | 5 mL every 12 hours |
 | Scedosporiosis and Fusariosis | 6 mg/kg every 12 hours for the first 24 hours | 4 mg/kg every 12 hours | 5 mL every 12 hours |
 
 Method for Adjusting the Dosing Regimen in Adults
 
-- •If the patient's response is inadequate, the oral maintenance dose for Voriconazole oral suspension may be increased from 200 mg (or 5 mL) every 12 hours to 300 mg (or 7.5 mL) every 12 hours.
+- •If the patient’s response is inadequate, the oral maintenance dose for Voriconazole oral suspension may be increased from 200 mg (or 5 mL) every 12 hours to 300 mg (or 7.5 mL) every 12 hours.
 - •For adult patients weighing less than 40 kg, the oral maintenance dose for Voriconazole oral suspension may be increased from 100 mg (or 2.5 mL) every 12 hours to 150 mg (or 3.75 mL) every 12 hours.
 - •If the patient is unable to tolerate 300 mg (or 7.5 mL) orally every 12 hours, reduce the oral maintenance dose of Voriconazole oral suspension by 50 mg (or 1.25 mL) steps to a minimum of 200 mg (or 5 mL) every 12 hours for adult patients weighing more than 40 kg or to 100 mg (or 2.5 mL) every 12 hours for adult patients weighing less than 40 kg.
 
@@ -83,7 +83,7 @@ Adults
 
 The maintenance dose of voriconazole should be reduced in adult patients with mild to moderate hepatic impairment, Child-Pugh Class A and B. There are no PK data to allow for dosage adjustment recommendations in patients with severe hepatic impairment (Child-Pugh Class C).
 
-Duration of therapy should be based on the severity of the patient's underlying disease, recovery from immunosuppression, and clinical response.
+Duration of therapy should be based on the severity of the patient’s underlying disease, recovery from immunosuppression, and clinical response.
 
 Adult patients with baseline liver function tests (ALT, AST) of up to 5 times the upper limit of normal (ULN) were included in the clinical program.
 Dose adjustments are not necessary for adult patients with this degree of abnormal liver function, but continued monitoring of liver function tests for further elevations is recommended [see Warnings and Precautions (5.1)].

@@ -30,7 +30,7 @@ The adverse reactions which most often led to discontinuation of voriconazole th
 The data described in Table 3 reflect exposure to voriconazole in 1655 patients in nine therapeutic studies.
 This represents a heterogeneous population, including immunocompromised patients, e.g., patients with hematological malignancy or HIV and non-neutropenic patients.
 This subgroup does not include healthy subjects and patients treated in the compassionate use and non-therapeutic studies.
-This patient population was 62% male, had a mean age of 46 years (range 11–90, including 51 patients aged 12–18 years), and was 78% White and 10% Black.
+This patient population was 62% male, had a mean age of 46 years (range 11-90, including 51 patients aged 12-18 years), and was 78% White and 10% Black.
 Five hundred sixty one patients had a duration of voriconazole therapy of greater than 12 weeks, with 136 patients receiving voriconazole for over six months.
 Table 3 includes all adverse reactions which were reported at an incidence of ≥2% during voriconazole therapy in the all therapeutic studies population, studies 307/602 and 608 combined, or study 305, as well as events of concern which occurred at an incidence of <2%.
 
@@ -42,7 +42,7 @@ Study 305 evaluated the effects of oral voriconazole (200 patients) and oral flu
 The rate of discontinuation from voriconazole study medication in Study 305 due to adverse reactions was 7% (14/200 patients).
 Laboratory test abnormalities for these studies are discussed under Clinical Laboratory Values below.
 
-Table 3: Adverse Reactions Rate ≥ 2% on Voriconazole or Adverse Reactions of Concern in Therapeutic Studies Population, Studies 307/602–608 Combined, or Study 305.
+Table 3: Adverse Reactions Rate ≥ 2% on Voriconazole or Adverse Reactions of Concern in Therapeutic Studies Population, Studies 307/602-608 Combined, or Study 305.
 Possibly Related to Therapy or Causality UnknownStudy 307/602: IA; Study 608: candidemia; Study 305: EC
 
 |  | Therapeutic StudiesStudies 303, 304, 305, 307, 309, 602, 603, 604, 608 | Studies 307/602 and 608 (IV/ oral therapy) |  |  | Study 305 (oral therapy) |  |
@@ -180,7 +180,7 @@ Table 5: Protocol 307/602 – Primary Treatment of Invasive Aspergillosis Clinic
 | Potassium | <0.9× LLN | 30/181 (16.6) | 70/178 (39.3) |
 | n = number of patients with a clinically significant abnormality while on study therapy N = total number of patients with at least one observation of the given lab test while on study therapy AST = Aspartate aminotransferase ALT = Alanine aminotransferase ULN = upper limit of normal LLN = lower limit of normal |  |  |  |
 
-Table 6: Protocol 608 – Treatment of Candidemia Clinically Significant Laboratory Test Abnormalities
+Table 6: Protocol 608 ‬– Treatment of Candidemia Clinically Significant Laboratory Test Abnormalities
 
 |  | CriteriaWithout regard to baseline value | Voriconazole | Amphotericin B followed by Fluconazole |
 | --- | --- | --- | --- |
@@ -324,7 +324,7 @@ Eye disorders: prolonged visual adverse reactions, including optic neuritis and 
 
 Skin and Appendages: drug reaction with eosinophilia and systemic symptoms (DRESS) has been reported [see Warnings and Precautions (5.5) and Adverse Reactions (6.1)].
 
-Endocrine disorders: adrenal insufficiency, Cushing's syndrome (when voriconazole has been used concomitantly with corticosteroids) [see Warnings and Precautions (5.8)].
+Endocrine disorders: adrenal insufficiency, Cushing’s syndrome (when voriconazole has been used concomitantly with corticosteroids) [see Warnings and Precautions (5.8)].
 
 Pediatric Patients
 
