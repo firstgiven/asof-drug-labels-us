@@ -1,7 +1,5 @@
 # 16 HOW SUPPLIED/STORAGE AND HANDLING
 
-## How Supplied
-
 TIROSINT-SOL (levothyroxine sodium) oral solution is a clear, colorless to slightly yellow solution supplied in a 1 mL white, non-transparent, unit-dose ampule.
 The dosage strength is identified on the box and the pouch, and is associated with a distinct color.
 Each ampule bears a colored label with the dosage strength and the product name (TIROSINT-SOL) (Table 10).
@@ -13,10 +11,7 @@ TIROSINT-SOL Solution Strengths and Packaging Description
 | --- | --- | --- | --- |
 | 13 | Green | 71858-0105-5 | 71858-0105-4 |
 | 25 | Orange | 71858-0110-5 | 71858-0110-4 |
-| 37.5 | Dark Blue | 71858-0112-5 | 71858-0112-4 |
-| 44 | Red | 71858-0113-5 | 71858-0113-4 |
 | 50 | White | 71858-0115-5 | 71858-0115-4 |
-| 62.5 | Grey | 71858-0117-5 | 71858-0117-4 |
 | 75 | Purple | 71858-0120-5 | 71858-0120-4 |
 | 88 | Olive | 71858-0125-5 | 71858-0125-4 |
 | 100 | Yellow | 71858-0130-5 | 71858-0130-4 |
