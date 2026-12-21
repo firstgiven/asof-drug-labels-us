@@ -77,10 +77,10 @@ Reversible cases of azole-induced adrenal insufficiency have been reported in pa
 Adrenal insufficiency has been reported in patients receiving azoles with or without concomitant corticosteroids.
 In patients receiving azoles without corticosteroids adrenal insufficiency is related to direct inhibition of steroidogenesis by azoles.
 In patients taking corticosteroids, voriconazole associated CYP3A4 inhibition of their metabolism may lead to corticosteroid excess and adrenal suppression [see Drug Interactions (7) and Clinical Pharmacology (12.3)].
-Cushing's syndrome with and without subsequent adrenal insufficiency has also been reported in patients receiving VFEND concomitantly with corticosteroids.
+Cushing’s syndrome with and without subsequent adrenal insufficiency has also been reported in patients receiving VFEND concomitantly with corticosteroids.
 
 Patients receiving VFEND and corticosteroids (via all routes of administration) should be carefully monitored for adrenal dysfunction both during and after VFEND treatment.
-Patients should be instructed to seek immediate medical care if they develop signs and symptoms of Cushing's syndrome or adrenal insufficiency.
+Patients should be instructed to seek immediate medical care if they develop signs and symptoms of Cushing’s syndrome or adrenal insufficiency.
 
 ## 5.9 Embryo-Fetal Toxicity
 

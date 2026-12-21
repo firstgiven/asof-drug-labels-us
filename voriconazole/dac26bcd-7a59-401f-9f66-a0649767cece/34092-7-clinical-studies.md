@@ -17,11 +17,11 @@ Diagnosis of definite or probable IA was made according to criteria modified fro
 
 Voriconazole was administered intravenously with a loading dose of 6 mg/kg every 12 hours for the first 24 hours followed by a maintenance dose of 4 mg/kg every 12 hours for a minimum of 7 days.
 Therapy could then be switched to the oral formulation at a dose of 200 mg every 12 hours.
-Median duration of IV voriconazole therapy was 10 days (range 2–85 days).
-After IV voriconazole therapy, the median duration of PO voriconazole therapy was 76 days (range 2–232 days).
+Median duration of IV voriconazole therapy was 10 days (range 2-85 days).
+After IV voriconazole therapy, the median duration of PO voriconazole therapy was 76 days (range 2-232 days).
 
-Patients in the comparator group received conventional amphotericin B as a slow infusion at a daily dose of 1.0–1.5 mg/kg/day.
-Median duration of IV amphotericin therapy was 12 days (range 1–85 days).
+Patients in the comparator group received conventional amphotericin B as a slow infusion at a daily dose of 1.0-1.5 mg/kg/day.
+Median duration of IV amphotericin therapy was 12 days (range 1-85 days).
 Treatment was then continued with OLAT, including itraconazole and lipid amphotericin B formulations.
 Although initial therapy with conventional amphotericin B was to be continued for at least two weeks, actual duration of therapy was at the discretion of the investigator.
 Patients who discontinued initial randomized therapy due to toxicity or lack of efficacy were eligible to continue in the study with OLAT treatment.
@@ -175,7 +175,7 @@ Population
 
 | Parameter | Global Response at Week 6 |  |  |
 | --- | --- | --- | --- |
-| Ages 2–<12 years N=5 | Ages 12–<18 years N=9 | Overall N=14 |  |
+| Ages 2-<12 years N=5 | Ages 12-<18 years N=9 | Overall N=14 |  |
 | Number of successes, n (%) | 2 (40%) | 7 (78%) | 9 (64%) |
 
 The second study enrolled 22 patients with invasive candidiasis including candidemia (ICC) and EC requiring either primary or salvage therapy.
@@ -197,10 +197,10 @@ Of the 17 patients included in the MITT analyses, 9 were 2 to less than 12 years
 For ICC and EC, a successful global response was defined as clinical cure or improvement with microbiological eradication or presumed eradication.
 The overall rate of successful global response at EOT in the MITT population is presented in Table 19 below.
 
-Table 19: Global ResponseGlobal response was determined based on the investigator's assessment of clinical and microbiological response in the Modified Intent-to-Treat (MITT) analysis population at end of treatment.
+Table 19: Global ResponseGlobal response was determined based on the investigator’s assessment of clinical and microbiological response in the Modified Intent-to-Treat (MITT) analysis population at end of treatment.
 Subjects with missing data or whose response was deemed indeterminate were considered failures. at the End of Treatment in the Treatment of Invasive Candidiasis with Candidemia and Esophageal Candidiasis Modified Intent-to-Treat (MITT) PopulationThe MITT population was defined as all subjects who received at least 1 dose of study drug and who had microbiologically confirmed invasive candidiasis with candidemia (ICC) and EC, or subjects with EC who had at least confirmation of oropharyngeal candidiasis without confirmation on esophagoscopy.
 
-| Ages 2–<12 N=2 | Ages 12–<18 N=8 | Overall N=10 | Overall N=7 |  |
+| Ages 2-<12 N=2 | Ages 12-<18 N=8 | Overall N=10 | Overall N=7 |  |
 | --- | --- | --- | --- | --- |
 | Parameter | Global Response at End of Treatment |  |  |  |
 | EC N=10 |  |  | ICCAll subjects with ICC were aged 2 to less than 12. N=7 |  |

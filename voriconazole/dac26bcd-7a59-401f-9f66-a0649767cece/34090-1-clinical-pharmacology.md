@@ -50,7 +50,7 @@ Absorption
 The pharmacokinetic properties of voriconazole are similar following administration by the intravenous and oral routes.
 Based on a population pharmacokinetic analysis of pooled data in healthy subjects (N=207), the oral bioavailability of voriconazole is estimated to be 96% (CV 13%).
 
-Maximum plasma concentrations (Cmax) are achieved 1–2 hours after dosing.
+Maximum plasma concentrations (Cmax) are achieved 1-2 hours after dosing.
 When multiple doses of voriconazole are administered with high-fat meals, the mean Cmax and AUCτ are reduced by 34% and 24%, respectively when administered as a tablet and by 58% and 37% respectively when administered as the oral suspension [see Dosage and Administration (2)].
 
 In healthy subjects, the absorption of voriconazole is not affected by coadministration of oral ranitidine, cimetidine, or omeprazole, drugs that are known to increase gastric pH.
@@ -58,7 +58,7 @@ In healthy subjects, the absorption of voriconazole is not affected by coadminis
 Distribution
 
 The volume of distribution at steady state for voriconazole is estimated to be 4.6 L/kg, suggesting extensive distribution into tissues.
-Plasma protein binding is estimated to be 58% and was shown to be independent of plasma concentrations achieved following single and multiple oral doses of 200 mg or 300 mg (approximate range: 0.9–15 µg/mL).
+Plasma protein binding is estimated to be 58% and was shown to be independent of plasma concentrations achieved following single and multiple oral doses of 200 mg or 300 mg (approximate range: 0.9-15 µg/mL).
 Varying degrees of hepatic and renal impairment do not affect the protein binding of voriconazole.
 
 Elimination
@@ -166,9 +166,9 @@ High-dose ritonavir (400 mg every 12 hours for 9 days) decreased the steady stat
 Low-dose ritonavir (100 mg every 12 hours for 9 days) decreased the steady state Cmax and AUCτ of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) by an average of 24% and 39%, respectively, in healthy subjects.
 Although repeat oral administration of voriconazole did not have a significant effect on steady state Cmax and AUCτ of high-dose ritonavir in healthy subjects, steady state Cmax and AUCτ of low-dose ritonavir decreased slightly by 24% and 14% respectively, when administered concomitantly with oral voriconazole in healthy subjects [see Contraindications (4)].
 
-St. John's Wort (CYP450 inducer; P-gp inducer)–In an independent published study in healthy volunteers who were given multiple oral doses of St. John's Wort (300 mg LI 160 extract three times daily for 15 days) followed by a single 400 mg oral dose of voriconazole, a 59% decrease in mean voriconazole AUC0–∞ was observed.
-In contrast, coadministration of single oral doses of St. John's Wort and voriconazole had no appreciable effect on voriconazole AUC0–∞.
-Long-term use of St. John's Wort could lead to reduced voriconazole exposure [see Contraindications (4)].
+St. John’s Wort (CYP450 inducer; P-gp inducer)–In an independent published study in healthy volunteers who were given multiple oral doses of St. John’s Wort (300 mg LI 160 extract three times daily for 15 days) followed by a single 400 mg oral dose of voriconazole, a 59% decrease in mean voriconazole AUC0–∞ was observed.
+In contrast, coadministration of single oral doses of St. John’s Wort and voriconazole had no appreciable effect on voriconazole AUC0–∞.
+Long-term use of St. John’s Wort could lead to reduced voriconazole exposure [see Contraindications (4)].
 
 Significant drug interactions that may require voriconazole dosage adjustment, or frequent monitoring of voriconazole-related adverse reactions/toxicity:
 
@@ -243,7 +243,7 @@ Efavirenz, a non-nucleoside reverse transcriptase inhibitor (CYP450 inducer; CYP
 Steady state efavirenz (400 mg PO every 24 hours) decreased the steady state Cmax and AUCτ of voriconazole (400 mg PO every 12 hours for 1 day, then 200 mg PO every 12 hours for 8 days) by an average of 61% and 77%, respectively, in healthy male subjects.
 Voriconazole at steady state (400 mg PO every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) increased the steady state Cmax and AUCτ of efavirenz (400 mg PO every 24 hours for 9 days) by an average of 38% and 44%, respectively, in healthy subjects.
 
-The pharmacokinetics of adjusted doses of voriconazole and efavirenz were studied in healthy male subjects following administration of voriconazole (400 mg PO every 12 hours on Days 2 to 7) with efavirenz (300 mg PO every 24 hours on Days 1–7), relative to steady state administration of voriconazole (400 mg for 1 day, then 200 mg PO every 12 hours for 2 days) or efavirenz (600 mg every 24 hours for 9 days).
+The pharmacokinetics of adjusted doses of voriconazole and efavirenz were studied in healthy male subjects following administration of voriconazole (400 mg PO every 12 hours on Days 2 to 7) with efavirenz (300 mg PO every 24 hours on Days 1-7), relative to steady state administration of voriconazole (400 mg for 1 day, then 200 mg PO every 12 hours for 2 days) or efavirenz (600 mg every 24 hours for 9 days).
 Coadministration of voriconazole 400 mg every 12 hours with efavirenz 300 mg every 24 hours, decreased voriconazole AUCτ by 7% (90% CI: -23%, 13%) and increased Cmax by 23% (90% CI: -1%, 53%); efavirenz AUCτ was increased by 17% (90% CI: 6%, 29%) and Cmax was equivalent [see Dosage and Administration (2.7), Contraindications (4), and Drug Interactions (7)].
 
 Phenytoin (CYP2C9 substrate and potent CYP450 inducer)–Repeat dose administration of phenytoin (300 mg once daily) decreased the steady state Cmax and AUCτ of orally administered voriconazole (200 mg every 12 hours × 14 days) by an average of 50% and 70%, respectively, in healthy subjects.
