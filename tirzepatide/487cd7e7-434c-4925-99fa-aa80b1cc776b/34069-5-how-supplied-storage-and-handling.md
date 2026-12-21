@@ -4,7 +4,7 @@
 
 ZEPBOUND (tirzepatide) is a clear, colorless to slightly yellow solution available in cartons containing 4 pre-filled single-dose pens, 1 single-dose vial, 4 single-dose vials, 1 multi-dose vial, or 1 single-patient-use KwikPen as follows:
 
-| Single-Dose Vial and Prefilled Pen |  |  |  |
+| Single-Dose Vial and Pre-filled Pen |  |  |  |
 | --- | --- | --- | --- |
 | Strength | 4 pack Single-dose Pen NDC | 1 pack Single-dose Vial NDC | 4 pack Single-dose Vial NDC |
 | 2.5 mg/0.5 mL | 0002-2506-80 | 0002-0152-01 | 0002-0152-04 |

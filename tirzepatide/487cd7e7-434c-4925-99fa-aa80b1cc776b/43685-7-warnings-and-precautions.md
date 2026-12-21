@@ -17,7 +17,7 @@ Patients with thyroid nodules noted on physical examination or neck imaging shou
 ## 5.2 Severe Gastrointestinal Adverse Reactions
 
 Use of ZEPBOUND has been associated with gastrointestinal adverse reactions, sometimes severe [see Adverse Reactions (6)].
-In a pool of two ZEPBOUND clinical trials for weight reduction (Studies 1 and 2), severe gastrointestinal adverse reactions were reported more frequently among patients receiving ZEPBOUND (5 mg 1.7%, 10 mg 2.5%, 15 mg 3.1%) than placebo (1%).
+In a pool of two ZEPBOUND clinical trials for weight reduction (Trials 1 and 2), severe gastrointestinal adverse reactions were reported more frequently among patients receiving ZEPBOUND (5 mg 1.7%, 10 mg 2.5%, 15 mg 3.1%) than placebo (1%).
 Similar rates of severe gastrointestinal adverse reactions were observed in ZEPBOUND clinical trials for weight reduction and in ZEPBOUND clinical trials for OSA.
 Severe gastrointestinal adverse reactions have also been reported postmarketing with GLP-1 receptor agonists.
 
@@ -33,7 +33,7 @@ Monitor renal function in patients reporting adverse reactions to ZEPBOUND that 
 
 Treatment with ZEPBOUND and GLP-1 receptor agonists is associated with an increased occurrence of acute gallbladder disease.
 
-In a pool of two ZEPBOUND clinical trials for weight reduction (Studies 1 and 2), cholelithiasis was reported in 1.1% of ZEPBOUND-treated patients and 1% of placebo-treated patients, cholecystitis was reported in 0.7% of ZEPBOUND-treated patients and 0.2% of placebo-treated patients, and cholecystectomy was reported in 0.2% of ZEPBOUND-treated patients and no placebo-treated patients.
+In a pool of two ZEPBOUND clinical trials for weight reduction (Trials 1 and 2), cholelithiasis was reported in 1.1% of ZEPBOUND-treated patients and 1% of placebo-treated patients, cholecystitis was reported in 0.7% of ZEPBOUND-treated patients and 0.2% of placebo-treated patients, and cholecystectomy was reported in 0.2% of ZEPBOUND-treated patients and no placebo-treated patients.
 Acute gallbladder events were associated with weight reduction.
 Similar rates of cholelithiasis were reported in ZEPBOUND clinical trials for weight reduction and in ZEPBOUND trials for OSA.
 If cholecystitis is suspected, gallbladder diagnostic studies and appropriate clinical follow-up are indicated.
@@ -48,7 +48,7 @@ If pancreatitis is suspected, discontinue ZEPBOUND and initiate appropriate mana
 ## 5.6 Hypersensitivity Reactions
 
 There have been postmarketing reports of serious hypersensitivity reactions (e.g., anaphylaxis, angioedema) in patients treated with tirzepatide.
-In a pool of two ZEPBOUND clinical studies for weight reduction (Studies 1 and 2), 0.1% of ZEPBOUND-treated patients had severe hypersensitivity reactions compared to no placebo-treated patients.
+In a pool of two ZEPBOUND clinical trials for weight reduction (Trials 1 and 2), 0.1% of ZEPBOUND-treated patients had severe hypersensitivity reactions compared to no placebo-treated patients.
 Similar rates of severe hypersensitivity reactions were observed in ZEPBOUND clinical trials for weight reduction and in ZEPBOUND trials for OSA.
 If hypersensitivity reactions occur, advise patients to promptly seek medical attention and discontinue use of ZEPBOUND.
 Do not use in patients with a previous serious hypersensitivity reaction to tirzepatide or any of the excipients in ZEPBOUND [see Contraindications (4) and Adverse Reactions (6.2)].
@@ -60,7 +60,7 @@ Use caution in patients with a history of angioedema or anaphylaxis with a GLP-1
 
 ZEPBOUND lowers blood glucose and can cause hypoglycemia.
 
-In a trial of patients with type 2 diabetes mellitus and BMI ≥27 kg/m2 (Study 2), hypoglycemia (plasma glucose <54 mg/dL) was reported in 4.2% of ZEPBOUND-treated patients versus 1.3% of placebo-treated patients.
+In a trial of patients with type 2 diabetes mellitus and BMI ≥27 kg/m2 (Trial 2), hypoglycemia (plasma glucose <54 mg/dL) was reported in 4.2% of ZEPBOUND-treated patients versus 1.3% of placebo-treated patients.
 In this trial, patients taking ZEPBOUND in combination with an insulin secretagogue (e.g., sulfonylurea) had increased risk of hypoglycemia (10.3%) compared to ZEPBOUND-treated patients not taking a sulfonylurea (2.1%).
 There is also increased risk of hypoglycemia in patients treated with tirzepatide in combination with insulin [see Drug Interactions (7.1)].
 

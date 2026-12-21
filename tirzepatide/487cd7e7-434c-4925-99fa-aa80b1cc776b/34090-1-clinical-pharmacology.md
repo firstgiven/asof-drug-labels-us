@@ -65,7 +65,7 @@ Patients with Renal Impairment
 
 Renal impairment does not impact the pharmacokinetics of tirzepatide.
 The pharmacokinetics of tirzepatide after a single 5 mg dose were evaluated in patients with different degrees of renal impairment (mild, moderate, severe, ESRD) compared with subjects with normal renal function.
-Data from clinical studies have also shown that renal impairment in patients with overweight or obesity does not impact the pharmacokinetics of tirzepatide [see Use in Specific Populations (8.6)].
+Data from clinical trials have also shown that renal impairment in patients with overweight or obesity does not impact the pharmacokinetics of tirzepatide [see Use in Specific Populations (8.6)].
 
 Patients with Hepatic Impairment
 
@@ -92,18 +92,18 @@ A delay in tmax of 2.5 to 4.5 hours was observed.
 ## 12.6 Immunogenicity
 
 The observed incidence of anti-drug antibodies is highly dependent on the sensitivity and specificity of the assay.
-Differences in assay methods preclude meaningful comparisons of the incidence of anti-drug antibodies in the studies described below with the incidence of anti-drug antibodies in other studies.
+Differences in assay methods preclude meaningful comparisons of the incidence of anti-drug antibodies in the trials described below with the incidence of anti-drug antibodies in other trials.
 
-The incidence of anti-drug antibodies (ADA) to ZEPBOUND was evaluated in adult patients with overweight or obesity or with OSA and obesity in clinical studies lasting 52 weeks or longer.
-Anti-tirzepatide antibodies were detected in 64.5% (1591/2467) of ZEPBOUND-treated patients in weight reduction clinical studies 1 and 2, and 60.6% (137/226) of ZEPBOUND-treated patients in OSA clinical studies [see Clinical Studies (14)].
+The incidence of anti-drug antibodies (ADA) to ZEPBOUND was evaluated in adult patients with overweight or obesity or with OSA and obesity in clinical trials lasting 52 weeks or longer.
+Anti-tirzepatide antibodies were detected in 64.5% (1591/2467) of ZEPBOUND-treated patients in weight reduction clinical trials 1 and 2, and 60.6% (137/226) of ZEPBOUND-treated patients in OSA clinical trials [see Clinical Studies (14)].
 
-Of the ZEPBOUND-treated patients in weight reduction clinical studies 40% and 16.5% of patients developed antibodies that were cross-reactive to native GIP or native GLP-1, respectively.
+Of the ZEPBOUND-treated patients in weight reduction clinical trials 40% and 16.5% of patients developed antibodies that were cross-reactive to native GIP or native GLP-1, respectively.
 
-Of the ZEPBOUND-treated patients in OSA clinical studies, 37.2% and 19.5% of patients developed antibodies that were cross reactive to native GIP and native GLP-1, respectively.
+Of the ZEPBOUND-treated patients in OSA clinical trials, 37.2% and 19.5% of patients developed antibodies that were cross reactive to native GIP and native GLP-1, respectively.
 
-Neutralizing antibodies against tirzepatide activity on the GIP or GLP-1 receptors and against native GIP or GLP-1 were detected in 2.8% and 2.7% and 0.8% and 0.1% respectively, of ZEPBOUND-treated patients in weight reduction clinical studies.
+Neutralizing antibodies against tirzepatide activity on the GIP or GLP-1 receptors and against native GIP or GLP-1 were detected in 2.8% and 2.7% and 0.8% and 0.1% respectively, of ZEPBOUND-treated patients in weight reduction clinical trials.
 
-No ZEPBOUND-treated patients in OSA studies developed neutralizing antibodies against tirzepatide activity on the GIP or GLP-1 receptors or against native GIP or native GLP-1.
+No ZEPBOUND-treated patients in OSA trials developed neutralizing antibodies against tirzepatide activity on the GIP or GLP-1 receptors or against native GIP or native GLP-1.
 
 No clinically significant effect of anti-tirzepatide antibodies on pharmacokinetics or effectiveness of ZEPBOUND has been identified.
 More ZEPBOUND-treated patients who developed anti-tirzepatide antibodies experienced hypersensitivity reactions or injection site reactions than those who did not develop these antibodies [see Adverse Reactions (6.1)].

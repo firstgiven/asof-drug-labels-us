@@ -71,16 +71,16 @@ Advise patients using oral hormonal contraceptives to switch to a non-oral contr
 Administration
 
 Instruct patients how to prepare and administer the correct dose of ZEPBOUND and assess their ability to inject subcutaneously to ensure the proper administration of ZEPBOUND.
-Inform patients and their caregiver(s) which ZEPBOUND presentation (e.g., vial, prefilled single-dose pen, single-patient-use KwikPen) they will receive and ensure they receive training appropriate for that specific presentation.
+Inform patients and their caregiver(s) which ZEPBOUND presentation (e.g., vial, pre-filled single-dose pen, single-patient-use KwikPen) they will receive and ensure they receive training appropriate for that specific presentation.
 If the prescribed ZEPBOUND presentation changes, ensure patients and caregivers receive appropriate training and instruct them to consult the Instructions for Use for the newly prescribed presentation.
 Advise caregivers that ZEPBOUND KwikPen is not recommended for self-administration by those with visual impairment unless their healthcare provider determines the patient can properly administer.
-Instruct patients using ZEPBOUND vials to always use a new syringe and needle for each injection and to use a syringe appropriate for dose administration (e.g., a 1 mL syringe capable of measuring a 0.5 mL or 0.6 mL dose) [see Dosage and Administration (2.4)].
+Instruct patients using ZEPBOUND vials to always use a new syringe and needle for each injection and to use a syringe appropriate for dose administration (e.g., a 1 mL syringe capable of measuring a 0.5 mL or 0.6 mL dose) [see Dosage and Administration (2.3)].
 
 Missed Doses
 
 Inform patients if a dose is missed, it should be administered as soon as possible within 4 days after the missed dose.
 If more than 4 days have passed, the missed dose should be skipped and the next dose should be administered on the regularly scheduled day.
-In each case, inform patients to resume their regular once weekly dosing schedule [see Dosage and Administration (2.3)].
+In each case, inform patients to resume their regular once weekly dosing schedule [see Dosage and Administration (2.2)].
 
 Marketed by: Lilly USA, LLC, Indianapolis, IN 46285, USA
 
@@ -89,4 +89,4 @@ All rights reserved.
 
 Pat.: www.lilly.com/patents
 
-ZEP-0018-USPI-20261209
+ZEP-0019-USPI-20261217
