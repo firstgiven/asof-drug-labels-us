@@ -4,3 +4,4 @@ QIVIGY is a liquid, sterile solution for infusion 10% IgG (100 mg/mL), for intra
 
 - 5 g Immune Globulin per 50 mL single dose vial
 - 10 g Immune Globulin per 100 mL single dose vial
+- 20 g Immune Globulin per 200 mL single dose vial

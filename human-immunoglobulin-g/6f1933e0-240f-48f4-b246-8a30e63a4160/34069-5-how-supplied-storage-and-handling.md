@@ -10,8 +10,9 @@ Table 6: Package Insert and components of QIVIGY presentations
 
 | Presentation | NDC Number of Carton | NDC Number of Label |
 | --- | --- | --- |
-| 50 mL Vial containing 5 grams of protein | 76179-010-01 | 76179-010-02 |
-| 100 mL Vial containing 10 grams of protein | 76179-010-03 | 76179-010-04 |
+| 50 mL Vial containing 5 grams of protein | 76179-010-02 | 76179-010-01 |
+| 100 mL Vial containing 10 grams of protein | 76179-010-04 | 76179-010-03 |
+| 200 mL Vial containing 20 grams of protein | 76179-010-06 | 76179-010-05 |
 
 Storage
 

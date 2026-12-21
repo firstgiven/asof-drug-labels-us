@@ -3,7 +3,7 @@
 ## 12.1 Mechanism of Action
 
 QIVIGY is an IgG replacement therapy for primary humoral immunodeficiency.
-QIVIGY supplies a broad spectrum of opsonizing and neutralizing IgG antibodies against bacterial and, viral agents.
+QIVIGY supplies a broad spectrum of opsonizing and neutralizing IgG antibodies against bacterial and viral agents.
 The mechanism of action of IgG in PI has not been fully elucidated.
 
 ## 12.2 Pharmacodynamics
