@@ -15,6 +15,6 @@ Par Health USA
 
 Rochester, MI 48307
 
-Revised: December 2025
-
 Marketed by: GSMS, Inc. Camarillo, CA 93012 USA
+
+Revised: December 2025
