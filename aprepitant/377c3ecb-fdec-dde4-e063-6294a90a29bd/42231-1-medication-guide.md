@@ -69,18 +69,18 @@ Capsules of aprepitant by mouth for all 3 doses:
 
 ○ You should get a package that has 3 capsules of aprepitant.
 
-○ Day 1 (Day of chemotherapy): Take one 125 mg capsule of aprepitant (white and pink) by mouth 1 hour before you start your chemotherapy treatment.
+○ Day 1 (Day of chemotherapy):Take one 125 mg capsule of aprepitant (white and pink) by mouth 1 hour before you start your chemotherapy treatment.
 
-○ Day 2 and Day 3: Take one 80 mg capsule of aprepitant (white) by mouth 1 hour before you start your chemotherapy treatment.
+○ Day 2 and Day 3:Take one 80 mg capsule of aprepitant (white) by mouth 1 hour before you start your chemotherapy treatment.
 If no chemotherapy treatment is given on Days 2 and 3, aprepitant should be taken in the morning.
 
 ● In children 12 years of age and older who can swallow capsules by mouth, aprepitant is prescribed as capsules of aprepitant by mouth for all 3 doses:
 
 ○ You should get a package that has 3 capsules of aprepitant.
 
-○ Day 1 (Day of chemotherapy): Take one 125 mg capsule of aprepitant (white and pink) by mouth 1 hour before your start your chemotherapy treatment.
+○ Day 1 (Day of chemotherapy):Take one 125 mg capsule of aprepitant (white and pink) by mouth 1 hour before your start your chemotherapy treatment.
 
-○ Day 2 and Day 3: Take one 80 mg capsule of aprepitant (white) by mouth 1 hour before you start your chemotherapy treatment.
+○ Day 2 and Day 3:Take one 80 mg capsule of aprepitant (white) by mouth 1 hour before you start your chemotherapy treatment.
 If no chemotherapy treatment is given on Days 2 and 3, aprepitant should be taken in the morning.
 
 ● If you are an adult and are having surgery:
@@ -124,9 +124,9 @@ For more information about aprepitant call 1-800-912-9561.
 
 What are the ingredients in aprepitant capsules?
 
-Active ingredient: aprepitant
+Active ingredient:aprepitant
 
-Inactive ingredients: hypromellose 2910, poloxamer 407, sucrose, microcrystalline cellulose.
+Inactive ingredients:hypromellose 2910, poloxamer 407, sucrose, microcrystalline cellulose.
 The imprinting Ink: shellac glaze, iron oxide black and propylene glycol.
 The capsule shell excipients gelatin, titanium dioxide, and sodium lauryl sulfate.
 The 40 mg capsule shell contains yellow ferric oxide, sodium lauryl sulfate and titanium dioxide, 80 mg capsule shell contains sodium lauryl sulfate and titanium dioxide, 125 mg capsules contains red ferric oxide, sodium lauryl sulfate and titanium dioxide.
@@ -135,10 +135,20 @@ Manufactured by:
 
 PHARMATHEN INTERNATION S.A., Rodopi 69300, GREECE (GRC)
 
-Revised: 07/2025
+Manufactured For:
 
-Marketed by:
+TORRENT PHARMA INC. Basking Ridge, NJ 07920
 
-GSMS, Inc.
+Revised: 06/2022
 
-Camarillo, CA 93012 USA
+Manufactured by:
+
+Torrent Pharmaceuticals LTD., Bharuch-392130, India.
+
+Manufactured for:
+
+Torrent Pharma INC., Basking Ridge, NJ 07920.
+
+Revised: July 2025
+
+Marketed by: GSMS, Inc. Camarillo, CA 93012 USA

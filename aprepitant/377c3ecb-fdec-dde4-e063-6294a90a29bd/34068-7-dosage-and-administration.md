@@ -14,6 +14,8 @@ Table 1: Recommended Dosing for the Prevention of Nausea and Vomiting Associated
 | Dexamethasone | Adults | 12 mg orally |  | 8 mg orally | 8 mg orally | 8 mg orally |
 | Pediatric Patients 12 Years and Older | If a corticosteroid, such as dexamethasone, is co-administered, administer 50% of the recommended corticosteroid dose on Days 1 through 4 [see Clinical Studies (14.3)].† |  |  |  |  |  |
 | 5-HT3 antagonist | Adults and Pediatric Patients 12 Years and Older |  | See selected 5-HT3 antagonist prescribing information for the recommended dosage | none | none | none |
+| *Administer aprepitant capsules 1 hour prior to chemotherapy treatment on Days 1, 2, and 3. If no chemotherapy is given on Days 2 and 3, administer aprepitant capsules in the morning. |  |  |  |  |  |  |
+| †Administer dexamethasone 30 minutes prior to chemotherapy treatment on Day 1 and in the morning on Days 2 through 4. A 50% dosage reduction of dexamethasone is recommended to account for a drug interaction with aprepitant [see Clinical Pharmacology (12.3)]. |  |  |  |  |  |  |
 
 Table 2: Recommended Dosing for the Prevention of Nausea and Vomiting Associated with MEC
 
@@ -23,6 +25,8 @@ Table 2: Recommended Dosing for the Prevention of Nausea and Vomiting Associated
 | Dexamethasone | Adults | 12 mg orally |  | none | none |
 | Pediatric Patients 12 Years and Older | If a corticosteroid, such as dexamethasone, is co-administered, administer 50% of the recommended corticosteroid dose on Days 1 through 4 [see Clinical Studies (14.3)].† |  |  |  |  |
 | 5-HT3 antagonist | Adults and Pediatric Patients 12 Years and Older |  | See selected 5-HT 3antagonist prescribing information for the recommended dosage | none | none |
+| *Administer aprepitant capsules 1 hour prior to chemotherapy treatment on Days 1, 2, and 3. If no chemotherapy is given on Days 2 and 3, administer aprepitant capsules in the morning. |  |  |  |  |  |
+| †Administer dexamethasone 30 minutes prior to chemotherapy treatment on Day 1. A 50% dosage reduction of dexamethasone is recommended to account for a drug interaction with aprepitant [see Clinical Pharmacology (12.3)]. |  |  |  |  |  |
 
 ## 2.2 Prevention of Postoperative Nausea and Vomiting (PONV)
 

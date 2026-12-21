@@ -25,6 +25,10 @@ Table 13: HEC Treatment Regimens – Studies 1 and 2*
 | CINV Standard Therapy |  |  |  |  |
 | Oral Dexamethasone | 20 mg | 8 mg twice daily | 8 mg twice daily | 8 mg twice daily |
 | Ondansetron | 5-HT 3antagonist § | none | none | none |
+| *Aprepitant placebo and dexamethasone placebo were used to maintain blinding. |  |  |  |  |
+| †Aprepitant was administered 1 hour prior to chemotherapy treatment on Day 1 and in the morning on Days 2 and 3 |  |  |  |  |
+| ‡Dexamethasone was administered 30 minutes prior to chemotherapy treatment on Day 1 and in the morning on Days 2 through 4. The 12 mg dose of dexamethasone on Day 1 reflects a dosage adjustment to account for a drug interaction with the aprepitant regimen [see Clinical Pharmacology (12.3)]. |  |  |  |  |
+| §Ondansetron 32 mg intravenous was used in the clinical trials of aprepitant. Although this dose was used in clinical trials, this is no longer the currently recommended dose. Refer to the ondansetron prescribing information for the current recommended dose. |  |  |  |  |
 
 The antiemetic activity of aprepitant was evaluated during the acute phase (0 to 24 hours postcisplatin treatment), the delayed phase (25 to 120 hours post-cisplatin treatment) and overall (0 to 120 hours post-cisplatin treatment) in Cycle 1.
 Efficacy was based on evaluation of the following endpoints in which emetic episodes included vomiting, retching, or dry heaves:
@@ -64,6 +68,13 @@ Table 14: Percent of Patients Receiving HEC Responding by Treatment Group and Ph
 | Overall Delayed phase | 48 51 | 44 48 | NS # NS # | 49 53 | 39 40 | NS ¶ NS ¶ |
 | No Significant Nausea |  |  |  |  |  |  |
 | Overall Delayed phase | 73 75 | 66 69 | NS # NS # | 71 73 | 64 65 | NS # NS # |
+| Visual analogue scale (VAS) score range: 0 mm=no nausea; 100 mm=nausea as bad as it could be. |  |  |  |  |  |  |
+| *N: Number of patients (older than 18 years of age) who received cisplatin, study drug, and had at least one posttreatment efficacy evaluation. |  |  |  |  |  |  |
+| †Overall: 0 to 120 hours post-cisplatin treatment. |  |  |  |  |  |  |
+| ‡Acute phase: 0 to 24 hours post-cisplatin treatment. |  |  |  |  |  |  |
+| §Delayed phase: 25 to 120 hours post-cisplatin treatment. |  |  |  |  |  |  |
+| ¶Not statistically significant when adjusted for multiple comparisons. |  |  |  |  |  |  |
+| #Not statistically significant. |  |  |  |  |  |  |
 
 In both studies, the estimated time to first emesis after initiation of cisplatin treatment was longer with the aprepitant regimen, and the incidence of first emesis was reduced in the aprepitant regimen group compared with standard therapy group as depicted in the Kaplan-Meier curves in Figure 1.
 
@@ -103,6 +114,10 @@ Table 15: MEC Treatment Regimens – Studies 3 and 4*
 | CINV Standard Therapy |  |  |  |
 | Oral Dexamethasone | 20 mg ‡ | none | none |
 | Oral Ondansetron | 8 mg x 2 doses § | 8 mg twice daily | 8 mg twice daily |
+| *APREPITANT placebo and dexamethasone placebo were used to maintain blinding. |  |  |  |
+| †APREPITANT was administered 1 hour prior to chemotherapy treatment on Day 1 and in the mornings on Days 2 and 3. |  |  |  |
+| ‡Dexamethasone was administered 30 minutes prior to chemotherapy treatment on Day 1. The 12 mg dose of dexamethasone on Day 1 reflects a dosage adjustment to account for a drug interaction with the APREPITANT regimen [see Clinical Pharmacology (12.3)]. |  |  |  |
+| §The first ondansetron dose was administered 30 to 60 minutes prior to chemotherapy treatment on Day 1 and the second dose wasadministered 8 hours after first ondansetron dose. |  |  |  |
 
 The antiemetic activity of aprepitant was evaluated based on the following endpoints in which emetic episodes included vomiting, retching, or dry heaves:
 
@@ -139,6 +154,9 @@ Table 16: Percent of Patients Receiving MEC Responding by Treatment Group and Ph
 | No Significant Nausea | 61 | 56 | NS |
 | No Rescue Therapy | 59 | 56 | NS |
 | Complete Protection | 43 | 37 | NS |
+| *N: Number of patients included in the primary analysis of complete response. |  |  |  |
+| †Overall: 0 to 120 hours post-chemotherapy treatment. |  |  |  |
+| ‡NS when adjusted for prespecified multiple comparisons rule; unadjusted p-value <0.001. |  |  |  |
 
 Additional Patient-Reported Outcomes:In Study 3, in patients receiving MEC, the impact of nausea and vomiting on patients' daily lives was assessed in Cycle 1 using the FLIE.
 A higher proportion of patients receiving the aprepitant regimen reported minimal or no impact on daily life (64% versus 56%).
@@ -174,6 +192,7 @@ Table 17: Percent of Patients Receiving MEC Responding by Treatment Group — Cy
 | --- | --- | --- | --- |
 | No Vomiting Overall | 76 | 62 | <0.0001 |
 | Complete Response Overall | 69 | 56 | 0.0003 |
+| *N = Number of patients who received chemotherapy treatment, study drug, and had at least one post-treatment efficacy evaluation. |  |  |  |
 
 ## 14.3 Prevention of Nausea and Vomiting Associated with HEC or MEC in Pediatric Patients
 
@@ -201,6 +220,10 @@ Table 18: HEC and MEC Treatment Regimens* for Pediatric Patients 6 Months to 17 
 | Ondansetron | Per standard of care ‡ | none | none |
 | CINV Control Regimen § |  |  |  |
 | Ondansetron | Per standard of care ‡ | none | none |
+| *Intravenous dexamethasone was permitted at the discretion of the physician. A 50% dose reduction of dexamethasone was required for patients in the aprepitant group, reflecting a dosage adjustment to account for a drug interaction [see Clinical Pharmacology (12.3)]. No dexamethasone dose reduction was required for patients in the control regimen. |  |  |  |
+| †Aprepitant was administered 1 hour prior to chemotherapy treatment on Days 1, 2, and 3. If no chemotherapy was given on Days 2 and 3, aprepitant was administered in the morning. |  |  |  |
+| ‡Ondansetron was administered 30 minutes prior to chemotherapy on Day 1 |  |  |  |
+| §Aprepitant placebo was used to maintain blinding. |  |  |  |
 
 The antiemetic activity of aprepitant was evaluated over a 5-day (120 hour) period following the initiation of chemotherapy on Day 1.
 The primary endpoint in Study 5 was complete response in the delayed phase (25 to 120 hours following chemotherapy) in Cycle 1.
@@ -232,6 +255,12 @@ Table 19: Percent of Patients Who Responded to Treatment by Treatment Group and 
 | OTHER PRESPECIFIED ENDPOINTS |  |  |
 | Complete Response * – Acute phase | 101/152 (66.4) ‡ | 78/150 (52.0) |
 | Complete Response * – Overall phase | 61/152 (40.1) † | 30/150 (20.0) |
+| *Complete Response = No vomiting or retching and no use of rescue medication. |  |  |
+| †p<0.01 when compared to Control Regimen ‡p<0.05 when compared to Control Regimen |  |  |
+| n/m = Number of patients with desired response/number of patients included in time point. |  |  |
+| Acute Phase: 0 to 24 hours following initiation of chemotherapy. |  |  |
+| Delayed Phase: 25 to 120 hours following initiation of chemotherapy. |  |  |
+| Overall Phase: 0 to 120 hours following initiation of chemotherapy. |  |  |
 
 ## 14.4 Prevention of PONV in Adults
 
@@ -285,6 +314,11 @@ Table 20: Response Rates for Select Efficacy Endpoints (Modified-Intention-to-Tr
 | No Vomiting0 to 48 hours (Superiority) (no emetic episodes) |  |  |  |  |
 | Aprepitant 40 mg | 238/292 (81.5) | 15.2% | 2.3 | P<0.001 § |
 | Ondansetron | 185/279 (66.3) |  |  |  |
+| n/m = Number of responders/number of patients in analysis. |  |  |  |  |
+| ∆Difference (%):Aprepitant 40 mg minus Ondansetron. |  |  |  |  |
+| *Estimated odds ratio for aprepitant versus Ondansetron. A value of >1 favors aprepitant over Ondansetron. †P-value of two-sided test <0.05. |  |  |  |  |
+| ‡LB = lower bound of 1-sided 97.5% confidence interval for the odds ratio. |  |  |  |  |
+| §Based on the prespecified fixed sequence multiplicity strategy, aprepitant 40 mg was not superior to Ondansetron. |  |  |  |  |
 
 In Study 7, the use of aprepitant did not affect the time to first use of rescue medication when compared to ondansetron.
 However, compared to the ondansetron group, use of aprepitant delayed the time to first vomiting, as depicted in Figure 3.
@@ -324,3 +358,7 @@ Table 21: Response Rates for Select Efficacy Endpoints (Modified-Intention-to-Tr
 | No Vomiting0 to 48 hours (Superiority) (no emetic episodes, 0 to 48 hours) |  |  |  |  |
 | Aprepitant 40 mg | 209/247 (84.6) | 17.7% | 2.7 | <0.001* |
 | Ondansetron | 164/245 (66.9) |  |  |  |
+| n/m = Number of responders/number of patients in analysis. |  |  |  |  |
+| ∆ Difference (%):Aprepitant 40 mg minus Ondansetron. |  |  |  |  |
+| *Estimated odds ratio: Aprepitant 40 mg versus Ondansetron. |  |  |  |  |
+| †Not statistically significant after pre-specified multiplicity adjustment. |  |  |  |  |

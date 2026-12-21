@@ -20,10 +20,22 @@ Manufactured by:
 
 PHARMATHEN INTERNATION S.A., Rodopi 69300, GREECE (GRC)
 
-Revised: 07/2025
+Manufactured For:
 
-Marketed by:
+TORRENT PHARMA INC., Basking Ridge, NJ 07920
 
-GSMS, Inc.
+Revised: 06/2022
 
-Camarillo, CA 93012 USA
+2823402/3
+
+Manufactured by:
+
+Torrent Pharmaceuticals LTD., Bharuch-392130, India.
+
+Manufactured for:
+
+Torrent Pharma INC., Basking Ridge, NJ 07920.
+
+8101457 Revised: July 2025
+
+Marketed by: GSMS, Inc. Camarillo, CA 93012 USA
