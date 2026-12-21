@@ -31,18 +31,7 @@ Advise patients that breastfeeding is not recommended during treatment with simv
 Missed Dose Instruct patients to take simvastatin only as prescribed.
 If a dose is missed, it should be taken as soon as possible.
 Advise patients not to double their next dose.
-Manufactured for: Northstar Rx LLC
+Manufactured for: Northstar Rx LLC Memphis, TN 38141.
+Manufactured by: Aurobindo Pharma Limited Unit-VII (SEZ) Mahabubnagar (Dt)-509302 India.
 
-Memphis, TN 38141.
-
-Manufactured by: Aurobindo Pharma Limited
-
-Unit-VII (SEZ)
-
-Mahabubnagar (Dt)-509302
-
-India.
-
-M.L.No.: 22/MN/AP/2009/F/R
-
-Revised: 09/2023
+M.L.No.: 22/MN/AP/2009/F/R Revised: 09/2023
