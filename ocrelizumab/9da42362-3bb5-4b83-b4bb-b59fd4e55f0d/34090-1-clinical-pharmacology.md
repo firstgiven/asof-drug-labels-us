@@ -8,16 +8,16 @@ Following cell surface binding to B lymphocytes, ocrelizumab results in antibody
 ## 12.2 Pharmacodynamics
 
 For B-cell counts, assays for CD19+ B-cells are used because the presence of OCREVUS interferes with the CD20 assay.
-Treatment with OCREVUS reduces CD19+ B-cell counts in blood by 14 days after infusion.
-In clinical studies, B-cell counts rose to above the lower limit of normal (LLN) or above baseline counts between infusions of OCREVUS at least one time in 0.3% to 4.1% of patients.
-In a clinical study of 51 patients, the median time for B-cell counts to return to either baseline or LLN was 72 weeks (range 27-175 weeks) after the last OCREVUS infusion.
-Within 2.5 years after the last infusion, B-cell counts rose to either baseline or LLN in 90% of patients.
+Treatment with OCREVUS reduces CD19+ B-cell counts in blood by 14 days after infusion in adult and pediatric patients.
+In clinical studies in adults, B-cell counts rose to above the lower limit of normal (LLN) or above baseline counts between infusions of OCREVUS at least one time in 0.3% to 4.1% of patients.
+In a clinical study of 51 adult patients, the median time for B-cell counts to return to either baseline or LLN was 72 weeks (range 27-175 weeks) after the last OCREVUS infusion.
+Within 2.5 years after the last infusion, B-cell counts rose to either baseline or LLN in 90% of adult patients.
 
 ## 12.3 Pharmacokinetics
 
 Pharmacokinetics (PK) of OCREVUS in MS clinical studies fit a two compartment model with time-dependent clearance.
 The overall exposure at the steady-state (AUC over the 24 week dosing intervals) of OCREVUS was 3,510 mcg/mL per day.
-In clinical studies in MS patients, maintenance doses of ocrelizumab were either 600 mg every 6 months (RMS patients) or two 300 mg infusions separated by 14 days every 6 months (PPMS patients).
+In clinical studies in adult MS patients, maintenance doses of ocrelizumab were either 600 mg every 6 months (RMS patients) or two 300 mg infusions separated by 14 days every 6 months (PPMS patients).
 The mean maximum concentration was 212 mcg/mL in patients with RMS (600 mg infusion over 3.5 hours) and 141 mcg/mL in patients with PPMS (two 300 mg infusions over 2.5 hours administered within two weeks).
 The mean maximum peak concentrations (Cmax) of ocrelizumab in patients with relapsing-remitting multiple sclerosis (RRMS) observed after the 3.5-hour infusion and 2-hour infusion were 202 ± 42 (mean ± SD) and 200 ± 46 mcg/mL, respectively, compared to the previously reported Cmax of 212 mcg/mL.
 The pharmacokinetics of ocrelizumab was essentially linear and dose proportional between 400 mg and 2000 mg.
@@ -37,6 +37,10 @@ The metabolism of OCREVUS has not been directly studied because antibodies are c
 
 Specific Populations
 
+Pediatric Patients
+
+The median AUC over the first 24-week dosing interval was 3130 mcg/mL per day, and Cmax was 147 mcg/mL, in patients 10 years to less than 18 years of age receiving OCREVUS 600 mg (body weight ≥ 35 kg) or 300 mg (body weight < 35 kg).
+
 Renal Impairment
 
 Patients with mild renal impairment were included in clinical trials.
@@ -46,3 +50,16 @@ Hepatic Impairment
 
 Patients with mild hepatic impairment were included in clinical trials.
 No significant change in the pharmacokinetics of OCREVUS was observed in those patients.
+
+## 12.6 Immunogenicity
+
+The observed incidence of anti-drug antibodies is highly dependent on the sensitivity and specificity of the assay.
+Differences in assay methods preclude meaningful comparisons of the incidence of anti-drug antibodies in other studies, including those of OCREVUS or of other ocrelizumab products.
+
+Patients in MS trials (Study 1, Study 2, Study 3, and Study 5) were tested at multiple time points (baseline and every 6 months post-treatment for the duration of the trial) for anti-drug antibodies (ADAs).
+
+In Studies 1, 2, and 3, 12 (~1%) out of 1131 adult patients tested positive for ADAs, of which 2 patients tested positive for neutralizing antibodies.
+
+In Study 5, two out of 90 pediatric patients (2.2%) had treatment emergent ADAs.
+
+These data are not adequate to assess the impact of ADAs on the safety and efficacy of OCREVUS.

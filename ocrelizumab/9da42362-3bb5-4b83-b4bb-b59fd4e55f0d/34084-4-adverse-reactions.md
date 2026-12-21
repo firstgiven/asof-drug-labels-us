@@ -1,6 +1,6 @@
 # 6 ADVERSE REACTIONS
 
-The following serious adverse reactions are discussed in greater detail in other sections of the labeling:
+The following serious adverse reactions are discussed elsewhere in the labeling:
 
 - Infusion Reactions [see Warnings and Precautions (5.1)]
 - Infections [see Warnings and Precautions (5.2)]
@@ -14,17 +14,19 @@ The following serious adverse reactions are discussed in greater detail in other
 
 Because clinical trials are conducted under widely varying conditions, adverse reactions rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice.
 
-The safety of OCREVUS has been evaluated in 1311 patients across MS clinical studies, which included 825 patients in active-controlled clinical trials in patients with relapsing forms of MS (RMS) and 486 patients in a placebo-controlled study in patients with primary progressive MS (PPMS).
+Adults
 
-Adverse Reactions in Patients with Relapsing Forms of MS
+The safety of OCREVUS has been evaluated in 1311 adult patients across MS clinical studies, which included 825 patients in active-controlled clinical trials in patients with relapsing forms of MS (RMS) and 486 patients in a placebo-controlled study in patients with primary progressive MS (PPMS).
+
+Adverse Reactions in Adult Patients with Relapsing Forms of MS
 
 In active-controlled clinical trials (Study 1 and Study 2), 825 patients with RMS received OCREVUS 600 mg intravenously every 24 weeks (initial treatment was given as two separate 300 mg infusions at Weeks 0 and 2) [see Clinical Studies (14.1)].
 The overall exposure in the 96-week controlled treatment periods was 1448 patient-years.
 
 The most common adverse reactions in RMS trials (incidence ≥ 10%) were upper respiratory tract infections and infusion reactions.
-Table 2 summarizes the adverse reactions that occurred in RMS trials (Study 1 and Study 2).
+Table 4 summarizes the adverse reactions that occurred in RMS trials (Study 1 and Study 2).
 
-Table 2 Adverse Reactions in Adult Patients with RMS with an Incidence of at least 5% for OCREVUS and Higher than REBIF
+Table 4 Adverse Reactions in Adult Patients with RMS with an Incidence of at least 5% for OCREVUS and Higher than REBIF
 
 | OCREVUS 600 mg IV Every 24 WeeksThe first dose was given as two separate 300 mg infusions at Weeks 0 and 2. (n=825) % | REBIF 44 mcg SQ 3 Times per Week (n=826) % |  |
 | --- | --- | --- |
@@ -37,15 +39,15 @@ Table 2 Adverse Reactions in Adult Patients with RMS with an Incidence of at lea
 | Herpes virus- associated infections | 6 | 4 |
 | Pain in extremity | 5 | 4 |
 
-Adverse Reactions in Patients with Primary Progressive MS
+Adverse Reactions in Adult Patients with Primary Progressive MS
 
 In a placebo-controlled clinical trial (Study 3), a total of 486 patients with PPMS received one course of OCREVUS (600 mg of OCREVUS administered as two 300 mg infusions two weeks apart) given intravenously every 24 weeks and 239 patients received placebo intravenously [see Clinical Studies (14.2)].
 The overall exposure in the controlled treatment period was 1416 patient-years, with median treatment duration of 3 years.
 
 The most common adverse reactions in the PPMS trial (incidence ≥ 10%) were upper respiratory tract infections, infusion reactions, skin infections, and lower respiratory tract infections.
-Table 3 summarizes the adverse reactions that occurred in the PPMS trial (Study 3).
+Table 5 summarizes the adverse reactions that occurred in the PPMS trial (Study 3).
 
-Table 3 Adverse Reactions in Adult Patients with PPMS with an Incidence of at least 5% for OCREVUS and Higher than Placebo
+Table 5 Adverse Reactions in Adult Patients with PPMS with an Incidence of at least 5% for OCREVUS and Higher than Placebo
 
 | (n=486) % | (n=239) % |  |
 | --- | --- | --- |
@@ -60,12 +62,12 @@ Table 3 Adverse Reactions in Adult Patients with PPMS with an Incidence of at le
 | Edema peripheral | 6 | 5 |
 | Herpes virus associated infections | 5 | 4 |
 
-Adverse Reactions in Patients who Received 2-hour Infusions
+Adverse Reactions in Adult Patients who Received 2-hour Infusions
 
 Study 4 was designed to characterize the safety profile of OCREVUS infusions administered over 2 hours in patients with Relapsing-Remitting Multiple Sclerosis who did not experience a serious infusion reaction with any previous OCREVUS infusion.
 In this study, the incidence, intensity, and types of symptoms of infusion reactions were consistent with those of infusions administered over 3.5 hours [see Clinical Studies (14.3)].
 
-Laboratory Abnormalities
+Laboratory Abnormalities in Adults
 
 Decreased Immunoglobulins
 
@@ -86,18 +88,35 @@ In the PPMS clinical trial (Study 3), decreased neutrophil counts occurred in 13
 The majority of the decreased neutrophil counts were only observed once for a given patient treated with OCREVUS and were between LLN - 1.5 × 109/L and 1.0 × 109/L.
 Overall, 1% of the patients in the OCREVUS group had neutrophil counts less than 1.0 × 109/L and these were not associated with an infection.
 
-## 6.2 Immunogenicity
+Pediatric Patients
 
-As with all therapeutic proteins, there is potential for immunogenicity.
-Immunogenicity data are highly dependent on the sensitivity and specificity of the test methods used.
-Additionally, the observed incidence of a positive result in a test method may be influenced by several factors, including sample handling, timing of sample collection, drug interference, concomitant medication, and the underlying disease.
-Therefore, comparison of the incidence of antibodies to OCREVUS with the incidence of antibodies to other products may be misleading.
+Adverse Reactions in Patients 10 to Less Than 18 Years of Age with Relapsing-Remitting MS
 
-Patients in MS trials (Study 1, Study 2, and Study 3) were tested at multiple time points (baseline and every 6 months post-treatment for the duration of the trial) for anti-drug antibodies (ADAs).
-Out of 1311 patients treated with OCREVUS, 12 (~1%) tested positive for ADAs, of which 2 patients tested positive for neutralizing antibodies.
-These data are not adequate to assess the impact of ADAs on the safety and efficacy of OCREVUS.
+The safety of OCREVUS in pediatric patients with relapsing-remitting MS was evaluated in one randomized, double-blind clinical study in 185 patients, 93 of whom received OCREVUS and 92 of whom received fingolimod [see Clinical Studies (14.4)].
+In the controlled pediatric trial (Study 5), the safety profile in pediatric patients was consistent with that observed in adult patients.
 
-## 6.3 Postmarketing Experience
+Infusion Reactions
+
+Infusion reactions were the most common adverse reactions in patients treated with OCREVUS with an incidence of 48%, compared to an incidence of 24% in fingolimod-treated patients (placebo infusion).
+The incidence of infusion reactions was highest at 31% with infusion 1 of the initial dose (on day 1), and decreased to 9% with infusion 2 of the initial dose (on day 15).
+At the first subsequent dose (at 6 months), 16% of patients had an infusion reaction.
+The incidence and severity of infusion reactions decreased with additional subsequent infusions.
+The majority of infusion reactions were mild to moderate.
+One infusion reaction with infusion 1 of the initial dose was reported as serious because it required hospitalization.
+
+Infections
+
+Infections were observed in 73% of patients treated with OCREVUS (1.5 infections per patient-year) and 59% of patients treated with fingolimod (1.2 infections per patient-year).
+Serious infections occurred in 3% of patients treated with OCREVUS (0.03 serious infections per patient-year) compared to 3% of fingolimod-treated patients (0.03 serious infections per patient-year).
+
+Laboratory Abnormalities
+
+Decreased Immunoglobulins
+
+OCREVUS decreased total immunoglobulins over the controlled period of Study 5, with the greatest decline seen in IgM levels.
+Similar to the pattern observed in the adult population, reduction in IgM occurred earlier and in a higher proportion of patients compared to IgG and IgA.
+
+## 6.2 Postmarketing Experience
 
 The following adverse reactions have been identified during postapproval use of OCREVUS.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.

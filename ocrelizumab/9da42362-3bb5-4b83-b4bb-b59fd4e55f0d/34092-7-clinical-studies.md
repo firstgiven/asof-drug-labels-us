@@ -1,8 +1,8 @@
 # 14 CLINICAL STUDIES
 
-## 14.1 Relapsing Forms of Multiple Sclerosis (RMS)
+## 14.1 Relapsing Forms of Multiple Sclerosis in Adults
 
-The efficacy of OCREVUS was demonstrated in two randomized, double-blind, double-dummy, active comparator-controlled clinical trials of identical design, in patients with RMS treated for 96 weeks (Study 1 and Study 2).
+The efficacy of OCREVUS was demonstrated in two randomized, double-blind, double-dummy, active comparator-controlled clinical trials of identical design, in adult patients with relapsing forms of multiple sclerosis (RMS) treated for 96 weeks (Study 1 and Study 2).
 The dose of OCREVUS was 600 mg every 24 weeks (initial treatment was given as two 300 mg IV infusions administered 2 weeks apart, and subsequent doses were administered as a single 600 mg IV infusion) and placebo subcutaneous injections were given 3 times per week.
 The dose of REBIF, the active comparator, was 44 mcg given as subcutaneous injections 3 times per week and placebo IV infusions were given every 24 weeks.
 Both studies included patients who had experienced at least one relapse within the prior year, or two relapses within the prior two years, and had an Expanded Disability Status Scale (EDSS) score from 0 to 5.5.
@@ -29,9 +29,9 @@ The mean time from MS diagnosis to randomization was 4.1 years, the mean number 
 At baseline, 40% of OCREVUS-treated patients had one or more T1 Gd-enhancing lesions (mean 1.9).
 
 In Study 1 and Study 2, OCREVUS significantly lowered the annualized relapse rate and the proportion of patients with disability progression confirmed at 12 weeks after onset compared to REBIF.
-Results for Study 1 and Study 2 are presented in Table 4 and Figure 1.
+Results for Study 1 and Study 2 are presented in Table 6 and Figure 1.
 
-Table 4 Key Clinical and MRI Endpoints in RMS Patients from Study 1 and Study 2
+Table 6 Key Clinical and MRI Endpoints in Adult RMS Patients from Study 1 and Study 2
 
 | N=410 | N=411 | N=417 | N=418 |  |
 | --- | --- | --- | --- | --- |
@@ -49,14 +49,14 @@ Table 4 Key Clinical and MRI Endpoints in RMS Patients from Study 1 and Study 2
 | Mean number of new and/or enlarging T2 hyperintense lesions per MRI | 0.323 | 1.413 | 0.325 | 1.904 |
 | Relative Reduction | 77% (p<0.0001) |  | 83% (p<0.0001) |  |
 
-| Figure 1 Kaplan-Meier PlotPre-specified pooled analysis of Study 1 and 2 of Time to Onset of Confirmed Disability Progression Sustained for at Least 12 Weeks with the Initial Event of Neurological Worsening Occurring During the Double-blind Treatment Period in Pooled Studies 1 and 2 in Patients with RMS (Pooled ITT Population) |
+| Figure 1 Kaplan-Meier PlotPre-specified pooled analysis of Study 1 and 2 of Time to Onset of Confirmed Disability Progression Sustained for at Least 12 Weeks with the Initial Event of Neurological Worsening Occurring During the Double-blind Treatment Period in Pooled Studies 1 and 2 in Adult Patients with RMS (Pooled ITT Population) |
 | --- |
 
 In exploratory subgroup analyses of Study 1 and Study 2, the effect of OCREVUS on annualized relapse rate and disability progression was similar in male and female patients.
 
-## 14.2 Primary Progressive Multiple Sclerosis (PPMS)
+## 14.2 Primary Progressive Multiple Sclerosis in Adults
 
-Study 3 was a randomized, double-blind, placebo-controlled clinical trial in patients with PPMS.
+Study 3 was a randomized, double-blind, placebo-controlled clinical trial in patients with primary progressive multiple sclerosis (PPMS).
 Patients were randomized 2:1 to receive either OCREVUS 600 mg or placebo as two 300 mg intravenous infusions 2 weeks apart every 24 weeks for at least 120 weeks.
 Selection criteria required a baseline EDSS of 3 to 6.5 and a score of 2 or greater for the EDSS pyramidal functional system due to lower extremity findings.
 Neurological assessments were conducted every 12 weeks.
@@ -71,9 +71,9 @@ Study 3 randomized 488 patients to OCREVUS and 244 to placebo; 21% of OCREVUS-tr
 The baseline demographic and disease characteristics were balanced between the two treatment groups.
 At baseline, the mean age of patients was 45; 49% were female.
 The mean time since symptom onset was 6.7 years, the mean EDSS score was 4.7, and 26% had one or more T1 Gd-enhancing lesions at baseline; 88% of patients had not been treated previously with a non-steroid treatment for MS. The time to onset of disability progression confirmed at 12 weeks after onset was significantly longer for OCREVUS-treated patients than for placebo-treated patients (see Figure 2).
-Results for Study 3 are presented in Table 5 and Figure 2.
+Results for Study 3 are presented in Table 7 and Figure 2.
 
-Table 5 Key Clinical and MRI Endpoints in PPMS Patients for Study 3
+Table 7 Key Clinical and MRI Endpoints in Adult PPMS Patients for Study 3
 
 | N=488 | N=244 |  |
 | --- | --- | --- |
@@ -86,7 +86,7 @@ Table 5 Key Clinical and MRI Endpoints in PPMS Patients for Study 3
 | Mean change in volume of T2 lesions, from baseline to Week 120 (cm3) | -0.39 | 0.79 |
 | p<0.0001 |  |  |
 
-| Figure 2 Kaplan-Meier Plot of Time to Onset of Confirmed Disability Progression Sustained for at Least 12 Weeks with the Initial Event of Neurological Worsening Occurring During the Double-blind Treatment Period in Study 3All patients in this analysis had a minimum of 120 weeks of follow-up. The primary analysis is based on all disability progression events accrued including 21 without confirmatory EDSS at 12 weeks. |
+| Figure 2 Kaplan-Meier Plot of Time to Onset of Confirmed Disability Progression Sustained for at Least 12 Weeks with the Initial Event of Neurological Worsening Occurring During the Double-blind Treatment Period in Adults in Study 3All patients in this analysis had a minimum of 120 weeks of follow-up. The primary analysis is based on all disability progression events accrued including 21 without confirmatory EDSS at 12 weeks. |
 | --- |
 
 In the overall population in Study 3, the proportion of patients with 20 percent worsening of the timed 25-foot walk confirmed at 12 weeks was 49% in OCREVUS-treated patients compared to 59% in placebo-treated patients (25% risk reduction).
@@ -95,9 +95,9 @@ In exploratory subgroup analyses of Study 3, the proportion of female patients w
 In male patients, the proportion of patients with disability progression confirmed at 12 weeks after onset was approximately 30% in OCREVUS-treated patients and 43% in placebo-treated patients.
 Clinical and MRI endpoints that generally favored OCREVUS numerically in the overall population, and that showed similar trends in both male and female patients, included annualized relapse rate, change in T2 lesion volume, and number of new or enlarging T2 lesions.
 
-## 14.3 Safety Study of 2-Hour Infusions
+## 14.3 Safety Study of 2-Hour Infusions in Adults
 
-The safety of the 2-hour OCREVUS infusion was evaluated in Study 4 (NCT03085810), a prospective, multicenter, randomized, double-blind, controlled, parallel arm substudy in patients with Relapsing-Remitting Multiple Sclerosis who were naïve to other non-steroid therapies for MS and did not experience a serious infusion reaction with any previous OCREVUS infusion.
+The safety of the 2-hour OCREVUS infusion was evaluated in Study 4 (NCT03085810), a prospective, multicenter, randomized, double-blind, controlled, parallel arm substudy in adult patients with Relapsing-Remitting Multiple Sclerosis who were naïve to other non-steroid therapies for MS and did not experience a serious infusion reaction with any previous OCREVUS infusion.
 The first dose of OCREVUS was administered as two 300 mg infusions (600 mg total) separated by 14 days.
 After enrollment in the substudy, patients were randomized in a 1:1 ratio to receive infusions over approximately 3.5-hours or 2-hours, after appropriate premedication [see Dosage and Administration (2.2)], every 24 weeks.
 The randomization was stratified by region and the dose at which patients were first randomized.
@@ -107,3 +107,44 @@ The primary analysis was performed when 580 patients were randomized, at which t
 The proportions of patients with infusion reactions occurring during or within 24 hours following the first randomized infusion in this substudy were similar between the 2-hour and 3.5-hour infusion groups (24.4% versus 23.3%, respectively).
 Overall, in all randomized doses, 27.1% of the patients in the 2-hour infusion group and 25.0% of the patients in the 3.5-hour infusion group reported mild or moderate infusion reactions; two infusion reactions were severe in intensity, with one severe infusion reaction (0.3%) reported in one patient in each group in this substudy [see Warnings and Precautions (5.1)].
 There were no life-threatening, fatal, or serious infusion reactions in this substudy.
+
+## 14.4 Relapsing-Remitting MS in Pediatric Patients 10 Years to less than 18 Years of Age
+
+The efficacy and safety of OCREVUS in pediatric patients 10 years to less than 18 years of age with relapsing-remitting multiple sclerosis (RRMS) was established in a randomized, double-blind, double-dummy clinical study (Study 5; NCT05123703 with a follow-up time of at least 24 weeks.
+Patients were randomized 1:1 to receive either OCREVUS intravenously according to the recommended dosage regimen [see Dosage and Administration (2.3)] or 0.5 mg fingolimod daily by mouth.
+Both treatment groups received placebo, either by mouth or via infusion, respectively.
+
+The primary outcome of Study 5 was ARR.
+Secondary outcome measures included the annualized rate of new or enlarging T2 hyperintense MRI lesions, and the mean number of T1 gadolinium (Gd)-enhancing MRI lesions at Week 12.
+
+In Study 5, 93 patients were randomized to the OCREVUS arm and 94 patients to the fingolimod arm.
+The duration of the study was variable for each patient, but all patients received double-blind treatment for at least 24 weeks.
+Patients were treated until the last randomized patient completed 24 weeks of double-blind treatment.
+The median (range) treatment duration for patients treated with OCREVUS was 72.1 (24.0-158.9) weeks and for patients treated with fingolimod was 70.9 (0.0-141.7) weeks.
+
+The baseline demographic and disease characteristics were balanced between the two treatment groups.
+At baseline, the median age was 15 years (range: 11–17 years).
+Patients were predominantly female (69%); 66% were White, 5% were Black or African American, 5% were multiracial, and race was unknown for 19%.
+The median weight of patients was 63.1 kg (range: 42.3–154.2 kg).
+The median EDSS score was 1.5 in both arms.
+
+In Study 5, OCREVUS demonstrated non-inferiority to fingolimod in reducing the ARR and superiority in reducing the annualized rate of new/enlarging T2 lesions during the double-blind period and reducing the number of Gd-enhancing T1 lesions at Week 12.
+Results for Study 5 are presented in Table 8.
+
+Table 8 Key Clinical and MRI Endpoints in Pediatric Patients with RRMS from Study 5
+
+| Clinical Endpoints |  |  |
+| --- | --- | --- |
+| Endpoints | Study 5 |  |
+| OCREVUS Intravenous InfusionBased on body weight [see Dosage and Administration (2.3)] N = 93 | Fingolimod 0.5 mg By Mouth N = 94Two patients were randomized to the fingolimod arm, but were not treated and did not contribute follow-up time to the estimate of the annualized relapse rate. |  |
+| Annualized Relapse Rate (Primary Endpoint)During the double-blind treatment period | 0.070 | 0.135 |
+| Relative Reduction | 48.3% |  |
+| Rate Ratio | 0.517 |  |
+|  | (95% Cl: 0.193-1.329)Based on the prespecified non-inferiority criteria, non-inferiority of ocrelizumab to fingolimod was demonstrated. |  |
+| MRI Endpoints |  |  |
+| Annualized rate of new and/or enlarging T2 hyperintense lesions per MRI scan | 3.778 | 7.235 |
+| Relative Reduction | 47.8% |  |
+|  | (p=0.001) |  |
+| Mean number of T1 Gd-enhancing lesions at Week 12 | 0.031 | 0.243 |
+| Relative Reduction | 87.2% |  |
+|  | (p=0.001) |  |

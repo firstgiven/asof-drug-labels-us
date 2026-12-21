@@ -40,11 +40,16 @@ The developmental and health benefits of breastfeeding should be considered alon
 
 Contraception
 
-Women of childbearing potential should use effective contraception while receiving OCREVUS and for 6 months after the last infusion of OCREVUS [see Clinical Pharmacology (12.3)].
+Females of reproductive potential should use effective contraception while receiving OCREVUS and for 6 months after the last infusion of OCREVUS [see Clinical Pharmacology (12.3)].
 
 ## 8.4 Pediatric Use
 
-Safety and effectiveness of OCREVUS in pediatric patients have not been established.
+The safety and effectiveness of OCREVUS for the treatment of relapsing-remitting MS have been established in pediatric patients 10 years of age and older who weigh 25 kg or more.
+Use of OCREVUS for this indication is supported by evidence from one randomized, double-blind clinical study in 187 pediatric patients (93 of whom received OCREVUS) and additional pharmacokinetic data in pediatric patients [see Clinical Pharmacology (12.3) and Clinical Studies (14.4)].
+
+The overall safety profile in pediatric patients 10 years of age and older receiving OCREVUS was generally consistent with that observed in adult patients [see Adverse Reactions (6.1)].
+
+Safety and effectiveness of OCREVUS have not been established in pediatric patients less than 10 years of age or who weigh less than 25 kg.
 
 ## 8.5 Geriatric Use
 
