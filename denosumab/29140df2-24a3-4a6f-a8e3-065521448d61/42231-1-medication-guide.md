@@ -13,4 +13,4 @@
 | What are the ingredients in Boncresa?Active ingredient: denosumab-mobz Inactive ingredients: glacial acetic acid, polysorbate 20, sorbitol, Water for Injection (USP), and sodium hydroxide Manufactured by: Amneal Pharmaceuticals LLC Piscataway, NJ 08854 Product of Spain US License No. 2241For more information, go to www.amneal.com or call Amneal Pharmaceuticals LLC at 1-877-835-5472. |
 
 This Medication Guide has been approved by the U.S. Food and Drug Administration.
-Revised: 09-2026-01
+Revised: 12/2026
