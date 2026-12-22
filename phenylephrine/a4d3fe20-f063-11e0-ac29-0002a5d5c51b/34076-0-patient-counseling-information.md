@@ -1,10 +1,9 @@
 # 17 PATIENT COUNSELING INFORMATION
 
-Advise patients not to touch the dropper tip to any surface as this may contaminate the solution.
 Inform patients they may experience sensitivity to light and should protect their eyes in bright illumination while their pupils are dilated.
 
 Distributed by: Paragon BioTeck, Inc. Bridgewater, NJ 08807 USA
 
-© 2023 Bausch & Lomb Incorporated or its affiliates
+© 2026 Bausch & Lomb Incorporated or its affiliates
 
-9792900
+9792901

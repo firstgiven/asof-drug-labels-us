@@ -2,13 +2,13 @@
 
 ## 5.1 Topical Ophthalmic Use
 
-Phenylephrine Hydrochloride Ophthalmic Solution, USP 2.5% and 10% is not indicated for injection.
+Phenylephrine Hydrochloride Ophthalmic Solution USP, 2.5% and 10%, is not for injection.
 
 ## 5.2 Cardiovascular Reactions
 
+Phenylephrine Hydrochloride Ophthalmic Solution USP, 2.5% should be used in patients with pre-existing cardiovascular diseases.
 There have been reports of serious cardiovascular reactions, including ventricular arrhythmias and myocardial infarctions, in patients using phenylephrine 10%.
 These episodes, some fatal, have usually occurred in patients with pre-existing cardiovascular diseases.
-Phenylephrine Hydrochloride Ophthalmic Solution, USP 2.5% should be used in these patients.
 
 ## 5.3 Elevation in Blood Pressure
 
@@ -20,3 +20,7 @@ The post-treatment blood pressure of patients with cardiac and endocrine disease
 ## 5.4 Rebound Miosis
 
 Rebound miosis has been reported one day after receiving phenylephrine ophthalmic solution, and re instillation of the drug produced a lesser mydriatic effect.
+
+## 5.5 Risk of Contamination
+
+Do not touch the dropper tip to the eye, eyelids, or any other surface as this may contaminate the solution.
