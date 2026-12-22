@@ -1,11 +1,19 @@
 # 8 USE IN SPECIFIC POPULATIONS
 
+.
+
 ## 8.1 Pregnancy
 
-Risk Summary There are no adequate and well-controlled studies of COSOPT PF in pregnant women to inform a drug-associated risk.
+Risk Summary
+
+There are no adequate and well-controlled studies of COSOPT PF in pregnant women to inform a drug-associated risk.
 No evidence of teratogenicity has been observed in mice, rat, and rabbits with dorzolamide hydrochloride or timolol at clinically relevant doses [see Data].
 
-Data Animal Data Oral administration of dorzolamide hydrochloride in pregnant rabbits at oral doses of ≥2.5 mg/kg/day (31 times the recommended human ophthalmic dose) revealed malformations of the vertebral bodies.
+Data
+
+Animal Data
+
+Oral administration of dorzolamide hydrochloride in pregnant rabbits at oral doses of ≥2.5 mg/kg/day (31 times the recommended human ophthalmic dose) revealed malformations of the vertebral bodies.
 These malformations occurred at doses that caused metabolic acidosis with decreased body weight gain in dams and decreased fetal weights.
 No treatment-related malformations were seen at 1 mg/kg/day (13 times the recommended human ophthalmic dose).
 
@@ -16,7 +24,9 @@ Increased fetal resorptions were also seen in rabbits at doses of 14,000 times t
 
 ## 8.2 Lactation
 
-Risk Summary It is not known whether dorzolamide hydrochloride and timolol are excreted in human milk.
+Risk Summary
+
+It is not known whether dorzolamide hydrochloride and timolol are excreted in human milk.
 Because many drugs are excreted in human milk, caution should be exercised when COSOPT PF is administered to a nursing woman.
 The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for COSOPT PF and any potential adverse effects on the breastfed child from COSOPT PF.
 
