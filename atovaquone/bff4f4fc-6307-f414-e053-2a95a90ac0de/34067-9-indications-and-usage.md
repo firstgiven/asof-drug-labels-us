@@ -1,6 +1,6 @@
 # 1 INDICATIONS AND USAGE
 
-## 1.1 Prevention of Pneumocystis jiroveciiPneumonia
+## 1.1 Prevention of Pneumocystis jirovecii Pneumonia
 
 Atovaquone oral suspension is indicated for the prevention of Pneumocystis jiroveciipneumonia (PCP) in adults and adolescents (aged 13 years and older) who cannot tolerate trimethoprim-sulfamethoxazole (TMP-SMX).
 
