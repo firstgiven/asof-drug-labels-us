@@ -14,6 +14,6 @@ Manufactured for:
 
 Micro Labs USA, Inc.
 
-Somerset, NJ 08873
+Princeton, NJ 08540
 
-Rev.11/ 2021
+Rev.12/2026

@@ -1,6 +1,6 @@
 # Medication Guide
 
-Clomipramine Hydrochloride (kloe mip' ra meen hye'' droe klor' ide) Capsules, USP
+Clomipramine Hydrochloride(kloe mip' ra meen hye'' droe klor' ide) Capsules, USP
 
 Antidepressant Medicines, Depression and other Serious Mental Illnesses, and Suicidal Thoughts or Actions
 
@@ -68,8 +68,8 @@ Do not take clomipramine hydrochloride capsules, USP if you:
 
 - take a monoamine oxidase inhibitor (MAOI).
   Ask your healthcare provider or pharmacist if you are not sure if you take an MAOI, including the antibiotic linezolid.
-  - Do not take an MAOI within 2 weeks of stopping clomipramine hydrochloride capsules, USP unless directed to do so by your physician.
-  - Do not start clomipramine hydrochloride capsules, USP if you stopped taking an MAOI in the last 2 weeks unless directed to do so by your physician.
+  - Do not take an MAOI within 2 weeks of stopping clomipramine hydrochloride capsules, USPunless directed to do so by your physician.
+  - Do not start clomipramine hydrochloride capsules, USPif you stopped taking an MAOI in the last 2 weeks unless directed to do so by your physician.
 
 What else do I need to know about antidepressant medicines?
 
@@ -93,4 +93,4 @@ This Medication Guide has been approved by the U.S. Food and Drug Administration
 
 Manufactured by: Micro Labs Limited Goa- 403 722, INDIA.
 
-Manufactured for: Micro Labs USA, Inc. Somerset, NJ 08873 Rev.11/2021
+Manufactured for: Micro Labs USA, Inc. Princeton, NJ 08540 Rev.12/2026
