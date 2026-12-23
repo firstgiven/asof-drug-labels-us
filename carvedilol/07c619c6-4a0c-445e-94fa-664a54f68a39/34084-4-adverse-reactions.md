@@ -4,31 +4,31 @@
 
 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared with rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 
-COREG has been evaluated for safety in subjects with heart failure (mild, moderate, and severe), in subjects with left ventricular dysfunction following myocardial infarction and in hypertensive subjects The observed adverse event profile was consistent with the pharmacology of the drug and the health status of the subjects in the clinical trials.
+COREG has been evaluated for safety in subjects with heart failure (mild, moderate, and severe), in subjects with left ventricular dysfunction following myocardial infarction and in hypertensive subjects.
+The observed adverse event profile was consistent with the pharmacology of the drug and the health status of the subjects in the clinical trials.
 Adverse events reported for each of these patient populations are provided below.
 Excluded are adverse events considered too general to be informative, and those not reasonably associated with the use of the drug because they were associated with the condition being treated or are very common in the treated population.
 Rates of adverse events were generally similar across demographic subsets (men and women, elderly and non-elderly, blacks and non-blacks).
 
 Heart Failure
 
-COREG has been evaluated for safety in heart failure in more than 4,500 subjects worldwide of whom more than 2,100 participated in placebo-controlled clinical trials.
+COREG has been evaluated for safety in heart failure in more than 4,500 subjects worldwide of whom more than 2,100 participated in placebo‑controlled clinical trials.
 Approximately 60% of the total treated population in placebo-controlled clinical trials received COREG for at least 6 months and 30% received COREG for at least 12 months.
 In the COMET trial, 1,511 subjects with mild-to-moderate heart failure were treated with COREG for up to 5.9 years (mean: 4.8 years).
-Both in U.S. clinical trials in mild-to- moderate heart failure that compared COREG in daily doses up to 100 mg (n = 765) with placebo (n = 437), and in a multinational clinical trial in severe heart failure (COPERNICUS) that compared COREG in daily doses up to 50 mg (n = 1,156) with placebo (n = 1,133), discontinuation rates for adverse experiences were similar in carvedilol and placebo subjects.
-In placebo-controlled clinical trials, the only cause of discontinuation greater than 1% and occurring more often on carvedilol was dizziness (1.3% on carvedilol, 0.6% on placebo in the COPERNICUS trial).
+Both in U.S. clinical trials in mild-to-moderate heart failure that compared COREG in daily doses up to 100 mg (n = 765) with placebo (n = 437), and in a multinational clinical trial in severe heart failure (COPERNICUS) that compared COREG in daily doses up to 50 mg (n = 1,156) with placebo (n = 1,133), discontinuation rates for adverse experiences were similar in carvedilol and placebo subjects.
+In placebo‑controlled clinical trials, the only cause of discontinuation greater than 1% and occurring more often on carvedilol was dizziness (1.3% on carvedilol, 0.6% on placebo in the COPERNICUS trial).
 
-Table 1 shows adverse events reported in subjects with mild‑to‑moderate heart failure enrolled in U.S. placebo‑controlled clinical trials, and with severe heart failure enrolled in the COPERNICUS trial.
-Shown are adverse events that occurred more frequently in drug‑treated subjects than placebo‑treated subjects with an incidence of greater than 3% in subjects treated with carvedilol regardless of causality.
-Median trial medication exposure was 6.3 months for both carvedilol and placebo subjects in the trials of mild‑to‑moderate heart failure and 10.4 months in the trial of subjects with severe heart failure.
+Table 1 shows adverse events reported in subjects with mild-to-moderate heart failure enrolled in U.S. placebo-controlled clinical trials, and with severe heart failure enrolled in the COPERNICUS trial.
+Shown are adverse events that occurred more frequently in drug-treated subjects than placebo-treated subjects with an incidence of greater than 3% in subjects treated with carvedilol regardless of causality.
+Median trial medication exposure was 6.3 months for both carvedilol and placebo subjects in the trials of mild-to-moderate heart failure and 10.4 months in the trial of subjects with severe heart failure.
 The adverse event profile of COREG observed in the long-term COMET trial was generally similar to that observed in the U.S. Heart Failure Trials.
 
 Table 1.
 Adverse Events (%) Occurring More Frequently with COREG than with Placebo in Subjects with Mild-to-Moderate Heart Failure (HF) Enrolled in U.S. Heart Failure Trials or in Subjects with Severe Heart Failure in the COPERNICUS Trial (Incidence >3% in Subjects Treated with Carvedilol, Regardless of Causality)
 
-| (n = 765) | (n = 437) | (n = 1,156) | (n = 1,133) |  |
+| COREG (n = 765) | Placebo (n = 437) | COREG (n = 1,156) | Placebo (n = 1,133) |  |
 | --- | --- | --- | --- | --- |
 | Body System/ Adverse Event | Mild-to-Moderate HF |  | Severe HF |  |
-| COREG | Placebo | COREG | Placebo |  |
 | Body as a Whole |  |  |  |  |
 | Asthenia | 7 | 7 | 11 | 9 |
 | Fatigue | 24 | 22 | — | — |
@@ -64,7 +64,7 @@ Adverse Events (%) Occurring More Frequently with COREG than with Placebo in Sub
 
 Cardiac failure and dyspnea were also reported in these trials, but the rates were equal or greater in subjects who received placebo.
 
-The following adverse events were reported with a frequency of greater than 1% but less than or equal to 3% and more frequently with COREG in either the U.S. placebo‑controlled trials in subjects with mild‑to‑moderate heart failure or in subjects with severe heart failure in the COPERNICUS trial.
+The following adverse events were reported with a frequency of greater than 1% but less than or equal to 3% and more frequently with COREG in either the U.S. placebo-controlled trials in subjects with mild-to-moderate heart failure or in subjects with severe heart failure in the COPERNICUS trial.
 
 Incidence greater than 1% to less than or equal to 3%
 
@@ -111,17 +111,16 @@ Approximately 36% of the total treated population received COREG for at least 6 
 Most adverse events reported during therapy with COREG were of mild to moderate severity.
 In U.S. controlled clinical trials directly comparing COREG in doses up to 50 mg (n = 1,142) with placebo (n = 462), 4.9% of subjects receiving COREG discontinued for adverse events versus 5.2% of placebo subjects.
 Although there was no overall difference in discontinuation rates, discontinuations were more common in the carvedilol group for postural hypotension (1% versus 0).
-The overall incidence of adverse events in U.S. placebo‑controlled trials increased with increasing dose of COREG.
+The overall incidence of adverse events in U.S. placebo-controlled trials increased with increasing dose of COREG.
 For individual adverse events this could only be distinguished for dizziness, which increased in frequency from 2% to 5% as total daily dose increased from 6.25 mg to 50 mg.
 
-Table 2 shows adverse events in U.S. placebo‑controlled clinical trials for hypertension that occurred with an incidence of greater than or equal to 1% regardless of causality and that were more frequent in drug‑treated subjects than placebo‑treated subjects.
+Table 2 shows adverse events in U.S. placebo-controlled clinical trials for hypertension that occurred with an incidence of greater than or equal to 1% regardless of causality and that were more frequent in drug-treated subjects than placebo-treated subjects.
 
 Table 2.
 Adverse Events (%) Occurring in U.S. Placebo-Controlled Hypertension Trials (Incidence ≥1%, Regardless of Causality)Shown are events with rate >1% rounded to nearest integer.
 
-| (n = 1,142) | (n = 462) |  |
+| Body System/ Adverse Event | COREG (n = 1,142) | Placebo (n = 462) |
 | --- | --- | --- |
-| Body System/Adverse Event | COREG | Placebo |
 | Cardiovascular |  |  |
 | Bradycardia | 2 | — |
 | Postural hypotension | 2 | — |
@@ -173,7 +172,7 @@ Laboratory Abnormalities
 Reversible elevations in serum transaminases (ALT or AST) have been observed during treatment with COREG.
 Rates of transaminase elevations (2 to 3 times the upper limit of normal) observed during controlled clinical trials have generally been similar between subjects treated with COREG and those treated with placebo.
 However, transaminase elevations, confirmed by rechallenge, have been observed with COREG.
-In a long-term, placebo- controlled trial in severe heart failure, subjects treated with COREG had lower values for hepatic transaminases than subjects treated with placebo, possibly because improvements in cardiac function induced by COREG led to less hepatic congestion and/or improved hepatic blood flow.
+In a long-term, placebo-controlled trial in severe heart failure, subjects treated with COREG had lower values for hepatic transaminases than subjects treated with placebo, possibly because improvements in cardiac function induced by COREG led to less hepatic congestion and/or improved hepatic blood flow.
 
 COREG has not been associated with clinically significant changes in serum potassium, total triglycerides, total cholesterol, HDL cholesterol, uric acid, blood urea nitrogen, or creatinine.
 No clinically relevant changes were noted in fasting serum glucose in hypertensive patients; fasting serum glucose was not evaluated in the heart failure clinical trials.

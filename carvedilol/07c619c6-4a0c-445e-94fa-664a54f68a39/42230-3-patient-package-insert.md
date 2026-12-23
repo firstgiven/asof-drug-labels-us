@@ -1,4 +1,10 @@
-# PATIENT INFORMATION COREG (Co-REG) (carvedilol) tablets
+# PATIENT INFORMATION
+
+COREG (Co-REG)
+
+(carvedilol)
+
+tablets
 
 Read the Patient Information that comes with COREG before you start taking it and each time you get a refill.
 There may be new information.
@@ -7,7 +13,7 @@ If you have any questions about COREG, ask your doctor or pharmacist.
 
 What is COREG?
 
-COREG is a prescription medicine that belongs to a group of medicines called "beta- blockers".
+COREG is a prescription medicine that belongs to a group of medicines called "beta-blockers".
 COREG is used, often with other medicines, for the following conditions:
 
 - to treat patients with certain types of heart failure
@@ -47,7 +53,7 @@ Tell your doctor about all of your medical conditions, including if you:
   Talk with your doctor about the best way to feed your baby if you are taking COREG.
 - are scheduled for surgery and will be given anesthetic agents.
 - are scheduled for cataract surgery and have taken or are currently taking COREG.
-- are taking prescription or over-the-counter medicines, vitamins, and herbal supplements.
+- are taking prescription or over‑the‑counter medicines, vitamins, and herbal supplements.
   COREG and certain other medicines can affect each other and cause serious side effects.
   COREG may affect the way other medicines work.
   Also, other medicines may affect how well COREG works.
@@ -64,7 +70,7 @@ If your doctor decides that you should stop taking COREG, your doctor may slowly
 - Take COREG exactly as prescribed.
   Your doctor will tell you how many tablets to take and how often.
   In order to minimize possible side effects, your doctor might begin with a low dose and then slowly increase the dose.
-  - Do not stop taking COREG and do not change the amount of COREG you take without talking to your doctor.
+- Do not stop taking COREG and do not change the amount of COREG you take without talking to your doctor.
 - Tell your doctor if you gain weight or have trouble breathing while taking COREG.
 - Take COREG with food.
 - If you miss a dose of COREG, take your dose as soon as you remember, unless it is time to take your next dose.
@@ -86,7 +92,7 @@ What are possible side effects of COREG?
 - Slow heartbeat.
 - Changes in your blood sugar.
   If you have diabetes, tell your doctor if you have any changes in your blood sugar levels.
-- COREG may hide some of the symptoms of low blood sugar, especially a fast heartbeat.
+  COREG may hide some of the symptoms of low blood sugar, especially a fast heartbeat.
 - COREG may mask the symptoms of hyperthyroidism (overactive thyroid).
 - Worsening of severe allergic reactions.
 - Rare but serious allergic reactions (including hives or swelling of the face, lips, tongue, and/or throat that may cause difficulty in breathing or swallowing) have happened in patients who were on COREG.
@@ -137,8 +143,6 @@ COREG is a trademark used under license by Waylis Therapeutics LLC.
 
 Manufactured for
 
-Waylis Therapeutics LLC
+Waylis Therapeutics LLC Rahway, NJ 07065
 
-Wixom, MI 48393
-
-October 2023
+Rev.: 06/2026

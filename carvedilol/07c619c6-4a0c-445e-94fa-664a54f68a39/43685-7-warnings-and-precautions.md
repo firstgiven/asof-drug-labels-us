@@ -18,9 +18,9 @@ If pulse rate drops below 55 beats per minute, the dosage should be reduced.
 
 ## 5.3 Hypotension
 
-In clinical trials of primarily mild‑to‑moderate heart failure, hypotension and postural hypotension occurred in 9.7% and syncope in 3.4% of subjects receiving COREG compared with 3.6% and 2.5% of placebo subjects, respectively.
-The risk for these events was highest during the first 30 days of dosing, corresponding to the up‑titration period and was a cause for discontinuation of therapy in 0.7% of subjects receiving COREG, compared with 0.4% of placebo subjects.
-In a long‑term, placebo‑controlled trial in severe heart failure (COPERNICUS), hypotension and postural hypotension occurred in 15.1% and syncope in 2.9% of heart failure subjects receiving COREG compared with 8.7% and 2.3% of placebo subjects, respectively.
+In clinical trials of primarily mild-to-moderate heart failure, hypotension and postural hypotension occurred in 9.7% and syncope in 3.4% of subjects receiving COREG compared with 3.6% and 2.5% of placebo subjects, respectively.
+The risk for these events was highest during the first 30 days of dosing, corresponding to the up-titration period and was a cause for discontinuation of therapy in 0.7% of subjects receiving COREG, compared with 0.4% of placebo subjects.
+In a long-term, placebo-controlled trial in severe heart failure (COPERNICUS), hypotension and postural hypotension occurred in 15.1% and syncope in 2.9% of heart failure subjects receiving COREG compared with 8.7% and 2.3% of placebo subjects, respectively.
 These events were a cause for discontinuation of therapy in 1.1% of subjects receiving COREG, compared with 0.8% of placebo subjects.
 
 Postural hypotension occurred in 1.8% and syncope in 0.1% of hypertensive subjects, primarily following the initial dose or at the time of dose increase and was a cause for discontinuation of therapy in 1% of subjects.
@@ -57,7 +57,7 @@ The dosing recommendations should be followed closely and the dose should be low
 ## 5.6 Effects on Blood Sugar
 
 Beta-blockers may prevent early warning signs of hypoglycemia, such as tachycardia, and increase the risk for severe or prolonged hypoglycemia at any time during treatment, especially in patients with diabetes mellitus or children and patients who are fasting (i.e., surgery, not eating regularly, or are vomiting).
-If severe hypoglycemia occurs, patients should be instructed to seek emergency treatment.
+If severe hypoglycemia occurs, patients should be instructed to see emergency treatment.
 
 In patients with heart failure and diabetes, carvedilol therapy may lead to worsening hyperglycemia, which responds to intensification of hypoglycemic therapy.
 It is recommended that blood glucose be monitored when carvedilol dosing is initiated, adjusted, or discontinued.
@@ -75,7 +75,7 @@ Caution should be exercised in such individuals.
 Rarely, use of carvedilol in patients with heart failure has resulted in deterioration of renal function.
 Patients at risk appear to be those with low blood pressure (systolic blood pressure less than 100 mm Hg), ischemic heart disease and diffuse vascular disease, and/or underlying renal insufficiency.
 Renal function has returned to baseline when carvedilol was stopped.
-In patients with these risk factors, it is recommended that renal function be monitored during up-titration of carvedilol and the drug discontinued or dosage reduced if worsening of renal function occurs.
+In patients with these risk factors it is recommended that renal function be monitored during up-titration of carvedilol and the drug discontinued or dosage reduced if worsening of renal function occurs.
 
 ## 5.9 Major Surgery
 

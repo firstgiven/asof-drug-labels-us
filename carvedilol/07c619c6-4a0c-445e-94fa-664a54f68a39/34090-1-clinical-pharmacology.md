@@ -11,16 +11,16 @@ Heart Failure
 
 The basis for the beneficial effects of COREG in heart failure is not established.
 
-Two placebo‑controlled trials compared the acute hemodynamic effects of COREG with baseline measurements in 59 and 49 subjects with NYHA class II‑IV heart failure receiving diuretics, ACE inhibitors, and digitalis.
+Two placebo-controlled trials compared the acute hemodynamic effects of COREG with baseline measurements in 59 and 49 subjects with NYHA class II-IV heart failure receiving diuretics, ACE inhibitors, and digitalis.
 There were significant reductions in systemic blood pressure, pulmonary artery pressure, pulmonary capillary wedge pressure, and heart rate.
 Initial effects on cardiac output, stroke volume index, and systemic vascular resistance were small and variable.
 
 These trials measured hemodynamic effects again at 12 to 14 weeks.
 COREG significantly reduced systemic blood pressure, pulmonary artery pressure, right atrial pressure, systemic vascular resistance, and heart rate, while stroke volume index was increased.
 
-Among 839 subjects with NYHA class II‑III heart failure treated for 26 to 52 weeks in 4 U.S. placebo‑controlled trials, average left ventricular ejection fraction (EF) measured by radionuclide ventriculography increased by 9 EF units (%) in subjects receiving COREG and by 2 EF units in placebo subjects at a target dose of 25 to 50 mg twice daily.
+Among 839 subjects with NYHA class II-III heart failure treated for 26 to 52 weeks in 4 U.S. placebo-controlled trials, average left ventricular ejection fraction (EF) measured by radionuclide ventriculography increased by 9 EF units (%) in subjects receiving COREG and by 2 EF units in placebo subjects at a target dose of 25 to 50 mg twice daily.
 The effects of carvedilol on ejection fraction were related to dose.
-Doses of 6.25 mg twice daily, 12.5 mg twice daily, and 25 mg twice daily were associated with placebo‑corrected increases in EF of 5 EF units, 6 EF units, and 8 EF units, respectively; each of these effects were nominally statistically significant.
+Doses of 6.25 mg twice daily, 12.5 mg twice daily, and 25 mg twice daily were associated with placebo-corrected increases in EF of 5 EF units, 6 EF units, and 8 EF units, respectively; each of these effects were nominally statistically significant.
 
 Left Ventricular Dysfunction following Myocardial Infarction
 
@@ -54,7 +54,7 @@ When administered with food, the rate of absorption is slowed, as evidenced by a
 Taking COREG with food should minimize the risk of orthostatic hypotension.
 
 Carvedilol is extensively metabolized.
-Following oral administration of radiolabeled carvedilol to healthy volunteers, carvedilol accounted for only about 7% of the total radioactivity in plasma as measured by area under the curve (AUC).
+Following oral administration of radiolabelled carvedilol to healthy volunteers, carvedilol accounted for only about 7% of the total radioactivity in plasma as measured by area under the curve (AUC).
 Less than 2% of the dose was excreted unchanged in the urine.
 Carvedilol is metabolized primarily by aromatic ring oxidation and glucuronidation.
 The oxidative metabolites are further metabolized by conjugation via glucuronidation and sulfation.
@@ -65,10 +65,10 @@ Based on preclinical studies, the 4'-hydroxyphenyl metabolite is approximately 1
 Compared with carvedilol, the 3 active metabolites exhibit weak vasodilating activity.
 Plasma concentrations of the active metabolites are about one-tenth of those observed for carvedilol and have pharmacokinetics similar to the parent.
 
-Carvedilol undergoes stereoselective first-pass metabolism with plasma levels of R(+)- carvedilol approximately 2 to 3 times higher than S(-)-carvedilol following oral administration in healthy subjects.
-The mean apparent terminal elimination half-lives for R(+)-carvedilol range from 5 to 9 hours compared with 7 to 11 hours for the S(-)- enantiomer.
+Carvedilol undergoes stereoselective first-pass metabolism with plasma levels of R(+)-carvedilol approximately 2 to 3 times higher than S(-)-carvedilol following oral administration in healthy subjects.
+The mean apparent terminal elimination half-lives for R(+)-carvedilol range from 5 to 9 hours compared with 7 to 11 hours for the S(-)-enantiomer.
 
-The primary P450 enzymes responsible for the metabolism of both R(+) and S(-)- carvedilol in human liver microsomes were CYP2D6 and CYP2C9 and to a lesser extent YP3A4, 2C19, 1A2, and 2E1.
+The primary P450 enzymes responsible for the metabolism of both R(+) and S(-)-carvedilol in human liver microsomes were CYP2D6 and CYP2C9 and to a lesser extent CYP3A4, 2C19, 1A2, and 2E1.
 CYP2D6 is thought to be the major enzyme in the 4'- and 5'-hydroxylation of carvedilol, with a potential contribution from 3A4.
 CYP2C9 is thought to be of primary importance in the O-methylation pathway of S(-)-carvedilol.
 
@@ -85,9 +85,9 @@ Plasma clearance ranges from 500 to 700 mL/min.
 
 Heart Failure
 
-Steady‑state plasma concentrations of carvedilol and its enantiomers increased proportionally over the 6.25- to 50- mg dose range in subjects with heart failure.
+Steady-state plasma concentrations of carvedilol and its enantiomers increased proportionally over the 6.25- to 50- mg dose range in subjects with heart failure.
 Compared with healthy subjects, subjects with heart failure had increased mean AUC and Cmax values for carvedilol and its enantiomers, with up to 50% to 100% higher values observed in 6 subjects with NYHA class IV heart failure.
-The mean apparent terminal elimination half‑life for carvedilol was similar to that observed in healthy subjects.
+The mean apparent terminal elimination half-life for carvedilol was similar to that observed in healthy subjects.
 
 Geriatric
 
@@ -105,7 +105,7 @@ Based on mean AUC data, approximately 40% to 50% higher plasma concentrations of
 However, the ranges of AUC values were similar for both groups.
 Changes in mean peak plasma levels were less pronounced, approximately 12% to 26% higher in subjects with impaired renal function.
 
-Consistent with its high degree of plasma protein‑binding, carvedilol does not appear to be cleared significantly by hemodialysis.
+Consistent with its high degree of plasma protein-binding, carvedilol does not appear to be cleared significantly by hemodialysis.
 
 ## 12.5 Drug-Drug Interactions
 
@@ -113,7 +113,7 @@ Since carvedilol undergoes substantial oxidative metabolism, the metabolism and 
 
 Amiodarone
 
-In a pharmacokinetic trial conducted in 106 Japanese subjects with heart failure, coadministration of small loading and maintenance doses of amiodarone with carvedilol resulted in at least a 2-fold increase in the steady-state trough concentrations of S(-)- carvedilol [see Drug Interactions (7.6)].
+In a pharmacokinetic trial conducted in 106 Japanese subjects with heart failure, coadministration of small loading and maintenance doses of amiodarone with carvedilol resulted in at least a 2-fold increase in the steady-state trough concentrations of S(-)-carvedilol [see Drug Interactions (7.6)].
 
 Cimetidine
 

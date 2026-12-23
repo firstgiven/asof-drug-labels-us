@@ -9,7 +9,7 @@ Prior to initiation of COREG, it is recommended that fluid retention be minimize
 The recommended starting dose of COREG is 3.125 mg twice daily for 2 weeks.
 If tolerated, patients may have their dose increased to 6.25, 12.5, and 25 mg twice daily over successive intervals of at least 2 weeks.
 Patients should be maintained on lower doses if higher doses are not tolerated.
-A maximum dose of 50 mg twice daily has been administered to patients with mild-to-moderate heart failure weighing over 85 kg (187 lbs.).
+A maximum dose of 50 mg twice daily has been administered to patients with mild-to-moderate heart failure weighing over 85 kg (187 lbs).
 
 Patients should be advised that initiation of treatment and (to a lesser extent) dosage increases may be associated with transient symptoms of dizziness or lightheadedness (and rarely syncope) within the first hour after dosing.
 During these periods, patients should avoid situations such as driving or hazardous tasks, where symptoms could result in injury.
@@ -25,7 +25,6 @@ Episodes of dizziness or fluid retention during initiation of COREG can generall
 ## 2.2 Left Ventricular Dysfunction following Myocardial Infarction
 
 DOSAGE MUST BE INDIVIDUALIZED AND MONITORED DURING UP-TITRATION.
-
 Treatment with COREG may be started as an inpatient or outpatient and should be started after the patient is hemodynamically stable and fluid retention has been minimized.
 It is recommended that COREG be started at 6.25 mg twice daily and increased after 3 to 10 days, based on tolerability, to 12.5 mg twice daily, then again to the target dose of 25 mg twice daily.
 A lower starting dose may be used (3.125 mg twice daily) and/or the rate of up-titration may be slowed if clinically indicated (e.g., due to low blood pressure or heart rate, or fluid retention).

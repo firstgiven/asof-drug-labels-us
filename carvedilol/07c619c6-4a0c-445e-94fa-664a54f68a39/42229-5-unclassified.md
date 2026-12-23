@@ -1,7 +1,5 @@
 Manufactured for
 
-Waylis Therapeutics LLC
+Waylis Therapeutics LLC Rahway, NJ 07065
 
-Wixom, MI 48393
-
-October 2023
+Rev.: 06/2026

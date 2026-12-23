@@ -11,8 +11,8 @@ For excessive bradycardia: Atropine, 2 mg IV.
 To support cardiovascular function: Glucagon, 5 to 10 mg IV rapidly over 30 seconds, followed by a continuous infusion of 5 mg per hour; sympathomimetics (dobutamine, isoprenaline, adrenaline) at doses according to body weight and effect.
 
 If peripheral vasodilation dominates, it may be necessary to administer adrenaline or noradrenaline with continuous monitoring of circulatory conditions.
-For therapy- resistant bradycardia, pacemaker therapy should be performed.
-For bronchospasm, β- sympathomimetics (as aerosol or IV) or aminophylline IV should be given.
+For therapy-resistant bradycardia, pacemaker therapy should be performed.
+For bronchospasm, β-sympathomimetics (as aerosol or IV) or aminophylline IV should be given.
 In the event of seizures, slow IV injection of diazepam or clonazepam is recommended.
 
 NOTE: In the event of severe intoxication where there are symptoms of shock, treatment with antidotes must be continued for a sufficiently long period of time consistent with the 7- to 10-hour half-life of carvedilol.

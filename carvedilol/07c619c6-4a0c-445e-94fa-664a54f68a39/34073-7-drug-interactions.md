@@ -10,7 +10,7 @@ Retrospective analysis of side effects in clinical trials showed that poor 2D6 m
 Patients taking a β-blocker and a drug that can deplete catecholamines (e.g., reserpine and monoamine oxidase inhibitors) should be observed closely for signs of hypotension and/or severe bradycardia.
 
 Concomitant administration of clonidine with a β-blocker may cause hypotension and bradycardia.
-When concomitant treatment with a β-blocker and clonidine is to be terminated, the β-blocker should be discontinued first.
+When concomitant treatment with β-blocker and clonidine is to be terminated, the β-blocker should be discontinued first.
 Clonidine therapy can then be discontinued several days later by gradually decreasing the dosage.
 
 ## 7.3 Cyclosporine
@@ -34,7 +34,7 @@ Cimetidine increased AUC by about 30% but caused no change in Cmax [see Clinical
 
 ## 7.6 Amiodarone
 
-Amiodarone and its metabolite desethyl amiodarone, inhibitors of CYP2C9, and P- glycoprotein increased concentrations of the S(-)-enantiomer of carvedilol by at least 2 fold [see Clinical Pharmacology (12.5)].
+Amiodarone and its metabolite desethyl amiodarone, inhibitors of CYP2C9, and P-glycoprotein increased concentrations of the S(-)-enantiomer of carvedilol by at least 2 fold [see Clinical Pharmacology (12.5)].
 The concomitant administration of amiodarone or other CYP2C9 inhibitors such as fluconazole with COREG may enhance the β-blocking activity resulting in further slowing of the heart rate or cardiac conduction.
 Patients should be observed for signs of bradycardia or heart block, particularly when one agent is added to pre-existing treatment with the other.
 
