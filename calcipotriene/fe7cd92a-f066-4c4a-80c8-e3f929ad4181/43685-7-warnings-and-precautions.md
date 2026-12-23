@@ -13,7 +13,7 @@ For external use only.
 Keep out of the reach of children.
 Always wash hands thoroughly after use.
 
-Transient, rapidly reversible elevation of serum calcium has occurred with use of Calcipotriene Ointment.
+Reversible elevation of serum calcium has occurred with use of Calcipotriene Ointment.
 If elevation in serum calcium outside the normal range should occur, discontinue treatment until normal calcium levels are restored.
 
 ## Information for Patients

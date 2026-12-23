@@ -10,6 +10,9 @@ Once daily dosing has not been shown to be superior in safety to twice daily dos
 
 ## Postmarketing Experience
 
+The following adverse reactions have been identified during post approval use of Calcipotriene Ointment.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-The following adverse reactions associated with the use of Calcipotriene Ointment have been identified post-approval: contact dermatitis, including allergic contact dermatitis.
+Renal and urinary disorders: hypercalciuria
+
+Skin and subcutaneous tissue disorders: application site edema, application site pain, contact dermatitis (including allergic contact dermatitis), depigmentation, hypopigmentation, photosensitivity, rash (including erythematous, maculo-papular, and pustular), and urticaria.

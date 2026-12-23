@@ -11,5 +11,5 @@ Although there was a numerical difference in comparison across studies, twice da
 
 Over 400 patients have been treated in open label clinical studies of Calcipotriene Ointment for periods of up to one year.
 In half of these studies, patients who previously had not responded well to Calcipotriene Ointment were excluded.
-The adverse events in these extended studies included skin irritation in approximately 25% of patients and worsening of psoriasis in approximately 10% of patients.
+The adverse reactions in these extended studies included skin irritation in approximately 25% of patients and worsening of psoriasis in approximately 10% of patients.
 In one of these open label studies, half of the patients no longer required Calcipotriene Ointment by 16 weeks of treatment, because of satisfactory therapeutic results.

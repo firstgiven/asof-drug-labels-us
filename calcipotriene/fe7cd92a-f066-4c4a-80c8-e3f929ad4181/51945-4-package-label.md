@@ -1,9 +1,9 @@
 # PRINCIPAL DISPLAY PANEL - 60 g Tube Carton
 
+PRASCO
+
 NDC 66993-878-61 NET WT.
 60 g
-
-PRASCO
 
 Calcipotriene Ointment, 0.005%
 

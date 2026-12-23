@@ -12,4 +12,4 @@ Ireland
 
 To report SUSPECTED ADVERSE REACTIONS, contact LEO Pharma Inc. at 1-877-494-4536 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.
 
-Revised 06/2019
+Revised 10/2025
