@@ -1,24 +1,24 @@
 # 17 PATIENT COUNSELING INFORMATION
 
-See FDA-Approved Patient Labeling (Medication Guide)
+Advise the patient to read the FDA-approved patient labeling (Medication Guide).
 
 Patients should be informed of the following:
 
 ## 17.1 Use in Men with Known or Suspected Prostate or Breast Cancer
 
-Men with known or suspected prostate or breast cancer should not use testosterone gel 1% [see Contraindications (4) and Warnings and Precautions (5.1)].
+Men with known or suspected prostate or breast cancer should not use testosterone gel 1% [see Contraindications (4) and Warnings and Precautions (5.4)].
 
 ## 17.2 Potential for Secondary Exposure to Testosterone and Steps to Prevent Secondary Exposure
 
-Secondary exposure to testosterone in children and women can occur with the use of testosterone gel in men [see Warnings and Precautions (5.2)].
+Secondary exposure to testosterone in children and women can occur with the use of testosterone gel in men [see Warnings and Precautions (5.1)].
 Cases of secondary exposure to testosterone have been reported in children.
 
 Physicians should advise patients of the reported signs and symptoms of secondary exposure which may include the following:
 
-- In children; unexpected sexual development including inappropriate enlargement of the penis or clitoris, premature development of pubic hair, increased erections, and aggressive behavior
+- In children; unexpected sexual development including inappropriate enlargement of the penis or clitoris, premature development of pubic hair, increased erections, and aggressive behavior.
 - In women; changes in hair distribution, increase in acne, or other signs of testosterone effects
-- The possibility of secondary exposure to testosterone gel should be brought to the attention of a healthcare provider
-- Testosterone gel 1% should be promptly discontinued until the cause of virilization is identified
+- The possibility of secondary exposure to testosterone gel should be brought to the attention of a healthcare provider.
+- Testosterone gel 1% should be promptly discontinued until the cause of virilization is identified.
 
 Strict adherence to the following precautions is advised to minimize the potential for secondary exposure to testosterone from testosterone gel in men [see Medication Guide]:
 
@@ -27,9 +27,21 @@ Strict adherence to the following precautions is advised to minimize the potenti
   - Wash hands with soap and water after application
   - Cover the application site(s) with clothing after the gel has dried
   - Wash the application site(s) thoroughly with soap and water prior to any situation where skin-to-skin contact of the application site with another person is anticipated
-  - In the event that unwashed or unclothed skin to which testosterone gel 1% has been applied comes in contact with the skin of another person, the general area of contact on the other person should be washed with soap and water as soon as possible [see Dosage and Administration (2.2), Warnings and Precautions (5.2) and Clinical Pharmacology (12.3)].
+  - In the event that unwashed or unclothed skin to which testosterone gel 1% has been applied comes in contact with the skin of another person, the general area of contact on the other person should be washed with soap and water as soon as possible [see Dosage and Administration (2.2), Warnings and Precautions (5.1) and Clinical Pharmacology (12.3)].
 
-## 17.3 Potential Adverse Reactions with Androgens
+## 17.3 Potential for Venous Thromboembolism
+
+Inform patients that testosterone gel 1% can cause venous thromboembolism.
+Advise patients of the signs and symptoms of venous thromboembolism, which may include the following: lower limb pain, edema, or erythema; and dyspnea or chest pain.
+Advise patients to promptly report the signs and symptoms of venous thromboembolism, discontinue use of testosterone gel 1%, and seek urgent medical care.
+
+## 17.4 Potential for Increase in Blood Pressure
+
+Inform patients that testosterone gel 1.62% can increase BP which can increase cardiovascular risk over time.
+Instruct patients about the importance of monitoring BP periodically while on testosterone gel 1%.
+If BP increases while on testosterone gel 1%, antihypertensive medications may need to be started, added, or adjusted to control BP, or testosterone gel 1% may need to be discontinued.
+
+## 17.5 Potential Adverse Reactions with Androgens
 
 Patients should be informed that treatment with androgens may lead to adverse reactions which include:
 
@@ -38,7 +50,7 @@ Patients should be informed that treatment with androgens may lead to adverse re
 - Too frequent or persistent erections of the penis.
 - Nausea, vomiting, changes in skin color, or ankle swelling.
 
-## 17.4 Patients Should Be Advised of the Following Instructions for Use:
+## 17.6 Patients Should Be Advised of the Following Instructions for Use
 
 - Read the Medication Guide before starting testosterone gel 1% therapy and to reread it each time the prescription is renewed
 - Testosterone gel 1% should be applied and used appropriately to maximize the benefits and to minimize the risk of secondary exposure in children and women
@@ -52,4 +64,4 @@ Patients should be informed that treatment with androgens may lead to adverse re
 
 Distributed by: Prasco Laboratories Mason, OH 45040 USA
 
-Revised December 2024
+Revised October, 2026

@@ -12,10 +12,10 @@ Upon completion of the initial study, 163 enrolled and 162 patients received tre
 
 Mean peak, trough and average serum testosterone concentrations within the normal range (298-1043 ng/dL) were achieved on the first day of treatment with doses of 50 mg and 100 mg of testosterone gel 1%.
 In patients continuing on testosterone gel 1% 50 mg and 100 mg, these mean testosterone concentrations were maintained within the normal range for the 180-day duration of the original study.
-Figure 3 summarizes the 24-hour pharmacokinetic profiles of testosterone administered as testosterone gel 1% for 30, 90 and 180 days.
+Figure 2 summarizes the 24-hour pharmacokinetic profiles of testosterone administered as testosterone gel 1% for 30, 90 and 180 days.
 Testosterone concentrations were maintained as long as the patient continued to properly apply the prescribed testosterone gel 1% treatment.
 
-Figure 3: Mean Steady-State Testosterone Concentrations in Patients with Once-Daily Testosterone Gel 1% Therapy
+Figure 2: Mean Steady-State Testosterone Concentrations in Patients with Once-Daily Testosterone Gel 1% Therapy
 
 Table 5 summarizes the mean testosterone concentrations on Treatment Day 180 for patients receiving 50 mg, 75 mg, or 100 mg of testosterone gel 1%.
 The 75 mg dose produced mean concentrations intermediate to those produced by 50 mg and 100 mg of testosterone gel 1%.
@@ -40,7 +40,7 @@ In men with hypergonadotropic hypogonadism, serum levels of LH and FSH fell in a
 
 ## 14.2 Phototoxicity in Humans
 
-The phototoxic potential of testosterone gel 1 % was evaluated in a double-blind, single-dose study in 27 subjects with photosensitive skin types.
+The phototoxic potential of testosterone gel 1% was evaluated in a double-blind, single-dose study in 27 subjects with photosensitive skin types.
 The Minimal Erythema Dose (MED) of ultraviolet radiation was determined for each subject.
 A single 24 (+1) hour application of duplicate patches containing test articles (placebo gel, testosterone gel, or saline) was made to naive skin sites on Day 1.
 On Day 2, each subject received five exposure times of ultraviolet radiation, each exposure being 25% greater than the previous one.

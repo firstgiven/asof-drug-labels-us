@@ -3,7 +3,7 @@
 ## 12.1 Mechanism of Action
 
 Endogenous androgens, including testosterone and dihydrotestosterone (DHT), are responsible for the normal growth and development of the male sex organs and for maintenance of secondary sex characteristics.
-These effects include the growth and maturation of prostate, seminal vesicles, penis and scrotum; the development of male hair distribution, such as facial, pubic, chest and axillary hair; laryngeal enlargement, vocal chord thickening, alterations in body musculature and fat distribution.
+These effects include the growth and maturation of prostate, seminal vesicles, penis and scrotum; the development of male hair distribution, such as facial, pubic, chest and axillary hair; laryngeal enlargement, vocal cord thickening, alterations in body musculature and fat distribution.
 Testosterone and DHT are necessary for the normal development of secondary sex characteristics.
 
 Male hypogonadism, a clinical syndrome resulting from insufficient secretion of testosterone, has two main etiologies.
@@ -18,7 +18,7 @@ No specific pharmacodynamic studies were conducted using testosterone gel 1%.
 Absorption
 
 Testosterone gel 1% delivers physiologic amounts of testosterone, producing circulating testosterone concentrations that approximate normal concentrations (298 - 1043 ng/dL) seen in healthy men.
-Testosterone gel 1% provides continuous transdermal delivery of testosterone for 24 hours following a single application to intact, clean, dry skin of the shoulders, upper arms and/or abdomen.
+Testosterone gel 1% provides continuous topical delivery of testosterone for 24 hours following a single application to intact, clean, dry skin of the shoulders, upper arms and/or abdomen.
 
 Testosterone gel 1% is a hydroalcoholic formulation that dries quickly when applied to the skin surface.
 The skin serves as a reservoir for the sustained release of testosterone into the systemic circulation.
@@ -28,10 +28,10 @@ Absorption of testosterone into the blood continues for the entire 24-hour dosin
 Serum concentrations approximate the steady-state concentration by the end of the first 24 hours and are at steady state by the second or third day of dosing.
 
 With single daily applications of testosterone gel 1%, follow-up measurements 30, 90 and 180 days after starting treatment have confirmed that serum testosterone concentrations are generally maintained within the eugonadal range.
-Figure 2 summarizes the 24-hour pharmacokinetic profiles of testosterone for hypogonadal men (less than 300 ng/dL) maintained on testosterone gel 1% 50 mg or 100 mg for 30 days.
-The average (± SD) daily testosterone concentration produced by testosterone gel 1% 100 mg on Day 30 was 792 (± 294) ng/dL and by testosterone gel 1% 50 mg 566 (± 262) ng/dL.
+Figure 1 summarizes the 24-hour pharmacokinetic profiles of testosterone for hypogonadal men (less than 300 ng/dL) maintained on testosterone gel 1% 50 mg or 100 mg for 30 days.
+The average (± SD) daily testosterone concentration produced by testosterone gel 1% 100 mg on Day 30 was 792 (± 294) ng/dL and by testosterone gel 1% 50 mg 566 (±262) ng/dL.
 
-Figure 2: Mean (± SD) Steady-State Serum Testosterone Concentrations on Day 30 in Patients Applying Testosterone Gel 1% Once Daily
+Figure 1: Mean (± SD) Steady-State Serum Testosterone Concentrations on Day 30 in Patients Applying Testosterone Gel 1% Once Daily
 
 Distribution
 

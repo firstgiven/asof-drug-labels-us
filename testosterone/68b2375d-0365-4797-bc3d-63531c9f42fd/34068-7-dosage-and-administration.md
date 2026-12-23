@@ -2,7 +2,7 @@
 
 Dosage and Administration for testosterone gel 1% differs from testosterone gel 1.62%.
 For dosage and administration of testosterone gel 1.62% refer to its full prescribing information.
-(2)
+[see Dosage and Administration (2)]
 
 Prior to initiating testosterone gel 1%, confirm the diagnosis of hypogonadism by ensuring that serum testosterone concentrations have been measured in the morning on at least two separate days and that these serum testosterone concentrations are below the normal range.
 
@@ -16,7 +16,7 @@ If the serum testosterone concentration exceeds the normal range, the daily test
 If the serum testosterone concentration consistently exceeds the normal range at a daily dose of 50 mg, testosterone gel 1% therapy should be discontinued.
 In addition, serum testosterone concentrations should be assessed periodically.
 
-The application site and dose of testosterone gel 1% are not interchangeable with other topical testosterone products.
+The application site and dose of testosterone gel 1% are not substitutable with other topical testosterone products.
 
 ## 2.2 Administration Instructions
 
@@ -25,13 +25,11 @@ Area of application should be limited to the area that will be covered by the pa
 Do not apply testosterone gel 1% to any other part of the body including the genitals, chest, armpits (axillae), knees, or back.
 Testosterone gel 1% should be evenly distributed between the right and left upper arms/shoulders or both sides of the abdomen.
 
-The prescribed daily dose of testosterone gel 1% should be applied to the right and left upper arms/shoulders and/or right/left abdomen as shown in the shaded areas in the figure below.
-
-Figure 1: Application Locations for Testosterone Gel 1%
+The prescribed daily dose of testosterone gel 1% should be applied to the right and left upper arms/shoulders and/or right/left abdomen as shown in the shaded areas in the figures below.
 
 After applying the gel, the application site should be allowed to dry prior to dressing.
 Hands should be washed thoroughly with soap and water after application.
-Avoid fire, flames or smoking until the gel has dried since alcohol based products, including testosterone gel 1%, are flammable.
+Avoid fire, flames or smoking until the gel has dried since alcohol-based products, including testosterone gel 1%, are flammable.
 
 The patient should be advised to avoid swimming or showering for at least 5 hours after the application of testosterone gel 1%.
 
@@ -65,5 +63,5 @@ Strict adherence to the following precautions is advised in order to minimize th
 - Children and women should avoid contact with unwashed or unclothed application site(s) of men using testosterone gel 1%.
 - Patients should wash hands with soap and water immediately after application of testosterone gel 1%.
 - Patients should cover the application site(s) with clothing (e.g., a T-shirt) after the gel has dried.
-- Prior to situation in which direct skin-to-skin contact is anticipated, patients should wash the application site thoroughly with soap and water to remove any testosterone residue.
+- Prior to situations in which direct skin-to-skin contact is anticipated, patients should wash the application site thoroughly with soap and water to remove any testosterone residue.
 - In the event that unwashed or unclothed skin to which testosterone gel 1% has been applied comes in direct contact with the skin of another person, the general area of contact on the other person should be washed with soap and water as soon as possible.

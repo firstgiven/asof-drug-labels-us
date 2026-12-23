@@ -21,7 +21,7 @@ Dispense the enclosed Medication Guide to each patient.
 This package contains 2 multi-dose pumps.
 Each pump is capable of dispensing 75 g or 60 metered 1.25 g doses.
 
-# Testosterone Gel 1% 25g Unit Dose
+# Testosterone Gel 1% 25 g Unit Dose
 
 NDC 66993-954-30 30 Unit-dose Packets Rx Only
 
@@ -36,7 +36,7 @@ Dispense the enclosed Medication Guide to each patient. *See accompanying packet
 
 Clear, colorless gel provides transdermal delivery of testosterone through the skin of the shoulders, upper arms, or abdomen.*
 
-# Testosterone Gel 1% 50g Unit Dose
+# Testosterone Gel 1% 50 g Unit Dose
 
 NDC 66993-955-30 30 Unit-dose Packets Rx Only
 

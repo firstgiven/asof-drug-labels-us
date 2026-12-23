@@ -1,6 +1,6 @@
 # 11 DESCRIPTION
 
-Testosterone gel 1% is a clear, colorless hydroalcoholic gel containing testosterone.
+Testosterone gel 1% for topical use is a clear, colorless hydroalcoholic gel containing testosterone.
 
 The active pharmacologic ingredient in testosterone gel 1% is testosterone, an androgen.
 Testosterone USP is a white to practically white crystalline powder chemically described as 17-beta hydroxyandrost-4-en-3-one.
