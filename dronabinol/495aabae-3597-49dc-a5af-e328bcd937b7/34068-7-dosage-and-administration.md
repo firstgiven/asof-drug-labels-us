@@ -8,7 +8,7 @@ Oral Administration
 - The calibrated oral syringe measures a maximum dronabinol oral solution dose of 5 mg.
   If the prescribed dose is greater than 5 mg, the total dose will need to be divided and drawn up in two or more portions using the oral syringe.
 - Take each dose of dronabinol oral solution with a full glass of water (6 to 8 ounces).
-- For information on dosing dronabinol with regard to meals, see Dosage and Administration 2.2 and 2.3.
+- For information on dosing dronabinol oral solution with regard to meals, see Dosage and Administration 2.2 and 2.3.
 
 Administration via Feeding Tube (silicone only, greater than or equal to 14 French)
 

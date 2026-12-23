@@ -51,4 +51,4 @@ Lactation
 
 Advise HIV infected women with anorexia associated with weight loss, not to breastfeed because HIV can be passed to the baby through the breast milk [see Use in Specific Populations (8.2)].
 
-Manufactured for: Wellhouse Pharma, LLC Round Rock, TX 78665 01/2026
+Manufactured for: Wellhouse Pharma, LLC Round Rock, TX 78665 12/2026

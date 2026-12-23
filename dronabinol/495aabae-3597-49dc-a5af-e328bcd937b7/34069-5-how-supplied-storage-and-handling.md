@@ -8,4 +8,4 @@
 - Store in a refrigerator between 2°C and 8°C (36°F and 46°F); excursions permitted up to 25°C (77°F).
   The opened bottle can be stored at 25°C (77°F).
   Discard unused portion 42 days after first opening [see USP Controlled Room Temperature].
-- Keep Dronabinol oral solution and the oral syringe in the supplied carton.
+- Keep dronabinol oral solution and the oral syringe in the supplied carton.

@@ -18,7 +18,7 @@ Important information about giving dronabinol oral solution through a feeding tu
 
 | Each dronabinol oral solution carton contains (See Figure A): 1 bottle of dronabinol oral solution1 oral syringe1 adapter (You will need to insert the adapter into the bottle before using the bottle for the first time.) The contents in the dronabinol carton are wrapped in plastic. Do not use the contents if they are not wrapped in plastic when you receive them. Call Wellhouse Pharma at 1-844-558-8289 if: you do not receive an oral syringe or adapter with your dronabinol oral solutionyou lose the oral syringe that comes with dronabinol oral solution the contents in the dronabinol oral solution carton are not wrapped in plastic when you receive them. |  |
 | --- | --- |
-| How to prepare a bottle of Dronabinol oral solution before using for the first time: Step 1: Remove the plastic wrap from the bottle and throw it away. Step 2: Open the bottle by pushing down firmly on the child-resistant cap and turning it counter-clockwise (See Figure B). Do not throw away the child-resistant cap. |  |
+| How to prepare a bottle of dronabinol oral solution before using for the first time: Step 1: Remove the plastic wrap from the bottle and throw it away. Step 2: Open the bottle by pushing down firmly on the child-resistant cap and turning it counter-clockwise (See Figure B). Do not throw away the child-resistant cap. |  |
 | Step 3: Remove the adapter from the plastic wrap. You may need to use a pair of scissors. Step 4: Place the open bottle upright on a flat surface. Firmly push down on the adapter until the ribbed end of the adapter fits into the neck of the bottle as far as it will go and is firmly in place (See Figure C). The top edge of the adapter should be in full contact with the top rim of the bottle. Do not remove the adapter from the bottle after it is inserted. Step 5: Follow the instructions in “How to prepare a dose of dronabinol oral solution after the adapter is inserted.” |  |
 | How to prepare a dose of dronabinol oral solution after the adapter is inserted: |  |
 | Step 1: Open the bottle by pushing down firmly on the child-resistant cap and turning it counter-clockwise (See Figure D). Do not throw away the child-resistant cap. |  |
@@ -66,4 +66,4 @@ This Patient Information and Instructions for Use have been approved by the U.S.
 
 Wellhouse Pharmaceuticals LLC Round Rock, TX 78665
 
-Revised: January 2026
+Revised: December 2026
