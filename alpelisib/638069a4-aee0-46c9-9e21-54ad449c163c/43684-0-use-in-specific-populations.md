@@ -64,6 +64,10 @@ Based on the animal toxicity data (described below), regular monitoring of growt
 
 Animal Toxicity Data
 
+In a juvenile toxicity study, daily oral administration of alpelisib to juvenile rats from postnatal day (PND) 7 through PND 70 (an age range approximately equivalent to neonatal through adulthood in humans) resulted in reduced body weights, decreased femur lengths, and adverse effects in the kidneys in both sexes and delayed balanopreputial separation in males at 20 mg/kg/day (approximately 2.4 to 0.8 times the initial recommended dose of 50 mg and 250 mg in pediatric and adult patients, respectively, based on BSA).
+Adverse renal effects included increased vascular/perivascular extracellular matrix deposition in small vessels and tubular degeneration/regeneration in the renal papilla and medulla.
+The adverse renal effects persisted following a 14-week recovery period.
+
 In a 4-week general toxicology study, rats administered alpelisib had growth plate thickening and decreased trabeculae of the knee joint, dentin thinning, and degenerative odontoblasts at the dose of 30 mg/kg/day (approximately 2.8 to 1.2 times the initial recommended doses of 50 mg and 250 mg in pediatric and adult patients, respectively, based on BSA).
 Dentin thinning/irregular dentin was also observed in the 13-week toxicology study in rats at the high dose of 20 mg/kg/day (approximately 2 to 0.8 times the initial recommended doses of 50 mg and 250 mg in pediatric and adult patients, respectively, based on BSA).
 

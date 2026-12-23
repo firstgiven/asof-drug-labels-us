@@ -7,7 +7,7 @@ Gain-of-function mutations in the gene encoding the catalytic α-subunit of PI3K
 
 Activating mutations in PIK3CA have been found to induce a spectrum of overgrowths and malformations comprising a wide group of clinically recognizable disorders commonly known as PROS.
 
-In an inducible mouse model of Congenital Lipomatous Overgrowth, Vascular Malformations, Epidermal Nevi, Scoliosis/Skeletal and Spinal syndrome (CLOVES), a phenotype of PROS, alpelisib inhibition of the PI3K pathway resulted in the prevention or improvement of organ abnormalities associated with the disease, depending on when alpelisib treatment was started.
+In an inducible mouse model of Congenital Lipomatous Overgrowth, Vascular Malformations, Epidermal Nevi, Spinal/ Skeletal Anomalies/Scoliosis (CLOVES) syndrome, a phenotype of PROS, alpelisib inhibition of the PI3K pathway resulted in the prevention or improvement of organ abnormalities associated with the disease, depending on when alpelisib treatment was started.
 These findings were reversed after withdrawal of alpelisib.
 
 ## 12.2 Pharmacodynamics
