@@ -1,34 +1,35 @@
 Patient Information
 
-RECTIV®[REC-tiv]
+RECTIV® [REC-tiv]
 
 (Nitroglycerin) Ointment 0.4%
 
-| IMPORTANT: Forintra-analuse only |
+| IMPORTANT: For intra-anal use only |
 | --- |
 
 Read the Patient Information that comes with RECTIV before you start using the product and each time you get a refill because there may be new information.
 This information does not take the place of talking to your healthcare provider about your medical condition or your treatment.
 If you have any questions about RECTIV, ask your healthcare provider.
 
-What isRECTIV?
+What is RECTIV?
 
 RECTIV is a prescription medicine used to treat moderate to severe pain caused by chronic anal fissures.
 An anal fissure is a tear in the skin lining the anal canal.
 
 RECTIV is not suitable for children and adolescents under the age of 18 years because it has not been assessed in people in this age group.
 
-Who should not useRECTIV?
+Who should not use RECTIV?
 
-Do not useRECTIVif you:
+Do not use RECTIV if you:
 
 - are taking a medicine for erectile dysfunction (male impotence), for example Viagra (sildenafil), Cialis (tadalafil) or Levitra (vardenafil).
+- are taking Adempas (riociguat), a medicine for pulmonary arterial hypertension (high blood pressure in the blood vessels of the lungs)
 - have been told by your doctor that you have severe anemia (low numbers of red blood cells in your blood)
 - have increased intracranial pressure or high pressure within your skull e.g. following head trauma or bleeding in your brain
 - are allergic to any of the ingredients in RECTIV or if you have had allergic reactions to similar medicines in the past.
   See the end of this leaflet for a list of ingredients in RECTIV.
 
-What should I tell my healthcare provider before usingRECTIV?
+What should I tell my healthcare provider before using RECTIV?
 
 Tell your healthcare provider about all your medical conditions, including if you:
 
@@ -58,22 +59,22 @@ Specifically, tell your doctor if you are taking any of the following:
   If so, close monitoring of your blood will be required as your dose of heparin may need to be altered.
   Please discuss with your doctor before stopping RECTIV.
 
-How shouldRECTIVbe used?
+How should RECTIV be used?
 
-UseRECTIVexactly as prescribed.
+Use RECTIV exactly as prescribed.
 See detailed Patient Instructions for Applying RECTIV at the end of this Patient Information leaflet.
 
 Treatment may be continued for up to 3 weeks.
 If your anal pain does not get better after using RECTIV you should talk to your doctor.
 
-What should I avoid while usingRECTIV?
+What should I avoid while using RECTIV?
 
 Do not drive or operate machinery immediately after applying RECTIV.
 If you feel dizzy or light-headed after applying the ointment do not drive or operate machinery until the dizziness has stopped.
 
 Avoid consuming alcohol while you are being treated with RECTIV as your blood pressure is more likely to be affected if you consume alcoholic beverages.
 
-What are the possible side effects ofRECTIV?
+What are the possible side effects of RECTIV?
 
 RECTIV can cause serious side-effects: Stop using the ointment and seek medical attention immediately if you have an allergic reaction.
 You may have swelling of the face, lips, tongue or throat, or difficulty breathing.
@@ -92,19 +93,19 @@ For more information, ask your healthcare provider or pharmacist.
 Call your doctor for medical advice about side effects.
 You may report side effects to FDA at 1-800-FDA-1088.
 
-How should I storeRECTIV?
+How should I store RECTIV?
 
 - Store at 20°-25°C (68°-77°F); excursions permitted between 15°-30°C (59°-86°F).
   [See USP Controlled Room Temperature].
 - Keep the tube tightly closed.
 - Use within 8 weeks of first opening.
 
-KeepRECTIVout of the reach of children.
+Keep RECTIV out of the reach of children.
 
 Do not use RECTIV after the expiry date which is stated on the label and carton after ‘EXP.’
 The expiry date refers to the last day of that month.
 
-General information aboutRECTIV
+General information about RECTIV
 
 Medicines are sometimes prescribed for conditions that are not mentioned in Patient Information leaflets.
 Do not use RECTIV for a condition for which it is not prescribed.
@@ -115,4 +116,4 @@ This Patient Information leaflet summarizes the most important information about
 If you would like more information, talk to your healthcare provider.
 You can ask your pharmacist or healthcare provider for information about RECTIV that is written for health professionals.
 
-For more information call 1-800-678-1605 or visit www.RECTIV.com.
+For more information call 1-800-633-9110 or visit www.RECTIV.com.

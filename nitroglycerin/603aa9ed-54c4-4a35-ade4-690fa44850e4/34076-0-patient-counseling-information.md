@@ -1,6 +1,6 @@
 # 17 PATIENT COUNSELING INFORMATION
 
-Advise the patient to read the FDA-approved patient labeling (Patient Informationand Instructions for Use).
+Advise the patient to read the FDA-approved patient labeling (Patient Information and Instructions for Use).
 
 Interaction with PDE5 inhibitors
 
@@ -31,6 +31,8 @@ Manufactured by: PHARBIL Waltrop-GmbH Im Wirrigen 25 45731 Waltrop Germany
 
 Distributed by: AbbVie Inc. North Chicago, IL 60064
 
-© 2024 AbbVie.
+© 2026
+
+AbbVie.
 All rights reserved.
 RECTIV and its design are trademarks of Allergan Sales, LLC, an AbbVie company.

@@ -1,4 +1,4 @@
-Patient Instructions forUse
+Patient Instructions for Use
 
 When do I apply the ointment?
 
@@ -22,7 +22,7 @@ What do I do after I have applied the ointment?
 Throw away the finger covering in the garbage, out of the reach of children and pets.
 Wash your hands.
 
-What are the ingredients inRECTIV?
+What are the ingredients in RECTIV?
 
 Active ingredient: nitroglycerin
 
@@ -32,7 +32,7 @@ Manufactured by: PHARBIL Waltrop GmbH Im Wirrigen 25 45731 Waltrop Germany
 
 Distributed by: AbbVie Inc. North Chicago, IL 60064
 
-© 2024 AbbVie.
+© 2026 AbbVie.
 All rights reserved.
 
 RECTIV and its design are trademarks of Allergan Sales, LLC, an AbbVie company.
