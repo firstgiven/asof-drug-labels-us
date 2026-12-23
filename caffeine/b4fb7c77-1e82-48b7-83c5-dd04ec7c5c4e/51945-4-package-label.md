@@ -25,3 +25,5 @@ CAFFEINE CITRATE ORAL SOLUTION, USP
 For Oral Use Only
 
 Rx only
+
+5 Vials

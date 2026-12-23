@@ -61,34 +61,20 @@ To open the child-resistant carton for caffeine citrate oral solution:
 
 (Instructions with pictures are also printed on the top of the container)
 
-1.
-Holding base with one hand, squeeze semicircular section with your thumb.
-
-2.
-With your other hand, push up cover until you hear two clicks.
-
-3.
-Grasp narrow sides of the top.
-Using the index finger and thumb, press the two semicircular locking tabs on the sides of the cover.
-Lift cover completely.
+1. 1.Holding base with one hand, squeeze semicircular section with your thumb.
+2. 2.With your other hand, push up cover until you hear two clicks.
+3. 3.Grasp narrow sides of the top.
+   Using the index finger and thumb, press the two semicircular locking tabs on the sides of the cover.
+   Lift cover completely.
 
 To open a vial of caffeine citrate oral solution:
 
-1.
-Hold the blue plastic top between the thumb and index finger.
-Use your thumb to flip the blue plastic top completely off the vial.
-
-2.
-Carefully lift up the metal ring.
-
-3.
-Pull the metal ring away from the vial and then pull it down towards the bottom of the vial without twisting the ring.
-
-4.
-After you pull the ring down and the metal band around the top of the vial is completely broken through, carefully remove the rest of the metal band by pulling it out and away from the vial.
-
-5.
-Being careful not to spill any medicine, remove the rubber stopper from the top of the vial.
+1. 1.Hold the blue plastic top between the thumb and index finger.
+   Use your thumb to flip the blue plastic top completely off the vial.
+2. 2.Carefully lift up the metal ring.
+3. 3.Pull the metal ring away from the vial and then pull it down towards the bottom of the vial without twisting the ring.
+4. 4.After you pull the ring down and the metal band around the top of the vial is completely broken through, carefully remove the rest of the metal band by pulling it out and away from the vial.
+5. 5.Being careful not to spill any medicine, remove the rubber stopper from the top of the vial.
 
 To remove the prescribed dose from the vial:
 
@@ -96,20 +82,13 @@ You will need a small syringe to measure the exact amount of medicine that your 
 Your baby’s doctor, nurse or pharmacist will give you this small syringe.
 Note that a milliliter (mL) is the same as a cubic centimeter (cc).
 
-1.
-Insert the tip of the syringe in the medicine and pull up on the plunger to draw the medicine into the syringe.
-Remove slightly more of the medicine than the exact amount to be given to your baby.
-
-2.
-Turn the syringe tip up so that any air in it rises to the top.
-Remove the air by gently pushing up on the syringe plunger.
-Continue to push the syringe plunger up to remove any extra medicine in the syringe, until only the exact number of milliliters (or cubic centimeters) that your baby’s doctor prescribed remains in the syringe.
-
-3.
-Give the caffeine citrate oral solution to your baby as your baby’s doctor instructed.
-
-4.
-Throw away the sharp metal pieces, the rubber stopper, the open vial, and any medicine that remains in it after your baby receives the dose.
+1. 1.Insert the tip of the syringe in the medicine and pull up on the plunger to draw the medicine into the syringe.
+   Remove slightly more of the medicine than the exact amount to be given to your baby.
+2. 2.Turn the syringe tip up so that any air in it rises to the top.
+   Remove the air by gently pushing up on the syringe plunger.
+   Continue to push the syringe plunger up to remove any extra medicine in the syringe, until only the exact number of milliliters (or cubic centimeters) that your baby’s doctor prescribed remains in the syringe.
+3. 3.Give the caffeine citrate oral solution to your baby as your baby’s doctor instructed.
+4. 4.Throw away the sharp metal pieces, the rubber stopper, the open vial, and any medicine that remains in it after your baby receives the dose.
 
 What are possible side effects of Caffeine Citrate Oral Solution?
 
