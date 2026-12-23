@@ -3,7 +3,7 @@
 ## 12.1 Mechanism of Action
 
 Endogenous androgens, including testosterone and dihydrotestosterone (DHT), are responsible for the normal growth and development of the male sex organs and for maintenance of secondary sex characteristics.
-These effects include the growth and maturation of prostate, seminal vesicles, penis and scrotum; the development of male hair distribution, such as facial, pubic, chest and axillary hair; laryngeal enlargement; vocal chord thickening; and alterations in body musculature and fat distribution.
+These effects include the growth and maturation of prostate, seminal vesicles, penis and scrotum; the development of male hair distribution, such as facial, pubic, chest and axillary hair; laryngeal enlargement; vocal cord thickening; and alterations in body musculature and fat distribution.
 Testosterone and DHT are necessary for the normal development of secondary sex characteristics.
 
 Male hypogonadism, a clinical syndrome resulting from insufficient secretion of testosterone, has two main etiologies.
@@ -18,7 +18,8 @@ No specific pharmacodynamic studies were conducted using testosterone gel 1.62%.
 Absorption
 
 Testosterone gel 1.62% delivers physiologic amounts of testosterone, producing circulating testosterone concentrations that approximate normal levels (300 – 1000 ng/dL) seen in healthy men.
-Testosterone gel 1.62% provides continuous transdermal delivery of testosterone for 24 hours following once daily application to clean, dry, intact skin of the shoulders and upper arms.
+Testosterone gel 1.62% provides continuous topical delivery of testosterone for 24 hours following once daily application to clean, dry, intact skin of the shoulders and upper arms.
+
 Average serum testosterone concentrations over 24 hours (Cavg) observed when testosterone gel 1.62% was applied to the upper arms/shoulders were comparable to average serum testosterone concentrations (Cavg) when testosterone gel 1.62% was applied using a rotation method utilizing the abdomen and upper arms/shoulders.
 The rotation of abdomen and upper arms/shoulders was a method used in the pivotal clinical trial [see Clinical Studies (14.1)].
 

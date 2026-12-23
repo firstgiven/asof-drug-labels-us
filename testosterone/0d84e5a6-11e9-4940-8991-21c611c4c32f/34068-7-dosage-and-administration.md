@@ -1,8 +1,7 @@
 # 2 DOSAGE AND ADMINISTRATION
 
 Dosage and Administration for testosterone gel 1.62% differs from testosterone gel 1%.
-For dosage and administration of testosterone gel 1% refer to its full prescribing information.
-(2)
+For dosage and administration of testosterone gel 1% refer to its full prescribing information [see Dosage and Administration (2)].
 
 Prior to initiating testosterone gel 1.62%, confirm the diagnosis of hypogonadism by ensuring that serum testosterone concentrations have been measured in the morning on at least two separate days and that these serum testosterone concentrations are below the normal range.
 
@@ -23,7 +22,7 @@ Table 1: Dose Adjustment Criteria
 | Equal to or greater than 350 and equal to or less than 750 ng/dL | No change: continue on current dose |
 | Less than 350 ng/dL | Increase daily dose by 20.25 mg (1 pump actuation or the equivalent of one 20.25 mg packet) |
 
-The application site and dose of testosterone gel 1.62% are not interchangeable with other topical testosterone products.
+The application site and dose of testosterone gel 1.62% are not substitutable with other topical testosterone products.
 
 ## 2.2 Administration Instructions
 
@@ -69,7 +68,7 @@ Safely discard the gel from the first three actuations.
 It is only necessary to prime the pump before the first dose.
 
 After the priming procedure, fully depress the actuator once for every 20.25 mg of testosterone gel 1.62%.
-Testosterone gel 1.62% should be delivered directly into the palm of the hand and then applied to the application sites.
+Testosterone gel 1.62% should be delivered directly into the palm of the hand and then applied to the application site.
 
 When using packets, the entire contents should be squeezed into the palm of the hand and immediately applied to the application sites.
 When 40.5 mg packets need to be split between the left and right shoulder, patients may squeeze a portion of the gel from the packet into the palm of the hand and apply to application sites.

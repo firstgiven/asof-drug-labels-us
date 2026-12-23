@@ -53,6 +53,46 @@ Neither of these patients discontinued the study due to application site adverse
 In the open-label period of the study, application site reactions were reported in three (3/219; 1.4%) additional patients that were treated with testosterone gel 1.62%.
 None of these subjects were discontinued from the study due to application site reactions.
 
+Blood Pressure Increases
+
+In a 4-month clinical study, 24-hour ambulatory blood pressure monitoring (ABPM) was conducted on 246 patients.
+ABPM was conducted at baseline and at Week 16 of testosterone gel 1.62% therapy.
+A total of 169 patients had acceptable ABPM recordings at both baseline and Week 16 and were at least 85% compliant with study drug.
+In that group, the mean change in 24- hour systolic blood pressure (BP) and diastolic BP from baseline to end-of-treatment at Week 16 (n=169) was 1.9 mm Hg (95% CI 0.6, 3.1) and 1.3 mm Hg (95% CI 0.5, 2.1), respectively.
+In patients with a history of hypertension who were receiving antihypertensive therapy, the mean ABPM systolic and diastolic BP increased by 3.0 mm Hg [95% CI 0.8, 5.2] and 2.2 mm Hg [95% CI 0.8, 3.5], respectively [n=72]).
+In patients with no history of hypertension, the mean systolic and diastolic blood pressure increased by 1.2 mm Hg [95% CI -0.2, 2.7] and 0.9 mm Hg [95% CI -0.1, 1.8], respectively [n=91].
+
+Four patients (2.8 %) on testosterone gel 1.62%, all of whom were receiving antihypertensive medications at baseline, either started new antihypertensive medications (n=2) or had their antihypertensive medication regimen adjusted (n=2) during the ABPM study.
+
+Of the 246 patients in the ABPM study who used testosterone gel 1.62%, 10 patients (4.1%) were reported to have either an adverse reaction of hypertension (5 patients, 2.0%) or increased blood pressure (5 patients, 2.0%).
+
+Cardiovascular Outcomes
+
+TRAVERSE was a randomized, double-blind, cardiovascular outcomes study to assess the cardiovascular (CV) safety of testosterone gel 1.62% compared to placebo in 5198 hypogonadal men aged 45 to 80 years with a history of CV disease or with multiple CV risk factors.
+The primary outcome was the incidence of the composite endpoint of major adverse cardiovascular events (MACE), consisting of CV death, non-fatal myocardial infarction (MI), and non-fatal stroke.
+
+The mean duration of therapy was approximately 22 months.
+The mean duration of follow-up was 33 months.
+Approximately 61% of all patients discontinued testosterone gel 1.62% or placebo therapy.
+The mean (±SD) daily dose of testosterone was 65±22 mg.
+
+The mean patient age (±SD) was 63.3 (7.9) years, with 2452 patients aged 65 years or more
+
+(47%); 2847 (about 55%) patients had pre-existing cardiovascular disease, whereas 2357 (about 45%) patients had an elevated cardiovascular risk at baseline, and mean BMI was 35kg/m2.
+Approximately 80% of patients were White, 17% were Black, and 3% were of other races or ethnic groups.
+Approximately 69%, 84%, and 93% had diabetes mellitus, hyperlipidemia, and hypertension, respectively.
+
+The mean serum testosterone concentration at baseline in patients receiving testosterone gel 1.62% was 220.4 ng/dL (n=2596).
+The mean serum testosterone concentrations at 12 months, 24 months, 36 months, and 48 months in patients receiving testosterone gel 1.62% were 440.5 ng/dL (n=1683), 420.9 ng/dl (n=1125), 428.7 ng/dL (n=731), and 365.2 ng/dL (n=220), respectively.
+
+For patients treated with testosterone gel 1.62%, the incidence of MACE was 7.0% (n=182 events) and for those receiving placebo, the incidence of MACE was 7.3% (n=190 events).
+The study demonstrated non-inferiority of testosterone gel 1.62% versus placebo because the upper bound of 95% CI was less than the pre-specified risk margin, of 1.5 for MACE (Hazard Ratio 0.96 [95% CI: 0.78, 1.17]).
+
+Additional Adverse Reactions Reported in TRAVERSE
+
+Additional adverse reactions reported in TRAVERSE at an incidence rate >2% in either treatment group and greater in testosterone gel 1.62% versus placebo included: nonfatal arrythmias warranting intervention (5.2% vs 3.3%), atrial fibrillation (3.5% vs 2.4%), acute kidney injury (2.3% vs 1.5%) and bone fracture (3.5% vs 2.5%).
+For the adverse reaction of bone fracture, each event was adjudicated by clinical review.
+
 ## 6.2 Postmarketing Experience
 
 The following adverse reactions have been identified during post approval use of testosterone gel 1.62%.
@@ -86,6 +126,6 @@ Secondary Exposure to Testosterone in Children
 Cases of secondary exposure to testosterone resulting in virilization of children have been reported in postmarketing surveillance of testosterone gel products.
 Signs and symptoms of these reported cases have included enlargement of the clitoris (with surgical intervention) or the penis, development of pubic hair, increased erections and libido, aggressive behavior, and advanced bone age.
 In most cases with a reported outcome, these signs and symptoms were reported to have regressed with removal of the testosterone gel exposure.
-In a few cases, however, enlarged genitalia did not fully return to age appropriate normal size, and bone age remained modestly greater than chronological age.
+In a few cases, however, enlarged genitalia did not fully return to age-appropriate normal size, and bone age remained modestly greater than chronological age.
 In some of the cases, direct contact with the sites of application on the skin of men using testosterone gel was reported.
-In at least one reported case, the reporter considered the possibility of secondary exposure from items such as the testosterone gel user's shirts and/or other fabric, such as towels and sheets [see Warnings and Precautions (5.2)].
+In at least one reported case, the reporter considered the possibility of secondary exposure from items such as the testosterone gel user's shirts and/or other fabric, such as towels and sheets [see Warnings and Precautions (5.1)].

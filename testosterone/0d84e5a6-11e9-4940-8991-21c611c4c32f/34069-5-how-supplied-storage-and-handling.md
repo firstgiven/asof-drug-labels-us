@@ -13,6 +13,6 @@ Each packet of 1.25 g or 2.5 g gel contains 20.25 mg or 40.5 mg testosterone, re
 | 66993-952-86 | Each unit dose packet contains 40.5 mg of testosterone provided in 2.5 g of gel |
 | 66993-952-30 | 30 packets (each unit dose packet contains 40.5 mg of testosterone provided in 2.5 g of gel) |
 
-Store at controlled room temperature 20°-25°C (68°-77°F); excursions permitted to 15°- 30°C (59°- 86°F) [see USP Controlled Room Temperature].
+Store at controlled room temperature 20°C to 25°C (68°-77°F); excursions permitted to 15°C to 30°C (59°- 86°F) [see USP Controlled Room Temperature].
 
 Used testosterone gel 1.62% pumps or used testosterone gel 1.62% packets should be discarded in household trash in a manner that prevents accidental application or ingestion by children or pets.
