@@ -1,19 +1,19 @@
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 10 mg
 
-Doxepin HCl Capsules, USP 10 mg 100ct
+Doxepin HCl Capsules, USP 10 mg
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 25 mg
 
-Doxepin HCl Capsules, USP 25 mg 100ct
+Doxepin HCl Capsules, USP 25 mg
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 50 mg
 
-Doxepin HCl Capsules, USP 50 mg 100ct
+Doxepin HCl Capsules, USP 50 mg
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 75 mg
 
-Doxepin HCl Capsules, USP 75 mg 100ct
+Doxepin HCl Capsules, USP 75 mg
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – 100 mg
 
-Doxepin HCl Capsules, USP 100 mg 1000ct
+Doxepin HCl Capsules, USP 100 mg
