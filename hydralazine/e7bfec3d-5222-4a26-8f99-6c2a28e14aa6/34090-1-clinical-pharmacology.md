@@ -7,7 +7,7 @@ The peripheral vasodilating effect of HydrALAZINE results in decreased arterial 
 The preferential dilatation of arterioles, as compared to veins, minimizes postural hypotension and promotes the increase in cardiac output.
 HydrALAZINE usually increases renin activity in plasma, presumably as a result of increased secretion of renin by the renal juxtaglomerular cells in response to reflex sympathetic discharge.
 This increase in renin activity leads to the production of angiotensin II, which then causes stimulation of aldosterone and consequent sodium reabsorption.
-Hydralazine also maintains or increases renal and cerebral blood flow.
+HydrALAZINE also maintains or increases renal and cerebral blood flow.
 HydrALAZINE is rapidly absorbed after oral administration, and peak plasma levels are reached at 1 to 2 hours.
 Plasma levels of apparent HydrALAZINE decline with a half-life of 3 to 7 hours.
 Binding to human plasma protein is 87%.

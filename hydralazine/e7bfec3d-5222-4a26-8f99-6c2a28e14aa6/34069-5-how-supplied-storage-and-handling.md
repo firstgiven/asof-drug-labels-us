@@ -13,4 +13,5 @@ Store at 20° to 25°C (68° to 77°F) [See USP Controlled Room Temperature].
 
 KEEP THIS AND ALL MEDICATIONS OUT OF THE REACH OF CHILDREN.
 
-Manufactured by: ALKEM LABORATORIES LIMITED H.O.: ALKEM HOUSE, Senapati Bapat Marg, Lower Parel, Mumbai - 400 013, INDIA Distributed by: Ascend Laboratories Parsippany, NJ 07054 Revised: December,2017 PT 1368-02
+Manufactured by: Alkem Laboratories Ltd., Mumbai - 400013, INDIA.
+Distributed by: Ascend Laboratories, LLC Bedminster, NJ07921 Revised: December, 2026 PT 1368-02
