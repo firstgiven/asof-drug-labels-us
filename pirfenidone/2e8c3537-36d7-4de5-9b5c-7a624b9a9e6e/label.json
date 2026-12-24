@@ -1,22 +1,14 @@
 {
   "application_numbers": [
-    "NDA022535",
     "NDA208780"
   ],
   "inn": "pirfenidone",
   "labeler": "Genentech, Inc.",
   "package_ndcs": [
-    "50242-121-01",
     "50242-122-06",
-    "50242-122-86",
     "50242-123-01"
   ],
   "products": [
-    {
-      "form": "CAPSULE",
-      "generic": "pirfenidone",
-      "name": "ESBRIET"
-    },
     {
       "form": "TABLET, COATED",
       "generic": "pirfenidone",
