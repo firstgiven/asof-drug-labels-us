@@ -5,28 +5,28 @@
 | Before using CANASA, tell your doctor if you have any medical conditions, including if you: have a history of allergic reaction to the medicine sulfasalazine (Azulfidine). have kidney problems. have ever had inflammation of the sac around your heart (pericarditis). have liver problems. are pregnant or plan to become pregnant. It is not known if CANASA can harm your unborn baby. are breastfeeding or plan to breastfeed. CANASA can pass into your breast milk. Talk to your doctor about the best way to feed your baby if you use CANASA. Tell your doctor about all the medicines you take, including prescription and over-the-counter medicines, vitamins and herbal supplements. Using CANASA with certain other medicines may affect each other. Using CANASA with other medicines can cause serious side effects. Especially tell your doctor if you take nonsteroidal anti-inflammatory drugs (NSAIDS), or medicines that contain azathioprine or 6-mercaptopurine. Taking CANASA with NSAIDS may cause kidney problems. Taking CANASA with azathioprine or 6-mercaptopurine may cause blood problems. Ask your doctor if you are not sure if you are taking one of these medicines. Your doctor may do certain tests during treatment with CANASA. Know the medicines you take. Keep a list of them to show your doctor and pharmacist when you get a new medicine. |  |
 | How should I take CANASA? Use CANASA exactly as prescribed by your doctor. Your doctor will tell you how long to continue using CANASA. CANASA comes as a suppository that you insert into your rectum. Do not cut or break the suppository. Use CANASA 1 time each day at bedtime, for 3 to 6 weeks. It is not known if CANASA is safe and effective for use for longer than 6 weeks. After you insert CANASA in your rectum, try to keep (retain) the suppository in your rectum for 1 to 3 hours or longer if possible. It is important for you to stay well hydrated during treatment with CANASA. Be sure to drink plenty of fluids while taking CANASA. If you miss a dose of CANASA, insert it as soon as you remember. If it is almost time for your next dose, skip the missed dose. Insert the next dose at your regular time. Do not insert 2 doses at the same time. CANASA can stain surfaces including clothing and other fabrics, flooring, painted surfaces, marble, granite, vinyl and enamel. Keep CANASA away from these surfaces to prevent staining. |  |
 | What are the possible side effects of CANASA? CANASA may cause serious side effects, including: kidney problems. Your doctor will do certain tests before you start using CANASA and during your treatment with CANASA. acute intolerance syndrome and other allergic reactions. Some people who use CANASA can have allergic type reactions, including Acute Intolerance Syndrome. Other allergic reactions can cause heart problems including an inflammation of the sac around the heart (pericarditis), blood problems, and problems with other organs in the body including the kidneys, liver and lungs. These problems usually happen in people who have had an allergic reaction to medicines containing sulfasalazine. Stop using CANASA and tell your doctor right away if you get any of these symptoms: |  |
-| ○ cramps | ○ fever |
-| ○ stomach (abdominal) pain | ○ headache |
-| ○ bloody diarrhea | ○ rash |
-| ○ chest pain | ○ shortness of breath |
-| ○ decrease in the amount of urine | ○ fatigue |
-| ○ eye inflammation |  |
+| cramps | fever |
+| stomach (abdominal) pain | headache |
+| bloody diarrhea | rash |
+| chest pain | shortness of breath |
+| decrease in the amount of urine | fatigue |
+| eye inflammation |  |
 | liver problems. This can happen in people who have a history of liver problems and have taken other medicines that contain mesalamine. Tell your doctor right away if you get any of these symptoms while using CANASA: |  |
-| ○ yellowing of your eyes | ○ flu-like symptoms |
-| ○ itchy skin | ○ nausea or vomiting |
-| ○ feeling very tired |  |
+| yellowing of your eyes | flu-like symptoms |
+| itchy skin | nausea or vomiting |
+| feeling very tired |  |
 | serious skin reactions. Some people who use CANASA can have severe skin reactions. Stop using CANASA and tell your doctor right away if you develop any of the following signs or symptoms of a severe skin reaction, including: |  |
-| ○ blisters or peeling of your skin ○ mouth sores ○ blisters on your lips, or around your mouth or eyes | ○ high fever or flu-like symptoms ○ enlarged lymph nodes ○ skin rash |
+| blisters or peeling of your skin mouth sores blisters on your lips, or around your mouth or eyes | high fever or flu-like symptoms enlarged lymph nodes skin rash |
 | sun sensitivity. CANASA can make your skin sensitive to the sun if you have skin conditions such as atopic dermatitis and atopic eczema. Try to limit your time in the sun. You should use sunscreen and wear a hat and clothes that cover your skin if you have to be in the sunlight. kidney stones. Drink plenty of fluids when using CANASA to decrease your chance of getting kidney stones. Call your doctor right away if you get any of these symptoms: |  |
-| ○ severe pain in your side ○ severe pain in your back | ○ blood in your urine |
+| severe pain in your side severe pain in your back | blood in your urine |
 | The most common side effects of CANASA include: |  |
-| ○ dizziness | ○ rectal pain |
-| ○ acne | ○ fever |
-| ○ inflammation of the large intestine (colitis) | ○ rash |
+| dizziness | rectal pain |
+| acne | fever |
+| inflammation of the large intestine (colitis) | rash |
 | These are not all of the possible side effects of CANASA. Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088. |  |
 | How should I store CANASA? Store CANASA at room temperature between 68°F to 77°F (20°C to 25°C). CANASA may be refrigerated. Keep CANASA away from direct heat, light, or humidity. Keep CANASA and all medicines out of the reach of children. |  |
 | General information about the safe and effective use of CANASA. Medicines are sometimes prescribed for purposes other than those listed in a Patient Information leaflet. Do not use CANASA for a condition for which it was not prescribed. Do not give CANASA to other people, even if they have the same symptoms that you have. It may harm them. Urine may become discolored reddish-brown while taking CANASA when it comes in contact with surfaces or water treated with hypochlorite-containing bleach. You can ask your pharmacist or healthcare provider for information about CANASA that is written for health professionals. |  |
-| What are the ingredients in CANASA? Active ingredients: mesalamine Inactive ingredients: hard fat base Distributed by: AbbVie Inc. North Chicago, IL 60064 © 2024 AbbVie. All rights reserved. CANASA and its design are trademarks of Aptalis Pharma Canada ULC, an AbbVie company. |  |
+| What are the ingredients in CANASA? Active ingredients: mesalamine Inactive ingredients: hard fat base Distributed by: AbbVie Inc. North Chicago, IL 60064 © 2026 AbbVie. All rights reserved. CANASA and its design are trademarks of Aptalis Pharma Canada ULC, an AbbVie company. |  |
 
 This Patient Information has been approved by the U.S. Food and Drug Administration.
 Revised: September 2024

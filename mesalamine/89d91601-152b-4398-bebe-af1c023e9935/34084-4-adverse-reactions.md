@@ -20,7 +20,7 @@ Table 1: Adverse Reactions Occurring in More Than 1% of Mesalamine Suppository T
 
 | Symptom | Mesalamine (n = 177) |  | Placebo (n = 84) |  |
 | --- | --- | --- | --- | --- |
-| N | % | N | % |  |
+|  | N | % | N | % |
 | Dizziness | 5 | 3 | 2 | 2.4 |
 | Rectal Pain | 3 | 1.8 | 0 | 0 |
 | Fever | 2 | 1.2 | 0 | 0 |
@@ -47,7 +47,8 @@ Because these reactions are reported voluntarily from a population of uncertain 
 - Hematologic Disorders: agranulocytosis, aplastic anemia, thrombocytopenia
 - Immune System Disorders: vasculitis
 - Neurological/Psychiatric Disorders: Guillain-Barre syndrome, peripheral neuropathy, transverse myelitis, intracranial hypertension
-- Renal Disorders: interstitial nephritis, renal failure, minimal change disease, nephrolithiasis [see Warnings and Precautions (5.1, 5.7)] ○ Urine discoloration occurring ex-vivo caused by contact of mesalamine, including inactive metabolite, with surfaces or water treated with hypochlorite containing bleach
+- Renal Disorders: interstitial nephritis, renal failure, minimal change disease, nephrolithiasis [see Warnings and Precautions (5.1, 5.7)]
+  - Urine discoloration occurring ex-vivo caused by contact of mesalamine, including inactive metabolite, with surfaces or water treated with hypochlorite containing bleach
 - Respiratory, Thoracic and Mediastinal Disorders: hypersensitivity pneumonitis (including allergic alveolitis, eosinophilic pneumonitis, interstitial pneumonitis), pleuritis/pleurisy
 - Skin and Subcutaneous Tissue Disorder: alopecia, erythema, erythema nodosum, pruritus, psoriasis, pyoderma gangrenosum, urticaria, SJS/TEN, DRESS and AGEP [see Warnings and Precautions (5.5)]
 - Urogenital: reversible oligospermia

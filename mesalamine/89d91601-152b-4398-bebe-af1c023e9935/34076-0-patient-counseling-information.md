@@ -55,4 +55,4 @@ Distributed by: AbbVie Inc. North Chicago, IL 60064
 All rights reserved.
 CANASA and its design are trademarks of Aptalis Pharma Canada ULC, an AbbVie company.
 
-2006042-10
+2006042-10 V.1
