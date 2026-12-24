@@ -25,7 +25,8 @@ Instruct all patients, especially current or past smokers or patients with other
 Thrombosis
 
 Advise patients that events of DVT and PE have been reported in clinical studies with Janus kinase inhibitors used to treat inflammatory conditions.
-Instruct patients to tell their healthcare provider if they develop any signs or symptoms of a DVT or PE [see Warnings and Precautions (5.5)].
+Additionally, cases of CVT have been reported with oral JAK inhibitors.
+Instruct patients to discontinue OPZELURA and tell their healthcare provider if they develop any signs or symptoms of a thrombosis [see Warnings and Precautions (5.5)].
 
 Cytopenias
 

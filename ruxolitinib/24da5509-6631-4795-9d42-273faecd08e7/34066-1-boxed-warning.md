@@ -38,5 +38,6 @@ Thromboembolic events were observed in trials with OPZELURA.
 Thrombosis, including pulmonary embolism (PE), deep venous thrombosis (DVT), and arterial thrombosis have been reported in patients receiving JAK inhibitors used to treat inflammatory conditions.
 Many of these adverse reactions were serious and some resulted in death.
 In RA patients 50 years of age and older with at least one cardiovascular risk factor treated with an oral JAK inhibitor, a higher rate of thrombosis was observed when compared with TNF blockers.
+Additionally, cerebral venous thrombosis has been reported in patients receiving oral JAK inhibitors.
 Avoid OPZELURA in patients at risk.
 If symptoms of thrombosis occur, discontinue OPZELURA and treat appropriately [see Warnings and Precautions (5.5)].
