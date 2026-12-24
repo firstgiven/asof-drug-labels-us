@@ -14,7 +14,7 @@ Advise patients to immediately contact their healthcare provider for new or wors
 
 Venous Thromboembolic Events with Concomitant Use with Lazertinib
 
-Advise patients that when RYBREVANT FASPRO is used in combination with lazertinib, it can cause serious and life threatening venous thromboembolic events (VTE), including deep venous thrombosis and pulmonary embolism.
+Advise patients that when RYBREVANT FASPRO is used in combination with lazertinib, it can cause serious and life-threatening venous thromboembolic events (VTE), including deep venous thrombosis and pulmonary embolism.
 Advise patients that prophylactic anticoagulants are recommended to be used for the first four months of treatment.
 Advise patients to immediately contact their healthcare provider for signs and symptoms of VTE during treatment with RYBREVANT FASPRO [see Warnings and Precautions (5.3)].
 

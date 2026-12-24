@@ -65,27 +65,56 @@ RYBREVANT FASPRO – Every 2-Week Dosing
 
 The recommended dosages of RYBREVANT FASPRO for every 2-week dosing are provided in Table 3.
 
-Table 3: Recommended Dosage for RYBREVANT FASPRO (Every 2-Week Dosing)
+During Weeks 1 to 4, administer RYBREVANT FASPRO either weekly (Option 1) or every other week (Option 2).
+Once selected, continue with the chosen option through Week 4.
+At Week 5 onwards, administer RYBREVANT FASPRO every 2 weeks.
 
-| Indication | Body Weight at BaselineDose adjustments not required for subsequent body weight changes. | Recommended Dose | Dosing Schedule |
-| --- | --- | --- | --- |
-| NSCLC: RYBREVANT FASPRO in combination with lazertinibRYBREVANT FASPRO as a single agent | Less than 80 kg | 1,600 mg amivantamab and 20,000 units hyaluronidase | Weekly (total of 4 doses) from Weeks 1 to 4 Weeks 1 to 4 – Injection on Day 1 |
-| Every 2 weeks starting at Week 5 onwardsMay switch to RYBREVANT FASPRO every 4-week dosing regimen at their next scheduled dose on or after Week 5. See Table 4 for every 4-week dosing information. |  |  |  |
-| Greater than or equal to 80 kg | 2,240 mg amivantamab and 28,000 units hyaluronidase | Weekly (total of 4 doses) from Weeks 1 to 4 Weeks 1 to 4 – Injection on Day 1 |  |
-| Every 2 weeks starting at Week 5 onwards |  |  |  |
+Table 3: Recommended Dosage for RYBREVANT FASPRO (Every 2-Week Dosing)During Weeks 1 to 4, administer RYBREVANT FASPRO either weekly (Option 1) or every other week (Option 2).
+Once selected, continue with the chosen option through Week 4.,Dose adjustments not required for subsequent body weight changes.,May switch to RYBREVANT FASPRO every 4-week dosing regimen at their next scheduled dose on or after Week 5.
+See Table 4 for every 4-week dosing information.
+
+| Indication | Recommended Dose for Body Weight at Baseline Less Than 80 kg |  |  |  |
+| --- | --- | --- | --- | --- |
+| Timing of Treatment | Option 1 (Weekly for Weeks 1 to 4) | or | Option 2 (Every Other Week for Weeks 1 to 4) |  |
+| NSCLC: RYBREVANT FASPRO in combination with lazertinibRYBREVANT FASPRO as a single agent | Week 1 | 1,600 mg amivantamab and 20,000 units hyaluronidase | 2,400 mg amivantamab and 30,000 units hyaluronidase |  |
+| Week 2 | 1,600 mg amivantamab and 20,000 units hyaluronidase | no dose |  |  |
+| Week 3 | 1,600 mg amivantamab and 20,000 units hyaluronidase | 3,520 mg amivantamab and 44,000 units hyaluronidase |  |  |
+| Week 4 | 1,600 mg amivantamab and 20,000 units hyaluronidase | no dose |  |  |
+| Week 5 Onwards (Every 2 Weeks) | 1,600 mg amivantamab and 20,000 units hyaluronidase |  |  |  |
+| Recommended Dose for Body Weight at Baseline Greater Than or Equal to 80 kg |  |  |  |  |
+| Timing of Treatment | Option 1 (Weekly for Weeks 1 to 4) | or | Option 2 (Every Other Week for Weeks 1 to 4) |  |
+| Week 1 | 2,240 mg amivantamab and 28,000 units hyaluronidase | 3,360 mg amivantamab and 42,000 units hyaluronidase |  |  |
+| Week 2 | 2,240 mg amivantamab and 28,000 units hyaluronidase | no dose |  |  |
+| Week 3 | 2,240 mg amivantamab and 28,000 units hyaluronidase | 4,640 mg amivantamab and 58,000 units hyaluronidase |  |  |
+| Week 4 | 2,240 mg amivantamab and 28,000 units hyaluronidase | no dose |  |  |
+| Week 5 Onwards (Every 2 Weeks) | 2,240 mg amivantamab and 28,000 units hyaluronidase |  |  |  |
 
 RYBREVANT FASPRO – Every 4-Week Dosing
 
 The recommended dosages of RYBREVANT FASPRO for every 4-week dosing are provided in Table 4.
 
-Table 4: Recommended Dosage for RYBREVANT FASPRO (Every 4-Week Dosing)
+During Weeks 1 to 4, administer RYBREVANT FASPRO either weekly (Option 1) or every other week (Option 2).
+Once selected, continue with the chosen option through Week 4.
+At Week 5 onwards, administer RYBREVANT FASPRO every 4 weeks.
 
-| Indication | Body Weight at BaselineDose adjustments not required for subsequent body weight changes. | Recommended Dose | Dosing Schedule |
-| --- | --- | --- | --- |
-| NSCLC: RYBREVANT FASPRO in combination with lazertinibRYBREVANT FASPRO as a single agent HNSCC: RYBREVANT FASPRO as a single agent | Less than 80 kg | 1,600 mg amivantamab and 20,000 units hyaluronidase | Weekly (total of 4 doses) from Weeks 1 to 4 Weeks 1 to 4 – Injection on Day 1 |
-| 3,520 mg amivantamab and 44,000 units hyaluronidase | Every 4 weeks starting at Week 5 onwards |  |  |
-| Greater than or equal to 80 kg | 2,240 mg amivantamab and 28,000 units hyaluronidase | Weekly (total of 4 doses) from Weeks 1 to 4 Weeks 1 to 4 – Injection on Day 1 |  |
-| 4,640 mg amivantamab and 58,000 units hyaluronidase | Every 4 weeks starting at Week 5 onwards |  |  |
+Table 4: Recommended Dosage for RYBREVANT FASPRO (Every 4-Week Dosing)During Weeks 1 to 4, administer RYBREVANT FASPRO either weekly (Option 1) or every other week (Option 2).
+Once selected, continue with the chosen option through Week 4.,Dose adjustments not required for subsequent body weight changes.
+
+| Indication | Recommended Dose for Body Weight at Baseline Less Than 80 kg |  |  |  |
+| --- | --- | --- | --- | --- |
+| Timing of Treatment | Option 1 (Weekly for Weeks 1 to 4) | or | Option 2 (Every Other Week for Weeks 1 to 4) |  |
+| NSCLC: RYBREVANT FASPRO in combination with lazertinibRYBREVANT FASPRO as a single agent HNSCC: RYBREVANT FASPRO as a single agent | Week 1 | 1,600 mg amivantamab and 20,000 units hyaluronidase | 2,400 mg amivantamab and 30,000 units hyaluronidase |  |
+| Week 2 | 1,600 mg amivantamab and 20,000 units hyaluronidase | no dose |  |  |
+| Week 3 | 1,600 mg amivantamab and 20,000 units hyaluronidase | 3,520 mg amivantamab and 44,000 units hyaluronidase |  |  |
+| Week 4 | 1,600 mg amivantamab and 20,000 units hyaluronidase | no dose |  |  |
+| Week 5 Onwards (Every 4 Weeks) | 3,520 mg amivantamab and 44,000 units hyaluronidase |  |  |  |
+| Recommended Dose for Body Weight at Baseline Greater Than or Equal to 80 kg |  |  |  |  |
+| Timing of Treatment | Option 1 (Weekly for Weeks 1 to 4) | or | Option 2 (Every Other Week for Weeks 1 to 4) |  |
+| Week 1 | 2,240 mg amivantamab and 28,000 units hyaluronidase | 3,360 mg amivantamab and 42,000 units hyaluronidase |  |  |
+| Week 2 | 2,240 mg amivantamab and 28,000 units hyaluronidase | no dose |  |  |
+| Week 3 | 2,240 mg amivantamab and 28,000 units hyaluronidase | 4,640 mg amivantamab and 58,000 units hyaluronidase |  |  |
+| Week 4 | 2,240 mg amivantamab and 28,000 units hyaluronidase | no dose |  |  |
+| Week 5 Onwards (Every 4 Weeks) | 4,640 mg amivantamab and 58,000 units hyaluronidase |  |  |  |
 
 Order of Administration
 
@@ -97,16 +126,22 @@ RYBREVANT FASPRO – Every 3-Week Dosing
 
 The recommended dosages of RYBREVANT FASPRO for every 3-week dosing are provided in Table 5.
 
-Table 5: Recommended Dosage for RYBREVANT FASPRO (Every 3-Week Dosing)
+During Weeks 1 to 3, administer RYBREVANT FASPRO weekly.
+At Week 4 onwards, administer RYBREVANT FASPRO every 3 weeks.
 
-| Indication | Body Weight at BaselineDose adjustments not required for subsequent body weight changes. | Recommended Dose | Dosing Schedule |
-| --- | --- | --- | --- |
-| NSCLC: RYBREVANT FASPRO in combination with carboplatin and pemetrexed HNSCC: RYBREVANT FASPRO as a single agent | Less than 80 kg | 1,600 mg amivantamab and 20,000 units hyaluronidase | First dose at Week 1 Day 1 |
-| 2,400 mg amivantamab and 30,000 units hyaluronidase | Weekly (total of 2 doses) from Weeks 2 to 3 Weeks 2 to 3 – Injection on Day 1 |  |  |
-| Every 3 weeks starting at Week 4 onwards |  |  |  |
-| Greater than or equal to 80 kg | 2,240 mg amivantamab and 28,000 units hyaluronidase | First dose at Week 1 Day 1 |  |
-| 3,360 mg amivantamab and 42,000 units hyaluronidase | Weekly (total of 2 doses) from Weeks 2 to 3 Weeks 2 to 3 – Injection on Day 1 |  |  |
-| Every 3 weeks starting at Week 4 onwards |  |  |  |
+Table 5: Recommended Dosage for RYBREVANT FASPRO (Every 3-Week Dosing)Dose adjustments not required for subsequent body weight changes.
+
+| Indication | Timing of Treatment | Recommended Dose for Body Weight at Baseline Less than 80 kg |
+| --- | --- | --- |
+| NSCLC: RYBREVANT FASPRO in combination with carboplatin and pemetrexed HNSCC: RYBREVANT FASPRO as a single agent | Week 1 | 1,600 mg amivantamab and 20,000 units hyaluronidase |
+| Week 2 | 2,400 mg amivantamab and 30,000 units hyaluronidase |  |
+| Week 3 | 2,400 mg amivantamab and 30,000 units hyaluronidase |  |
+| Week 4 Onwards (Every 3 Weeks) | 2,400 mg amivantamab and 30,000 units hyaluronidase |  |
+| Timing of Treatment | Recommended Dose for Body Weight at Baseline Greater Than or Equal to 80 kg |  |
+| Week 1 | 2,240 mg amivantamab and 28,000 units hyaluronidase |  |
+| Week 2 | 3,360 mg amivantamab and 42,000 units hyaluronidase |  |
+| Week 3 | 3,360 mg amivantamab and 42,000 units hyaluronidase |  |
+| Week 4 Onwards (Every 3 Weeks) | 3,360 mg amivantamab and 42,000 units hyaluronidase |  |
 
 Order of Administration
 

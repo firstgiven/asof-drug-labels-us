@@ -7,7 +7,7 @@ RYBREVANT FASPRO is a fixed-combination drug product containing amivantamab and 
   It is a glycosylated single-chain protein produced by CHO cells containing a DNA plasmid encoding for a soluble fragment of human hyaluronidase (PH20).
   Hyaluronidase (human recombinant) has a molecular weight of approximately 61 kDa.
 
-RYBREVANT FASPRO™ (amivantamab and hyaluronidase-lpuj) injection for subcutaneous use is a sterile, preservative free, clear to opalescent and colorless to pale yellow solution supplied in a single-dose vial with a pH of 5.7.
+RYBREVANT FASPRO® (amivantamab and hyaluronidase-lpuj) injection for subcutaneous use is a sterile, preservative free, clear to opalescent and colorless to pale yellow solution supplied in a single-dose vial with a pH of 5.7.
 
 Each RYBREVANT FASPRO 10 mL single-dose vial contains 1,600 mg of amivantamab and 20,000 units of hyaluronidase (human recombinant), edetate disodium (0.18 mg), glacial acetic acid (1.9 mg), methionine (10 mg), polysorbate 80 (6 mg), sodium acetate (22.1 mg), sucrose (710 mg), and Water for Injection, USP.
 
