@@ -2,12 +2,12 @@
 
 ## 12.1 Mechanism of Action
 
-Abiraterone acetate is converted in vivo to abiraterone, an androgen biosynthesis inhibitor, that inhibits 17 α-hydroxylase/C17,20-lyase (CYP17).
+Abiraterone acetate is convertedin vivoto abiraterone, an androgen biosynthesis inhibitor, that inhibits 17 α-hydroxylase/C17,20-lyase (CYP17).
 This enzyme is expressed in testicular, adrenal, and prostatic tumor tissues and is required for androgen biosynthesis.
 
 CYP17 catalyzes two sequential reactions: 1) the conversion of pregnenolone and progesterone to their 17α-hydroxy derivatives by 17α-hydroxylase activity and 2) the subsequent formation of dehydroepiandrosterone (DHEA) and androstenedione, respectively, by C17, 20-lyase activity.
 DHEA and androstenedione are androgens and are precursors of testosterone.
-Inhibition of CYP17 by abiraterone can also result in increased mineralocorticoid production by the adrenals [see Warnings and Precautions (5.1)].
+Inhibition of CYP17 by abiraterone can also result in increased mineralocorticoid production by the adrenals[seeWarnings and Precautions (5.1)].
 
 Androgen sensitive prostatic carcinoma responds to treatment that decreases androgen levels.
 Androgen deprivation therapies, such as treatment with GnRH agonists or orchiectomy, decrease androgen production in the testes but do not affect androgen production by the adrenals or in the tumor.
@@ -27,8 +27,7 @@ However, small increases in the QTc interval (i.e., <10 ms) due to abiraterone a
 
 ## 12.3 Pharmacokinetics
 
-Following administration of abiraterone acetate, the pharmacokinetics of abiraterone have been studied in healthy subjects and in patients with metastatic CRPC.
-In vivo, abiraterone acetate is converted to abiraterone.
+Following administration of abiraterone acetate, the pharmacokinetics of abiraterone have been studied in healthy subjects and in patients with metastatic CRPC.In vivo, abiraterone acetate is converted to abiraterone.
 In clinical studies, abiraterone acetate plasma concentrations were below detectable levels (<0.2 ng/mL) in >99% of the analyzed samples.
 
 Absorption
@@ -36,15 +35,15 @@ Absorption
 Following oral administration of abiraterone acetate to patients with metastatic CRPC, the median time to reach maximum plasma abiraterone concentrations is 2 hours.
 Abiraterone accumulation is observed at steady-state, with a 2-fold higher exposure (steady-state AUC) compared to a single 1,000 mg dose of abiraterone acetate.
 
-At the dose of 1,000 mg daily in patients with metastatic CRPC, steady-state values (mean ± SD) of Cmax were 226 ± 178 ng/mL and of AUC were 993 ± 639 ng.hr/mL.
+At the dose of 1,000 mg daily in patients with metastatic CRPC, steady-state values (mean ± SD) of Cmaxwere 226 ± 178 ng/mL and of AUC were 993 ± 639 ng.hr/mL.
 No major deviation from dose proportionality was observed in the dose range of 250 mg to 1,000 mg.
 However, the exposure was not significantly increased when the dose was doubled from 1,000 to 2,000 mg (8% increase in the mean AUC).
 
 Effect of Food
 
 Systemic exposure of abiraterone is increased when abiraterone acetate is administered with food.
-In healthy subjects abiraterone Cmax and AUC0-∞ were approximately 7- and 5-fold higher, respectively, when a single dose of abiraterone acetate was administered with a low-fat meal (7% fat, 300 calories) and approximately 17- and 10-fold higher, respectively, when a single dose of abiraterone acetate was administered with a high-fat (57% fat, 825 calories) meal compared to overnight fasting.
-Abiraterone AUC0-∞ was approximately 7-fold or 1.6-fold higher, respectively, when a single dose of abiraterone acetate was administered 2 hours after or 1 hour before a medium fat meal (25% fat, 491 calories) compared to overnight fasting.
+In healthy subjects abiraterone Cmaxand AUC0-∞were approximately 7- and 5-fold higher, respectively, when a single dose of abiraterone acetate was administered with a low-fat meal (7% fat, 300 calories) and approximately 17- and 10-fold higher, respectively, when a single dose of abiraterone acetate was administered with a high-fat (57% fat, 825 calories) meal compared to overnight fasting.
+Abiraterone AUC0-∞was approximately 7-fold or 1.6-fold higher, respectively, when a single dose of abiraterone acetate was administered 2 hours after or 1 hour before a medium fat meal (25% fat, 491 calories) compared to overnight fasting.
 
 Systemic exposures of abiraterone in patients with metastatic CRPC, after repeated dosing of abiraterone acetate were similar when abiraterone acetate was taken with low-fat meals for 7 days and increased approximately 2-fold when taken with high-fat meals for 7 days compared to when taken at least 2 hours after a meal and at least 1 hour before a meal for 7 days.
 
@@ -61,14 +60,14 @@ In patients with metastatic CRPC, the mean terminal half-life of abiraterone in 
 
 Metabolism
 
-Following oral administration of 14C-abiraterone acetate as capsules, abiraterone acetate is hydrolyzed to abiraterone (active metabolite).
+Following oral administration of14C-abiraterone acetate as capsules, abiraterone acetate is hydrolyzed to abiraterone (active metabolite).
 The conversion is likely through esterase activity (the esterases have not been identified) and is not CYP mediated.
 The two main circulating metabolites of abiraterone in human plasma are abiraterone sulphate (inactive) and N-oxide abiraterone sulphate (inactive), which account for about 43% of exposure each.
 CYP3A4 and SULT2A1 are the enzymes involved in the formation of N-oxide abiraterone sulphate and SULT2A1 is involved in the formation of abiraterone sulphate.
 
 Excretion
 
-Following oral administration of 14C-abiraterone acetate, approximately 88% of the radioactive dose is recovered in feces and approximately 5% in urine.
+Following oral administration of14C-abiraterone acetate, approximately 88% of the radioactive dose is recovered in feces and approximately 5% in urine.
 The major compounds present in feces are unchanged abiraterone acetate and abiraterone (approximately 55% and 22% of the administered dose, respectively).
 
 Specific Populations
@@ -95,23 +94,22 @@ Clinical Studies
 
 Effect of Other Drugs on Abiraterone Acetate Tablets
 
-Strong CYP3A4 inducers: In a clinical pharmacokinetic interaction study of healthy subjects pretreated with a strong CYP3A4 inducer (rifampin, 600 mg daily for 6 days) followed by a single dose of abiraterone acetate 1,000 mg, the mean plasma AUC∞ of abiraterone was decreased by 55%.
+Strong CYP3A4 inducers:In a clinical pharmacokinetic interaction study of healthy subjects pretreated with a strong CYP3A4 inducer (rifampin, 600 mg daily for 6 days) followed by a single dose of abiraterone acetate 1,000 mg, the mean plasma AUC∞of abiraterone was decreased by 55%.
 
-Strong CYP3A4 inhibitors: Co-administration of ketoconazole, a strong inhibitor of CYP3A4, had no clinically meaningful effect on the pharmacokinetics of abiraterone.
+Strong CYP3A4 inhibitors:Co-administration of ketoconazole, a strong inhibitor of CYP3A4, had no clinically meaningful effect on the pharmacokinetics of abiraterone.
 
 Effect of Abiraterone Acetate Tablets on Other Drugs
 
-CYP2D6 substrates: The Cmax and AUC of dextromethorphan (CYP2D6 substrate) were increased 2.8-and 2.9-fold, respectively when dextromethorphan 30 mg was given with abiraterone acetate 1,000 mg daily (plus prednisone 5 mg twice daily).
+CYP2D6 substrates:The Cmaxand AUC of dextromethorphan (CYP2D6 substrate) were increased 2.8-and 2.9-fold, respectively when dextromethorphan 30 mg was given with abiraterone acetate 1,000 mg daily (plus prednisone 5 mg twice daily).
 The AUC for dextrorphan, the active metabolite of dextromethorphan, increased approximately 1.3 fold.
 
-CYP1A2 substrates: When abiraterone acetate 1,000 mg daily (plus prednisone 5 mg twice daily) was given with a single dose of 100 mg theophylline (CYP1A2 substrate), no increase in systemic exposure of theophylline was observed.
+CYP1A2 substrates:When abiraterone acetate 1,000 mg daily (plus prednisone 5 mg twice daily) was given with a single dose of 100 mg theophylline (CYP1A2 substrate), no increase in systemic exposure of theophylline was observed.
 
-CYP2C8 substrates: The AUC of pioglitazone (CYP2C8 substrate) was increased by 46% when pioglitazone was given to healthy subjects with a single dose of 1,000 mg abiraterone acetate.
+CYP2C8 substrates:The AUC of pioglitazone (CYP2C8 substrate) was increased by 46% when pioglitazone was given to healthy subjects with a single dose of 1,000 mg abiraterone acetate.
 
 In Vitro Studies
 
-Cytochrome P450 (CYP) Enzymes: Abiraterone is a substrate of CYP3A4 and has the potential to inhibit CYP1A2, CYP2D6, CYP2C8 and to a lesser extent CYP2C9, CYP2C19 and CYP3A4/5.
+Cytochrome P450 (CYP) Enzymes:Abiraterone is a substrate of CYP3A4 and has the potential to inhibit CYP1A2, CYP2D6, CYP2C8 and to a lesser extent CYP2C9, CYP2C19 and CYP3A4/5.
 
-Transporter Systems: In vitro studies show that at clinically relevant concentrations, abiraterone acetate and abiraterone are not substrates of P-glycoprotein (P-gp) and that abiraterone acetate is an inhibitor of P-gp.
-In vitro, abiraterone and its major metabolites were shown to inhibit the hepatic uptake transporter OATP1B1.
+Transporter Systems: In vitrostudies show that at clinically relevant concentrations, abiraterone acetate and abiraterone are not substrates of P-glycoprotein (P-gp) and that abiraterone acetate is an inhibitor of P-gp.In vitro,abiraterone and its major metabolites were shown to inhibit the hepatic uptake transporter OATP1B1.
 There are no clinical data available to confirm transporter based interaction.

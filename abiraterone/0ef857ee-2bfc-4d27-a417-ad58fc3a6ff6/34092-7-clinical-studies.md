@@ -37,9 +37,9 @@ Table 7: Overall Survival of Patients Treated with Either Abiraterone Acetate or
 | (95% CI) |  |  |  |
 | Hazard ratio (95% CI)2 |  | 0.740 (0.638, 0.859) |  |
 
-1 p-value is derived from a log-rank test stratified by ECOG performance status score (0-1 vs. 2), pain score (absent vs. present), number of prior chemotherapy regimens (1 vs. 2), and type of disease progression (PSA only vs. radiographic).
+1p-value is derived from a log-rank test stratified by ECOG performance status score (0-1 vs. 2), pain score (absent vs. present), number of prior chemotherapy regimens (1 vs. 2), and type of disease progression (PSA only vs. radiographic).
 
-2 Hazard Ratio is derived from a stratified proportional hazards model.
+2Hazard Ratio is derived from a stratified proportional hazards model.
 Hazard ratio <1 favors abiraterone acetate with prednisone.
 
 Figure 1: Kaplan-Meier Overall Survival Curves in COU-AA-301 (Intent-to-Treat Analysis)
@@ -72,7 +72,7 @@ Table 8: Overall Survival of Patients Treated with Either Abiraterone Acetate or
 | Deaths | 354 (65%) | 387 (71%) |
 | Median survival (months) (95% CI) | 34.7 (32.7, 36.8) | 30.3 (28.7, 33.3) |
 | p-value1 | 0.0033 |  |
-| Hazard ratio2 (95% CI) | 0.81 (0.70, 0.93) |  |
+| Hazard ratio2(95% CI) | 0.81 (0.70, 0.93) |  |
 | 1 p-value is derived from a log-rank test stratified by ECOG performance status score (0 vs. 1).2 Hazard Ratio is derived from a stratified proportional hazards model. Hazard ratio <1 favors abiraterone acetate with prednisone. |  |  |
 
 Figure 2: Kaplan Meier Overall Survival Curves in COU-AA-302
@@ -85,10 +85,10 @@ Table 9: Radiographic Progression-free Survival of Patients Treated with Either 
 | Radiographic Progression-free Survival | Abiraterone Acetate with Prednisone (N=546) | Placebo with Prednisone (N=542) |
 | --- | --- | --- |
 | Progression or death | 150 (28%) | 251 (46%) |
-| Median rPFS (months) (95% CI) | NR (11.66, NR) | 8.28 (8.12, 8.54) |
+| Median rPFS (months)(95% CI) | NR (11.66, NR) | 8.28 (8.12, 8.54) |
 | p-value1 | <0.0001 |  |
 | Hazard ratio2 (95% CI) | 0.425 (0.347, 0.522) |  |
-| NR=Not reached. 1 p-value is derived from a log-rank test stratified by ECOG performance status score (0 vs. 1). 2 Hazard Ratio is derived from a stratified proportional hazards model. Hazard ratio <1 favors abiraterone acetate with prednisone. |  |  |
+| NR=Not reached. 1 p-value is derived from a log-rank test stratified by ECOG performance status score (0 vs. 1). 2Hazard Ratio is derived from a stratified proportional hazards model. Hazard ratio <1 favors abiraterone acetate with prednisone. |  |  |
 
 Figure 3: Kaplan Meier Curves of Radiographic Progression-free Survival in COU-AA-302 (Intent-to-Treat Analysis)
 

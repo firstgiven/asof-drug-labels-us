@@ -2,10 +2,10 @@
 
 The following are discussed in more detail in other sections of the labeling:
 
-- •Hypokalemia, Fluid Retention, and Cardiovascular Adverse Reactions due to Mineralocorticoid Excess [see Warnings and Precautions (5.1)].
-- •Adrenocortical Insufficiency [see Warnings and Precautions (5.2)].
-- •Hepatotoxicity [see Warnings and Precautions (5.3)].
-- •Increased Fractures and Mortality in Combination with Radium Ra 223 Dichloride [see Warnings and Precautions (5.4)].
+- •Hypokalemia, Fluid Retention, and Cardiovascular Adverse Reactions due to Mineralocorticoid Excess[seeWarnings and Precautions (5.1)].
+- •Adrenocortical Insufficiency[seeWarnings and Precautions (5.2)].
+- •Hepatotoxicity[seeWarnings and Precautions (5.3)].
+- •Increased Fractures and Mortality in Combination with Radium Ra 223 Dichloride[seeWarnings and Precautions (5.4)].
 
 ## 6.1 Clinical Trial Experience
 
@@ -69,7 +69,7 @@ Table 1: Adverse Reactions due to Abiraterone Acetate in COU-AA-301
 | Arrhythmia6 | 7.2 | 1.1 | 4.6 | 1.0 |
 | Chest pain or chest discomfort7 | 3.8 | 0.5 | 2.8 | 0 |
 | Cardiac failure8 | 2.3 | 1.9 | 1.0 | 0.3 |
-| 1 Adverse events graded according to CTCAE version 3.0.2 Includes terms Arthritis, Arthralgia, Joint swelling, and Joint stiffness.3 Includes terms Muscle spasms, Musculoskeletal pain, Myalgia, Musculoskeletal discomfort, and Musculoskeletal stiffness.4 Includes terms Edema, Edema peripheral, Pitting edema, and Generalized edema.5 Includes all fractures with the exception of pathological fracture.6 Includes terms Arrhythmia, Tachycardia, Atrial fibrillation, Supraventricular tachycardia, Atrial tachycardia, Ventricular tachycardia, Atrial flutter, Bradycardia, Atrioventricular block complete, Conduction disorder, and Bradyarrhythmia.7 Includes terms Angina pectoris, Chest pain, and Angina unstable. Myocardial infarction or ischemia occurred more commonly in the placebo arm than in the abiraterone acetate arm (1.3% vs. 1.1% respectively).8 Includes terms Cardiac failure, Cardiac failure congestive, Left ventricular dysfunction, Cardiogenic shock, Cardiomegaly, Cardiomyopathy, and Ejection fraction decreased. |  |  |  |  |
+| 1Adverse events graded according to CTCAE version 3.0.2Includes terms Arthritis, Arthralgia, Joint swelling, and Joint stiffness.3Includes terms Muscle spasms, Musculoskeletal pain, Myalgia, Musculoskeletal discomfort, and Musculoskeletal stiffness.4Includes terms Edema, Edema peripheral, Pitting edema, and Generalized edema.5Includes all fractures with the exception of pathological fracture.6Includes terms Arrhythmia, Tachycardia, Atrial fibrillation, Supraventricular tachycardia, Atrial tachycardia, Ventricular tachycardia, Atrial flutter, Bradycardia, Atrioventricular block complete, Conduction disorder, and Bradyarrhythmia.7Includes terms Angina pectoris, Chest pain, and Angina unstable. Myocardial infarction or ischemia occurred more commonly in the placebo arm than in the abiraterone acetate arm (1.3% vs. 1.1% respectively).8Includes terms Cardiac failure, Cardiac failure congestive, Left ventricular dysfunction, Cardiogenic shock, Cardiomegaly, Cardiomyopathy, and Ejection fraction decreased. |  |  |  |  |
 
 Table 2 shows laboratory abnormalities of interest from COU-AA-301.
 
@@ -127,7 +127,7 @@ Table 3: Adverse Reactions in ≥5% of Patients on the Abiraterone Acetate Arm i
 | Hematuria | 10 | 1.3 | 5.6 | 0.6 |
 | Skin and subcutaneous tissue disorders |  |  |  |  |
 | Rash | 8.1 | 0.0 | 3.7 | 0.0 |
-| 1 Adverse events graded according to CTCAE version 3.0.2 Includes terms Edema peripheral, Pitting edema, and Generalized edema. 3 Includes terms Arthritis, Arthralgia, Joint swelling, and Joint stiffness. |  |  |  |  |
+| 1Adverse events graded according to CTCAE version 3.0.2Includes terms Edema peripheral, Pitting edema, and Generalized edema.3Includes terms Arthritis, Arthralgia, Joint swelling, and Joint stiffness. |  |  |  |  |
 
 Table 4 shows laboratory abnormalities that occurred in greater than 15% of patients, and more frequently (>5%) in the abiraterone acetate arm compared to placebo in COU-AA-302.
 
@@ -173,13 +173,13 @@ Table 5: Adverse Reactions in ≥5% of Patients on the Abiraterone Acetate Arm i
 | Respiratory, Thoracic and Mediastinal Disorders |  |  |  |  |
 | Cough4 | 6.5 | 0.0 | 3.2 | 0 |
 
-1 All patients were receiving an GnRH agonist or had undergone orchiectomy.
+1All patients were receiving an GnRH agonist or had undergone orchiectomy.
 
-2 Adverse events graded according to CTCAE version 4.0.
+2Adverse events graded according to CTCAE version 4.0.
 
-3 Reported as an adverse event or reaction.
+3Reported as an adverse event or reaction.
 
-4 Including cough, productive cough, upper airway cough syndrome.
+4Including cough, productive cough, upper airway cough syndrome.
 
 Table 6 shows laboratory abnormalities that occurred in >15% of patients, and more frequently (>5%) in the abiraterone acetate arm compared to placebos.
 
@@ -212,12 +212,12 @@ Myocardial ischemia or myocardial infarction led to death in 3 patients in the p
 The following additional adverse reactions have been identified during post approval use of abiraterone acetate with prednisone.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-Respiratory, Thoracic and Mediastinal Disorders: non-infectious pneumonitis.
+Respiratory, Thoracic and Mediastinal Disorders:non-infectious pneumonitis.
 
-Musculoskeletal and Connective Tissue Disorders: myopathy, including rhabdomyolysis.
+Musculoskeletal and Connective Tissue Disorders:myopathy, including rhabdomyolysis.
 
-Hepatobiliary Disorders: fulminant hepatitis, including acute hepatic failure and death.
+Hepatobiliary Disorders:fulminant hepatitis, including acute hepatic failure and death.
 
-Cardiac Disorders: QT prolongation and Torsades de Pointes (observed in patients who developed hypokalemia or had underlying cardiovascular conditions).
+Cardiac Disorders:QT prolongation and Torsades de Pointes (observed in patients who developed hypokalemia or had underlying cardiovascular conditions).
 
-Immune System Disorders - Hypersensitivity: anaphylactic reactions (severe allergic reactions that include, but are not limited to difficulty swallowing or breathing, swollen face, lips, tongue or throat, or an itchy rash (urticaria)).
+Immune System Disorders-Hypersensitivity: anaphylactic reactions (severe allergic reactions that include, but are not limited to difficulty swallowing or breathing, swollen face, lips, tongue or throat, or an itchy rash (urticaria)).

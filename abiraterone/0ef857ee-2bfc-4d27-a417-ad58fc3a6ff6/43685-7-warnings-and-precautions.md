@@ -2,7 +2,7 @@
 
 ## 5.1 Hypokalemia, Fluid Retention, and Cardiovascular Adverse Reactions due to Mineralocorticoid Excess
 
-Abiraterone acetate may cause hypertension, hypokalemia, and fluid retention as a consequence of increased mineralocorticoid levels resulting from CYP17 inhibition [see Clinical Pharmacology (12.1)].
+Abiraterone acetate may cause hypertension, hypokalemia, and fluid retention as a consequence of increased mineralocorticoid levels resulting from CYP17 inhibition[seeClinical Pharmacology (12.1)].
 Monitor patients for hypertension, hypokalemia, and fluid retention at least once a month.
 Control hypertension and correct hypokalemia before and during treatment with abiraterone acetate.
 
@@ -10,12 +10,12 @@ In the combined data from 4 placebo-controlled trials using prednisone 5 mg twic
 Grades 3-4 hypertension were observed in 2% of patients each arm and grades 3-4 fluid retention in 1% of patients each arm.
 
 In LATITUDE (a randomized placebo-controlled, multicenter clinical trial), which used prednisone 5 mg daily in combination with 1,000 mg abiraterone acetate daily, grades 3-4 hypokalemia were detected in 10% of patients on the abiraterone acetate arm and 1% of patients on the placebo arm, grades 3-4 hypertension were observed in 20% of patients on the abiraterone acetate arm and 10% of patients on the placebo arm.
-Grades 3-4 fluid retention occurred in 1% of patients each arm [see Adverse Reactions (6)].
+Grades 3-4 fluid retention occurred in 1% of patients each arm[seeAdverse Reactions (6)].
 
 Closely monitor patients whose underlying medical conditions might be compromised by increases in blood pressure, hypokalemia or fluid retention, such as those with heart failure, recent myocardial infarction, cardiovascular disease, or ventricular arrhythmia.
 In postmarketing experience, QT prolongation and Torsades de Pointes have been observed in patients who develop hypokalemia while taking abiraterone acetate.
 
-The safety of abiraterone acetate in patients with left ventricular ejection fraction <50% or New York Heart Association (NYHA) Class III or IV heart failure (in COU-AA-301) or NYHA Class II to IV heart failure (in COU-AA-302 and LATITUDE) has not been established because these patients were excluded from these randomized clinical trials [seeClinical Studies (14)].
+The safety of abiraterone acetate in patients with left ventricular ejection fraction <50% or New York Heart Association (NYHA) Class III or IV heart failure (in COU-AA-301) or NYHA Class II to IV heart failure (in COU-AA-302 and LATITUDE) has not been established because these patients were excluded from these randomized clinical trials[seeClinical Studies (14)].
 
 ## 5.2 Adrenocortical Insufficiency
 
@@ -26,11 +26,11 @@ Monitor patients for symptoms and signs of adrenocortical insufficiency, particu
 
 Symptoms and signs of adrenocortical insufficiency may be masked by adverse reactions associated with mineralocorticoid excess seen in patients treated with abiraterone acetate.
 If clinically indicated, perform appropriate tests to confirm the diagnosis of adrenocortical insufficiency.
-Increased dosage of corticosteroids may be indicated before, during and after stressful situations [see Warnings and Precautions (5.1)].
+Increased dosage of corticosteroids may be indicated before, during and after stressful situations[seeWarnings and Precautions (5.1)].
 
 ## 5.3 Hepatotoxicity
 
-In postmarketing experience, there have been abiraterone acetate-associated severe hepatic toxicity, including fulminant hepatitis, acute liver failure and deaths [see Adverse Reactions (6.2)].
+In postmarketing experience, there have been abiraterone acetate-associated severe hepatic toxicity, including fulminant hepatitis, acute liver failure and deaths[seeAdverse Reactions (6.2)].
 
 In the combined data of randomized clinical trials, grade 3-4 ALT or AST increases (at least 5 x ULN) were reported in 6% of 2230 patients who received abiraterone acetate, typically during the first 3 months after starting treatment.
 Patients whose baseline ALT or AST were elevated were more likely to experience liver test elevation than those beginning with normal values.
@@ -43,9 +43,9 @@ Promptly measure serum total bilirubin, AST, and ALT if clinical symptoms or sig
 Elevations of AST, ALT, or bilirubin from the patient’s baseline should prompt more frequent monitoring.
 If at any time AST or ALT rise above five times the ULN, or the bilirubin rises above three times the ULN, interrupt abiraterone acetate treatment and closely monitor liver function.
 
-Re-treatment with abiraterone acetate at a reduced dose level may take place only after return of liver function tests to the patient’s baseline or to AST and ALT less than or equal to 2.5 x ULN and total bilirubin less than or equal to 1.5 x ULN [see Dosage and Administration (2.4)].
+Re-treatment with abiraterone acetate at a reduced dose level may take place only after return of liver function tests to the patient’s baseline or to AST and ALT less than or equal to 2.5 x ULN and total bilirubin less than or equal to 1.5 x ULN[seeDosage and Administration (2.4)].
 
-Permanently discontinue abiraterone acetate for patients who develop a concurrent elevation of ALT greater than 3 x ULN and total bilirubin greater than 2 x ULN in the absence of biliary obstruction or other causes responsible for the concurrent elevation [see Dosage and Administration (2.4)].
+Permanently discontinue abiraterone acetate for patients who develop a concurrent elevation of ALT greater than 3 x ULN and total bilirubin greater than 2 x ULN in the absence of biliary obstruction or other causes responsible for the concurrent elevation[seeDosage and Administration (2.4)].
 
 The safety of abiraterone acetate re-treatment of patients who develop AST or ALT greater than or equal to 20 x ULN and/or bilirubin greater than or equal to 10 x ULN is unknown.
 
@@ -63,11 +63,10 @@ At the primary analysis, increased incidences of fractures (28.6% vs 11.4%) and 
 The safety and efficacy of abiraterone acetate have not been established in females.
 Based on animal reproductive studies and mechanism of action, abiraterone acetate can cause fetal harm and loss of pregnancy when administered to a pregnant female.
 In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose.
-Advise males with female partners of reproductive potential to use effective contraception during treatment with abiraterone acetate and for 3 weeks after the last dose of abiraterone acetate [see Use in Specific Populations (8.1,8.3)].
-Abiraterone acetate should not be handled by females who are or may become pregnant [see How Supplied/Storage and Handling (16)].
+Advise males with female partners of reproductive potential to use effective contraception during treatment with abiraterone acetate and for 3 weeks after the last dose of abiraterone acetate[seeUse in Specific Populations (8.1,8.3)].
+Abiraterone acetate should not be handled by females who are or may become pregnant[seeHow Supplied/Storage and Handling (16)].
 
 ## 5.6 Hypoglycemia
 
-Severe hypoglycemia has been reported when abiraterone acetate was administered to patients with pre-existing diabetes receiving medications containing thiazolidinediones (including pioglitazone) or repaglinide [see Drug Interactions (7.2)].
-Monitor blood glucose in patients with diabetes during and after discontinuation of treatment with abiraterone acetate.
+Severe hypoglycemia has been reported when abiraterone acetate was administered to patients with pre-existing diabetes receiving medications containing thiazolidinediones (including pioglitazone) or repaglinide[seeDrug Interactions (7.2)].Monitor blood glucose in patients with diabetes during and after discontinuation of treatment with abiraterone acetate.
 Assess if antidiabetic drug dosage needs to be adjusted to minimize the risk of hypoglycemia.

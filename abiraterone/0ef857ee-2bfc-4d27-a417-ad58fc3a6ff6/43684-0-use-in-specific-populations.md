@@ -8,7 +8,7 @@ The safety and efficacy of abiraterone acetate have not been established in fema
 Based on findings from animal studies and the mechanism of action, abiraterone acetate can cause fetal harm and potential loss of pregnancy.
 
 There are no human data on the use of abiraterone acetate in pregnant women.
-In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose (see Data).
+In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose(see Data).
 
 Data
 
@@ -32,11 +32,11 @@ Contraception
 
 Males
 
-Based on findings in animal reproduction studies and its mechanism of action, advise males with female partners of reproductive potential to use effective contraception during treatment and for 3 weeks after the final dose of abiraterone acetate [see Use in Specific Populations (8.1)].
+Based on findings in animal reproduction studies and its mechanism of action, advise males with female partners of reproductive potential to use effective contraception during treatment and for 3 weeks after the final dose of abiraterone acetate[seeUse in Specific Populations (8.1)].
 
 Infertility
 
-Based on animal studies, abiraterone acetate may impair reproductive function and fertility in males of reproductive potential [see Nonclinical Toxicology (13.1)].
+Based on animal studies, abiraterone acetate may impair reproductive function and fertility in males of reproductive potential[seeNonclinical Toxicology (13.1)].
 
 ## 8.4 Pediatric Use
 
@@ -58,10 +58,10 @@ The systemic exposure (AUC) of abiraterone increased by approximately 7-fold and
 
 No dosage adjustment is necessary for patients with baseline mild hepatic impairment.
 In patients with baseline moderate hepatic impairment (Child-Pugh Class B), reduce the recommended dose of abiraterone acetate to 250 mg once daily.
-Do not use abiraterone acetate in patients with baseline severe hepatic impairment (Child-Pugh Class C). If elevations in ALT or AST >5 x ULN or total bilirubin >3 x ULN occur in patients with baseline moderate hepatic impairment, discontinue abiraterone acetate treatment [see Dosage and Administration (2.4)and Clinical Pharmacology (12.3)].
+Do not use abiraterone acetate in patients with baseline severe hepatic impairment (Child-Pugh Class C). If elevations in ALT or AST >5 x ULN or total bilirubin >3 x ULN occur in patients with baseline moderate hepatic impairment, discontinue abiraterone acetate treatment[seeDosage and Administration (2.4)andClinical Pharmacology (12.3)].
 
-For patients who develop hepatotoxicity during treatment, interruption of treatment and dosage adjustment may be required [see Dosage and Administration (2.4), Warnings and Precautions (5.3), and Clinical Pharmacology (12.3)].
+For patients who develop hepatotoxicity during treatment, interruption of treatment and dosage adjustment may be required[seeDosage and Administration (2.4),Warnings and Precautions (5.3), andClinical Pharmacology (12.3)].
 
 ## 8.7 Patients with Renal Impairment
 
-No dosage adjustment is necessary for patients with renal impairment [see Clinical Pharmacology (12.3)].
+No dosage adjustment is necessary for patients with renal impairment[seeClinical Pharmacology (12.3)].
