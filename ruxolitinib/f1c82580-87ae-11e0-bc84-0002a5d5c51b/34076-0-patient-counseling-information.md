@@ -29,17 +29,16 @@ Inform patients that JAKAFI/JAKAFI XR may increase blood cholesterol, and of the
 
 Major Adverse Cardiovascular Events
 
-Advise patients that events of MACE including myocardial infarction, stroke, and cardiovascular death, have been reported in clinical studies with another JAK-inhibitor used to treat rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
+Advise patients that events of MACE including myocardial infarction, stroke, and cardiovascular death, have been reported in clinical studies with another JAK inhibitor used to treat rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
 Advise patients, especially current or past smokers or patients with other cardiovascular risk factors, to be alert for the development of signs and symptoms of cardiovascular events [see Warnings and Precautions (5.6)].
 
 Thrombosis
 
-Advise patients that events of DVT and PE have been reported in clinical studies with another JAK-inhibitor used to treat rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
-Advise patients to tell their healthcare provider if they develop any signs or symptoms of a DVT or PE [see Warnings and Precautions (5.7)].
+Advise patients that JAKAFI may increase the risk of thrombosis and to tell their healthcare provider if they develop any signs or symptoms of thrombosis [see Warnings and Precautions (5.7)].
 
 Secondary Malignancies
 
-Advise patients, especially current or past smokers and patients with a known secondary malignancy (other than a successfully treated NMSC), that lymphoma and other malignancies (excluding NMSC) have been reported in clinical studies with another JAK-inhibitor used to treat rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated [see Warnings and Precautions (5.8)].
+Advise patients, especially current or past smokers and patients with a known secondary malignancy (other than a successfully treated NMSC), that lymphoma and other malignancies (excluding NMSC) have been reported in clinical studies with another JAK inhibitor used to treat rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated [see Warnings and Precautions (5.8)].
 
 Drug-Drug Interactions
 

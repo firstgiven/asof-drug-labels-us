@@ -53,8 +53,8 @@ Patients with chronic HBV infection should be treated and monitored according to
 
 ## 5.3 Symptom Exacerbation Following Interruption or Discontinuation of Treatment
 
-Following discontinuation of JAK-inhibitors, including JAKAFI/JAKAFI XR, signs and symptoms from myeloproliferative neoplasms may flare.
-Some patients with MF have experienced one or more of the following after discontinuing JAK-inhibitors: fever, respiratory distress, hypotension, disseminated intravascular coagulation, or multi-organ failure.
+Following discontinuation of JAK inhibitors, including JAKAFI/JAKAFI XR, signs and symptoms from myeloproliferative neoplasms may flare.
+Some patients with MF have experienced one or more of the following after discontinuing JAK inhibitors: fever, respiratory distress, hypotension, disseminated intravascular coagulation, or multi-organ failure.
 
 If one or more of these signs and symptoms occur after discontinuation of JAKAFI/JAKAFI XR, or while tapering the dose, evaluate for and treat any intercurrent illness and consider restarting or increasing the dose of JAKAFI/JAKAFI XR.
 Instruct patients not to interrupt or discontinue therapy without consulting their healthcare provider.
@@ -81,14 +81,14 @@ Patients should be informed about the symptoms of serious cardiovascular events 
 
 ## 5.7 Thrombosis
 
-Another JAK-inhibitor has increased the risk of thrombosis, including deep venous thrombosis (DVT), pulmonary embolism (PE), and arterial thrombosis (compared to those treated with TNF blockers) in patients with rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
+JAK inhibitors may increase the risk of thrombosis, including deep venous thrombosis (DVT), cerebral venous thrombosis (CVT), pulmonary embolism (PE), and arterial thrombosis.
 In patients with MF and PV treated with JAKAFI in clinical trials, the rates of thromboembolic events were similar in JAKAFI and control treated patients.
 
-Patients with symptoms of thrombosis should be promptly evaluated and treated appropriately.
+Promptly evaluate patients who have signs or symptoms of thrombosis, and treat appropriately.
 
 ## 5.8 Secondary Malignancies
 
-Another JAK-inhibitor has increased the risk of lymphoma and other malignancies excluding NMSC (compared to those treated with TNF blockers) in patients with rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
+Another JAK inhibitor has increased the risk of lymphoma and other malignancies excluding NMSC (compared to those treated with TNF blockers) in patients with rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
 Patients who are current or past smokers are at additional increased risk.
 
 Consider the benefits and risks for the individual patient prior to initiating or continuing therapy with JAKAFI/JAKAFI XR, particularly in patients with a known secondary malignancy (other than a successfully treated NMSC), patients who develop a malignancy, and patients who are current or past smokers.

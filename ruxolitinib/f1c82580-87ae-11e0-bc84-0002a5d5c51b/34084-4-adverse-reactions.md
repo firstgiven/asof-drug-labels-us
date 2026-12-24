@@ -196,9 +196,9 @@ Table 21 presents the most frequent nonlaboratory adverse reactions occurring up
 
 Table 21: Chronic Graft-Versus-Host Disease: All-Grade (≥ 10%) and Grades 3-5 (≥ 3%) Nonlaboratory Adverse Reactions Occurring in Patients in the Open-Label, Active-Controlled Study up to Cycle 7 Day 1 of Randomized Treatment
 
-| Adverse ReactionGrouped terms that are composites of applicable adverse reaction terms. | JAKAFI (N = 165) |  | Best Available Therapy (N = 158) |  |
+| Adverse ReactionNational Cancer Institute Common Terminology Criteria for Adverse Events, version 4.03. | JAKAFI (N = 165) |  | Best Available Therapy (N = 158) |  |
 | --- | --- | --- | --- | --- |
-| All Grades (%) | Grade ≥ 3 (%) | All Grades (%) | Grade ≥ 3 (%) |  |
+| All GradesGrouped terms that are composites of applicable adverse reaction terms. (%) | Grade ≥ 3 (%) | All Grades (%) | Grade ≥ 3 (%) |  |
 | Infections and infestations |  |  |  |  |
 | Infections (pathogen not specified) | 45 | 15 | 44 | 16 |
 | Viral infections | 28 | 5 | 23 | 5 |
@@ -245,3 +245,4 @@ Because these reactions are reported voluntarily from a population of uncertain 
 
 - Infections and Infestations: herpes simplex virus reactivation and/or dissemination
 - Metabolism and Nutrition disorders: hypoglycemia (class effect)
+- Vascular disorders: cerebral venous thrombosis (class effect)

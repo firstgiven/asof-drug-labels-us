@@ -96,7 +96,7 @@ Discontinue JAKAFI/JAKAFI XR if there is no spleen size reduction or symptom imp
 ### Dose Modifications for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With Platelet Counts of 50 × 109/L to Less Than 100 × 109/L
 
 This section applies only to patients with platelet counts of 50 × 109/L to less than 100 × 109/L prior to any treatment with JAKAFI/JAKAFI XR.
-See dose modifications in Section 2.2 (Dose Modification Guidelines for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 109/L or Greater) for hematological toxicity in patients whose platelet counts were 100 × 109/L or more prior to starting treatment with JAKAFI/JAKAFI XR.
+See dose modifications in Section 2.2 (see Dose Modification Guidelines for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 109/L or Greater) for hematological toxicity in patients whose platelet counts were 100 × 109/L or more prior to starting treatment with JAKAFI/JAKAFI XR.
 
 Dose Reductions
 
@@ -257,7 +257,7 @@ Table 10: Dose Modifications for Adverse Reactions in Patients With Acute GVHD
 | --- | --- |
 | Clinically significant thrombocytopenia after supportive measures | Reduce dose by 1 dose level. When platelets recover to previous values, dosing may return to prior dose level. |
 | ANC less than 1 x 109/L considered related to JAKAFI/JAKAFI XR | Hold JAKAFI/JAKAFI XR up to 14 days; resume at 1 dose level lower upon recovery.See Table 9 for reduced dose levels. |
-| Total bilirubin elevation, no liver GVHD | 3−5 x ULN: Continue JAKAFI/JAKAFI XR at 1 dose level lower until recovery. > 5−10 x ULN: Hold JAKAFI/JAKAFI XR for up to 14 days until bilirubin ≤ 1.5 x ULN; resume at current dose upon recovery. Total bilirubin > 10 x ULN: Hold JAKAFI/JAKAFI XR for up to 14 days until bilirubin ≤ 1.5 x ULN; resume at 1 dose level lower upon recovery. |
+| Total bilirubin elevation, no liver GVHD | 3−5 x ULN: Continue JAKAFI/JAKAFI XR at 1 dose level lower until recovery.> 5−10 x ULN: Hold JAKAFI/JAKAFI XR for up to 14 days until bilirubin ≤ 1.5 x ULN; resume at current dose upon recovery. Total bilirubin > 10 x ULN: Hold JAKAFI/JAKAFI XR for up to 14 days until bilirubin ≤ 1.5 x ULN; resume at 1 dose level lower upon recovery. |
 | Total bilirubin elevation, liver GVHD | > 3 × ULN: Continue JAKAFI/JAKAFI XR at 1 dose level lower until recovery. |
 
 ## 2.5 Recommended Dosage for Chronic Graft-Versus-Host Disease
