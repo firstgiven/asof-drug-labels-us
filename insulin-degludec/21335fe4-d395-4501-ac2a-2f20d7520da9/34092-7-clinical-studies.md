@@ -4,7 +4,7 @@
 
 A total of 3908 patients with type 2 diabetes mellitus participated in 6 randomized, parallel and active or placebo-controlled phase 3 trials of 26 weeks duration.
 
-Three studies were conducted in patients inadequately controlled on one or more OADs (e.g. metformin, pioglitazone, sulfonylurea, or sodium-glucose cotransporter-2 inhibitors (SGLT2i) (Tables 5-7).
+Three studies were conducted in patients inadequately controlled on one or more OADs (e.g., metformin, pioglitazone, sulfonylurea, or sodium-glucose cotransporter-2 inhibitors (SGLT2i) (Tables 5-7).
 Three studies were conducted in patients converting from liraglutide or basal insulin: one study was conducted in patients converting from liraglutide (with doses up to 1.8 mg), (Table 8), one study was conducted in patients converting from any basal insulin (Table 9), and one study was conducted in patients converting from insulin glargine U-100 (Table 10).
 
 In all trials, XULTOPHY 100/3.6 was titrated twice weekly by increments or decrements of 2 units (2 units insulin degludec/0.072 mg liraglutide), towards a pre-specified fasting blood glucose target.
@@ -59,10 +59,10 @@ NCT01618162: The efficacy and safety of XULTOPHY 100/3.6 compared to placebo wer
 
 The mean age of the trial population was 60 years, and mean duration of diabetes was 9 years.
 52% were male.
-75% were White, 7% were Black or African American and 9% were Hispanic or Latino ethnicity, 11% of patients had eGFR < 60 mL/min/1.73 m2; no patients had eGFR <30 mL/min/1.73 m2.
+75% were White, 7% were Black or African American and 9% were Hispanic or Latino ethnicity, 11% of patients had eGFR <60 mL/min/1.73 m2; no patients had eGFR <30 mL/min/1.73 m2.
 The mean BMI was 31.5 kg/m2.
 
-XULTOPHY 100/3.6 was started at 10 units (10 units insulin degludec/0.36 mg liraglutide) and titrated twice weekly towards a target fasting blood glucose goal of 72 to108 mg/dL.
+XULTOPHY 100/3.6 was started at 10 units (10 units insulin degludec/0.36 mg liraglutide) and titrated twice weekly towards a target fasting blood glucose goal of 72 to 108 mg/dL.
 Patients continued on pre-trial treatment with sulfonylurea, with or without metformin throughout the trial.
 
 Treatment with XULTOPHY 100/3.6 for 26 weeks resulted in a statistically significant reduction in mean HbA1c compared to placebo (see Table 6).
@@ -97,7 +97,7 @@ There were 12.8% of subjects in the XULTOPHY 100/3.6 arm and 24.7% in the placeb
 
 ### Dose of sulfonylurea was ≥ half of the maximum approved dose.
 
-NCT02773368: The efficacy and safety of XULTOPHY 100/3.6 compared to insulin glargine U-100, both administered once-daily, were studied in a 26-week randomized, open-label, two-arm parallel trial in 420 patients with type 2 diabetes mellitus inadequately controlled on a SGLT2i alone or in combination with other OADs [with or without metformin, pioglitazone, and/or dipeptidyl peptidase-4 9DPP-4) inhibitor].
+NCT02773368: The efficacy and safety of XULTOPHY 100/3.6 compared to insulin glargine U-100, both administered once-daily, were studied in a 26-week randomized, open-label, two-arm parallel trial in 420 patients with type 2 diabetes mellitus inadequately controlled on a SGLT2i alone or in combination with other OADs [with or without metformin, pioglitazone, and/or dipeptidyl peptidase-4 (DPP-4) inhibitor].
 At randomization, the DPP-4 inhibitor was discontinued.
 
 The mean age of the trial population was 57 years and mean duration of diabetes was 10 years.
@@ -137,7 +137,7 @@ Controlled on SGLT2i Alone or in Combination with Metformin, Pioglitazone and/or
 
 A Primary endpoint was tested for non-inferiority of XULTOPHY 100/3.6 to insulin glargine U-100 on a non-inferiority margin of 0.3%.
 
-# Estimated using an ANCOVA with treatment, pretrial OAD group and region as factors and corresponding baseline value as covariate.
+# Estimated using an ANCOVA with treatment, pre-trial OAD group and region as factors and corresponding baseline value as covariate.
 For HbA1c (%), missing week 26 measurements from subjects who discontinued early were multiply-imputed using information from subjects who also discontinued early but still had a week 26 measurement (retrieved dropouts).
 
 ## Patients with missing HbA1c value at week 26 data were considered non-responders.
@@ -148,9 +148,9 @@ There were 6.2% of subjects in the XULTOPHY 100/3.6 arm and 2.4% in the insulin 
 
 ## 14.3 Patients Currently on Basal Insulin or GLP-1 Receptor Agonist
 
-Converting to XULTOPHY 100/3.6 from GLP-1 receptor agonist
+Converting to XULTOPHY 100/3.6 from GLP-1 Receptor Agonist
 
-NCT01676116: The efficacy and safety of XULTOPHY 100/3.6 (once-daily) compared to unchanged pretrial liraglutide up to a dose of 1.8 mg daily, were studied in a 26-week randomized, open-label, treat-to-target (fasting blood glucose goal of 72 to 90 mg/dL) trial.
+NCT01676116: The efficacy and safety of XULTOPHY 100/3.6 (once-daily) compared to unchanged pre-trial liraglutide up to a dose of 1.8 mg daily, were studied in a 26-week randomized, open-label, treat-to-target (fasting blood glucose goal of 72 to 90 mg/dL) trial.
 The trial included 348 patients with type 2 diabetes mellitus inadequately controlled on liraglutide and metformin alone or in combination with pioglitazone, sulfonylurea or both.
 Oral anti-diabetic drugs (OADs) were continued at pretrial doses throughout the trial, and 22% of subjects were treated with sulfonylureas (SU) in combination with metformin with or without pioglitazone.
 The mean age of the population was 58 years, and mean duration of diabetes was 10 years.
@@ -187,12 +187,12 @@ Results of a 26-Week Trial with XULTOPHY 100/3.6 in Patients with Type 2 Diabete
 2. # Estimated using an ANCOVA with treatment, pretrial liraglutide and region as fixed factors and baseline response as covariate.
    Multiple imputation modeled “return to baseline” of the treatment effect for subjects having missing week 26 data.
 3. ## Patients with missing HbA1c data at week 26 were considered as non-responders.
-4. There were 5.2% of subjects in the XULTOPHY 100/3.6 arm and 19m% in the liraglutide arm for whom HbA1c data was missing at week 26.
+4. There were 5.2% of subjects in the XULTOPHY 100/3.6 arm and 19% in the liraglutide arm for whom HbA1c data was missing at week 26.
 
 Figure 3.
 Mean HbA1c (%) By Treatment Week in Patients with Type 2 Diabetes Mellitus Inadequately Controlled on Liraglutide
 
-IDegLira=XULTOPHY 100/3.6
+1. IDegLira=XULTOPHY 100/3.6
 
 Converting from basal insulin
 
@@ -202,7 +202,7 @@ Basal insulin and sulfonylurea/glinides were discontinued at randomization.
 The mean age of the trial population was 57 years, and mean duration of diabetes was 11 years.
 55% were male.
 77% were White, 5% Black or African American.
-10% were Hispanic or Latino ethnicity, 7% of patients had eGFR < 60 mL/min/1.73 m2; no patient had eGFR <30 mL/min/1.73 m2.
+10% were Hispanic or Latino ethnicity, 7% of patients had eGFR <60 mL/min/1.73 m2; no patient had eGFR <30 mL/min/1.73 m2.
 The mean BMI was 33.7 kg/m2.
 The mean dose of metformin and basal insulin in patients entering the trial was approximately 2 g and 29 units, respectively.
 
@@ -256,7 +256,7 @@ NCT01952145: The efficacy and safety of XULTOPHY 100/3.6 compared to insulin gla
 The mean age of the trial population was 59 years and mean duration of diabetes was 12 years.
 50% were male.
 95% were White, 2% Black or African American.
-43% were Hispanic or Latino ethnicity, 6% of patients had eGFR < 60mL/min/1.73m2; one patient had eGFR < 30mL/min/1.73m2.
+43% were Hispanic or Latino ethnicity, 6% of patients had eGFR <60 mL/min/1.73 m2; one patient had eGFR <30 mL/min/1.73 m2.
 The mean BMI was 32 kg/m2.
 The mean dose of insulin glargine U-100 in patients entering the trial was 32 units.
 
@@ -321,7 +321,7 @@ Each was administered once-daily in addition to standard of care treatments for 
 Patients either were 50 years of age or older and had established, stable cardiovascular, cerebrovascular, peripheral artery disease, chronic kidney disease or chronic heart failure (85% of patients) or were 60 years of age or older and had other specified risk factors for cardiovascular disease (15% of patients).
 The population was 63% male, 76% White 11% Black or African American, and 10% Asian; 15% of the population was Hispanic or Latino.
 The mean HbA1c was 8.4% and the mean BMI was 33.6 kg/m2.
-The baseline mean eGFR was 68 mL/min/1.73m2.
+The baseline mean eGFR was 68 mL/min/1.73 m2.
 
 In total, 98% of the patients completed the trial; vital status was known at the end of the trial for 99%.
 The primary endpoint was the time from randomization to the first occurrence of MACE, defined as: cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke.

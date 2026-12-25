@@ -83,7 +83,9 @@ Monitor renal function in patients reporting adverse reactions to XULTOPHY 100/3
 ## 5.8 Severe Gastrointestinal Adverse Reactions
 
 Use of GLP-1 receptor agonists, including liraglutide, one of the components of XULTOPHY 100/3.6, has been associated with gastrointestinal adverse reactions, sometimes severe [see Adverse Reactions (6)].
-In a XULTOPHY 100/3.6 clinical trial severe gastrointestinal adverse reactions were reported among patients receiving XULTOPHY 100/3.6 (0.8 %) and patients receiving the active comparators liraglutide (2.9%) and insulin degludec (0.2%) [see Clinical Studies (14.2)].Severe gastrointestinal adverse reactions have also been reported postmarketing with GLP-1 receptor agonists.XULTOPHY 100/3.6 is not recommended in patients with severe gastroparesis.
+In a XULTOPHY 100/3.6 clinical trial severe gastrointestinal adverse reactions were reported among patients receiving XULTOPHY 100/3.6 (0.8 %) and patients receiving the active comparators liraglutide (2.9%) and insulin degludec (0.2%) [see Clinical Studies (14.2)].
+
+Severe gastrointestinal adverse reactions have also been reported postmarketing with GLP-1 receptor agonists.XULTOPHY 100/3.6 is not recommended in patients with severe gastroparesis.
 
 ## 5.9 Hypersensitivity Reactions
 
@@ -115,7 +117,19 @@ Fluid retention may lead to or exacerbate congestive heart failure.
 Patients treated with insulin containing products, including XULTOPHY 100/3.6 and a PPAR-gamma agonist should be observed for signs and symptoms of congestive heart failure.
 If congestive heart failure develops, it should be managed according to current standards of care and discontinuation or dose reduction of the PPAR-gamma agonist must be considered.
 
-## 5.13 Pulmonary Aspiration During General Anesthesia or Deep Sedation
+## 5.13 Unilateral Decrease or Loss of Vision: Non-arteritic Anterior Ischemic Optic Neuropathy
+
+Non-arteritic anterior ischemic optic neuropathy (NAION), a rare condition that can result in acute, painless decreased vision in one eye, including permanent loss of vision, has been reported in patients treated with GLP-1 receptor agonists.
+Based on published literature, the annual incidence of NAION is 2.3 to 10.2 cases per 100,000 persons in adults older than 50 years of age.
+Data from an analysis of randomized controlled clinical trials for multiple GLP-1 receptor agonists showed an occurrence of 6.4 NAION cases per 100,000 person-years in GLP-1 receptor agonist-treated patients versus 3.8 NAION cases per 100,000 person-years in placebo- or non-GLP-1 receptor agonist comparator-treated patients.
+The available data have not established a causal relationship between GLP-1 receptor agonist treatment and NAION.
+
+Patients with a history of NAION are at increased risk of another NAION event in either eye.
+Instruct patients to immediately report sudden onset of acute, painless decreased vision; visual field deficits; or other visual disturbance in one eye.
+If NAION is suspected, promptly refer the patient to an ophthalmologist for evaluation.
+Consider discontinuing XULTOPHY 100/3.6 in patients who develop NAION, unless the benefits of treatment clearly outweigh the risks.
+
+## 5.14 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 XULTOPHY 100/3.6 delays gastric emptying [see Clinical Pharmacology (12.1)].
 There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.

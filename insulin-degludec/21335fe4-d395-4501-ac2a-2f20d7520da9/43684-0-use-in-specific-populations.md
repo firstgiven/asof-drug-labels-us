@@ -18,14 +18,14 @@ Liraglutide exposure was associated with early embryonic deaths and an imbalance
 In pregnant rabbits administered liraglutide during organogenesis, decreased fetal weight and an increased incidence of major fetal abnormalities were seen at exposures below the human exposures at the MRHD (see Data).
 
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
-The estimated background risk of major birth defects is 6 to 10% in women with pregestational diabetes with a peri-conceptional HbA1c >7 and has been reported to be as high as 20 to 25% in women with a peri-conceptional HbA1c >10.
+The estimated background risk of major birth defects is 6 to 10% in women with pre-gestational diabetes with a peri-conceptional HbA1c >7 and has been reported to be as high as 20 to 25% in women with a peri-conceptional HbA1c >10.
 The estimated background risk of miscarriage for the indicated population is unknown.
 
 Clinical Considerations
 
 Disease-Associated Maternal and/or Embryo/fetal Risk
 
-Hypoglycemia and hyperglycemia occur more frequently during pregnancy in patients with pre-gestational diabetes.
+Hypoglycemia and hyperglycemia occur more frequently during pregnancy in patients with pregestational diabetes.
 Poorly controlled diabetes in pregnancy increases the maternal risk for diabetic ketoacidosis, preeclampsia, spontaneous abortions, preterm delivery, and delivery complications.
 Poorly controlled diabetes mellitus increases the fetal risk for major birth defects, stillbirth, macrosomia related morbidity.
 

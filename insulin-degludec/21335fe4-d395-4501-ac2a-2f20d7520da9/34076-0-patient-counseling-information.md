@@ -14,7 +14,7 @@ Instruct patients to discontinue XULTOPHY 100/3.6 promptly and contact their phy
 
 Never Share a XULTOPHY 100/3.6 Pen Between Patients
 
-Advise patients that they must never share a XULTOPHY 100/3.6 pen with another person, even if the needle is changed, because doing so carries a risk for transmission of blood-borne pathogens [see Warnings and Precautions (5.3].
+Advise patients that they must never share a XULTOPHY 100/3.6 pen with another person, even if the needle is changed, because doing so carries a risk for transmission of blood-borne pathogens [see Warnings and Precautions (5.3)].
 
 Hyperglycemia or Hypoglycemia with Changes in Insulin Regimen
 
@@ -56,10 +56,16 @@ Acute Gallbladder Disease
 Inform patients of the potential risk for cholelithiasis or cholecystitis.
 Instruct patients to contact their physician if cholelithiasis or cholecystitis is suspected for appropriate clinical follow-up [see Warnings and Precautions (5.10)].
 
+Unilateral Decrease or Loss of Vision: NAION
+
+Advise patients that a rare eye condition called NAION, which can cause acute, painless decreased vision including permanent vision loss, has been reported in patients treated with GLP-1 receptor agonists.
+Instruct patients to contact their healthcare provider immediately if they experience sudden onset of acute, painless, decreased vision; visual field deficits; or other visual disturbance in one eye.
+Inform patients who have had NAION that they are at increased risk of recurrence [see Warnings and Precautions (5.13)].
+
 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 Inform patients that XULTOPHY 100/3.6 may cause their stomach to empty more slowly which may lead to complications with anesthesia or deep sedation during planned surgeries or procedures.
-Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking XULTOPHY 100/3.6 [see Warnings and Precautions (5.13)].
+Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking XULTOPHY 100/3.6 [see Warnings and Precautions (5.14)].
 
 Pregnancy
 
@@ -73,11 +79,11 @@ Instruct patients who miss a dose of XULTOPHY 100/3.6 to resume the once-daily d
 If more than three days have elapsed since the last XULTOPHY 100/3.6 dose, reinitiate XULTOPHY 100/3.6 at the recommended starting dose to reduce the risk of gastrointestinal adverse reactions associated with reinitiation of treatment.
 XULTOPHY 100/3.6 should be titrated at the direction of a healthcare provider [see Dosage and Administration (2.1, 2.2, 2.3, 2.4)].
 
-© 2025 Novo Nordisk
+© 2026 Novo Nordisk
 
 Novo Nordisk®, TRESIBA® and XULTOPHY® 100/3.6 are registered trademarks of Novo Nordisk A/S.
 
-PATENT Information: http://novonordisk-us.com/products/product-patents.html
+PATENT Information: https://novonordisk-us.com/products/product-patents.html
 
 Manufactured by:
 

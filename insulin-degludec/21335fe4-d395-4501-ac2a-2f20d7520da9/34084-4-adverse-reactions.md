@@ -10,7 +10,8 @@ The following serious adverse reactions are described below or elsewhere in the 
 - •Hypersensitivity Reactions [see Warnings and Precautions (5.9)]
 - •Acute Gallbladder Disease [see Warnings and Precautions (5.10)]
 - •Hypokalemia [see Warnings and Precautions (5.11)]
-- •Pulmonary Aspiration During General Anesthesia or Deep Sedation [see Warnings and Precautions (5.13)]
+- •Unilateral Decrease or Loss of Vision: NAION [see Warnings and Precautions (5.13)]
+- •Pulmonary Aspiration During General Anesthesia or Deep Sedation [see Warnings and Precautions (5.14)]
 
 ## 6.1 Clinical Trial Experience
 
@@ -25,9 +26,10 @@ The mean duration of diabetes was 9 years and the mean HbA1c at baseline was 8.2
 A history of neuropathy, ophthalmopathy, nephropathy and cardiovascular disease at baseline was reported in 25%, 12%, 7% and 6% respectively.
 The mean estimated glomerular filtration rate (eGFR) at baseline was 88.3 mL/min/1.73 m2 and 6% of the patients had an eGFR less than 60 mL/min/1.73 m2.
 
-Table 3: Adverse Reactions Occurring in ≥5% of XULTOPHY 100/3.6-Treated Patients with Type 2 Diabetes Mellitus
+Table 3.
+Adverse Reactions Occurring in ≥5% of XULTOPHY 100/3.6-Treated Patients with Type 2 Diabetes Mellitus
 
-|  | XULTOPHY 100/3.6N = 1881% |
+|  | XULTOPHY 100/3.6N=1881% |
 | --- | --- |
 | Nasopharyngitis | 10 |
 | Headache | 9 |
@@ -49,13 +51,13 @@ No clinically important differences in risk of severe hypoglycemia between XULTO
 Table 4.
 Hypoglycemia Episodes Reported in XULTOPHY 100/3.6-Treated Patients with T2DM
 
-|  | Patients naïve to basal insulin or GLP-1 receptor agonist |  |  | Patients currently on GLP-1 receptor agonist | Patients currently on basal insulin |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | XULTOPHY 100/3.6 NCT01336023 | XULTOPHY 100/3.6 NCT01618162 | XULTOPHY 100/3.6NCT02773368 | XULTOPHY 100/3.6NCT01676116 | XULTOPHY 100/3.6NCT01392573 | XULTOPHY 100/3.6NCT01952145 |  |  |
-| Total Subjects (N) | 825 | 288 | 209 | 291 | 199 | 278 |  |  |
-| Severe Hypoglycemia (%)† | 0.2 | 0.7 | 0.5 | 0.3 | 0.5 | 0 |  |  |
-| Hypoglycemia with a glucose level <54 mg/dL (%)* | 27.6 | 37.2 | 14.4 | 27.1 | 22.1 | 24.8 |  |  |
-| † Episode requiring assistance of another person to actively administer carbohydrate, glucagon, or other resuscitative actions. |  |  |  |  |  |  |  |  |
+|  | Patients Naïve to Basal Insulin or GLP-1 Receptor Agonist |  |  | Patients Currently on GLP-1 Receptor Agonist | Patients Currently on Basal Insulin |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | XULTOPHY 100/3.6 NCT01336023 | XULTOPHY 100/3.6 NCT01618162 | XULTOPHY 100/3.6NCT02773368 | XULTOPHY 100/3.6NCT01676116 | XULTOPHY 100/3.6NCT01392573 | XULTOPHY 100/3.6NCT01952145 |
+| Total Subjects (N) | 825 | 288 | 209 | 291 | 199 | 278 |
+| Severe Hypoglycemia (%)† | 0.2 | 0.7 | 0.5 | 0.3 | 0.5 | 0 |
+| Hypoglycemia with a glucose level <54 mg/dL (%)* | 27.6 | 37.2 | 14.4 | 27.1 | 22.1 | 24.8 |
+| † Episode requiring assistance of another person to actively administer carbohydrate, glucagon, or other resuscitative actions. |  |  |  |  |  |  |
 
 * Episodes of hypoglycemia with a glucose level below 54 mg/dL that are associated with or without symptoms of hypoglycemia.
 

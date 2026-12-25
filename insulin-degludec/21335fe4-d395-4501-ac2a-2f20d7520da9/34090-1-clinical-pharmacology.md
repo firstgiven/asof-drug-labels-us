@@ -136,7 +136,7 @@ Liraglutide
 
 The drug-drug interaction studies were performed at steady state with liraglutide 1.8 mg/day.
 Before administration of concomitant treatment, subjects underwent a 0.6 mg weekly dose increase to reach the maximum dose of 1.8 mg/day.
-Administration of the interacting drugs was timed so that Cmax of liraglutide (8-12 h) would coincide with the absorption peak of the coadministered drugs.
+Administration of the interacting drugs was timed so that Cmax of liraglutide (8-12 h) would coincide with the absorption peak of the co-administered drugs.
 
 Digoxin
 
@@ -162,7 +162,7 @@ Acetaminophen Cmax was decreased by 31% and median Tmax was delayed up to 15 min
 
 Griseofulvin
 
-Liraglutide did not change the overall exposure (AUC) of griseofulvin following co-administration of a single dose of griseofulvin 500 mg with liraglutide at steady state.
+Liraglutide did not change the overall exposure (AUC) of griseofulvin following coadministration of a single dose of griseofulvin 500 mg with liraglutide at steady state.
 Griseofulvin Cmax increased by 37% while median Tmax did not change.
 
 Oral Contraceptives
@@ -182,14 +182,14 @@ XULTOPHY 100/3.6
 
 Administration of XULTOPHY 100/3.6 may cause formation of antibodies against insulin degludec and/or liraglutide.
 In rare cases, the presence of such antibodies may necessitate adjustment of the XULTOPHY 100/3.6 dose in order to correct a tendency to hyper- or hypoglycemia.
-During the 26-52-week clinical trials where antibodies were measured in patients receiving XULTOPHY 100/3.6, 90/812 (11%) patients were positive for insulin degludec specific antibodies at end of treatment vs. 22/936 (2%) at baseline, 250/811 (31%) patients were positive for antibodies cross-reacting with human insulin at end of treatment vs. 136/930 (15%) at baseline.
+During the 26- to 52-week clinical trials where antibodies were measured in patients receiving XULTOPHY 100/3.6, 90/812 (11%) patients were positive for insulin degludec specific antibodies at end of treatment vs. 22/936 (2%) at baseline, 250/811 (31%) patients were positive for antibodies cross-reacting with human insulin at end of treatment vs. 136/930 (15%) at baseline.
 17/815 (2%) of patients developed treatment induced anti-liraglutide antibodies.
 No patients had preexisting anti-liraglutide antibodies.
 Antibody formation has not been associated with reduced efficacy of XULTOPHY 100/3.6.
 
 Liraglutide
 
-A subset of liraglutide-treated patients (1104 of 2501, 44%) in five adult double-blind clinical trials of 26-weeks duration or longer were tested for the presence of anti-liraglutide antibodies at the end of treatment [see Clinical Studies (14.1)] and 102/1104 (9%) of liraglutide-treated patients developed anti-liraglutide antibodies.
+A subset of liraglutide-treated patients (1104 of 2501, 44%) in five adult double-blind clinical trials of 26 weeks duration or longer were tested for the presence of anti-liraglutide antibodies at the end of treatment [see Clinical Studies (14.1)] and 102/1104 (9%) of liraglutide-treated patients developed anti-liraglutide antibodies.
 Of these 102 liraglutide-treated patients, 56 (5%) patients developed antibodies that cross-reacted with native GLP-1.
 These cross-reacting antibodies were not tested for neutralizing effect against native GLP-1, and thus the potential for clinically significant neutralization of native GLP-1 was not assessed.
 Antibodies that had a neutralizing effect on liraglutide in an in vitro assay occurred in 12 (1%) of the liraglutide-treated patients.
