@@ -1,7 +1,7 @@
 # PRINCIPAL DISPLAY PANEL
 
-1. Saxenda®NDC 0169-2800-15
-2. (liraglutide) injection List 280015
+- Saxenda®NDC 0169-2800-15
+- (liraglutide) injection List 280015
 
 18 mg/3 mL (6 mg/mL)
 

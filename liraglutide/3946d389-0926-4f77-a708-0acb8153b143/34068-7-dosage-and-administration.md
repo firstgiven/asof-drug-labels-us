@@ -31,15 +31,14 @@ Dosage Escalation Schedule
 | 4 | 2.4 mg |
 | 5 and onward | 3 mg |
 
-1. Adult Patients
-2. •For adults, the recommended dosage of SAXENDA is 3 mg daily, lower dosages are for titration only.
-3. •Discontinue SAXENDA if the patient cannot tolerate the 3 mg dosage.
-4. •If patients do not tolerate an increased dose during dosage escalation, consider delaying dosage escalation for approximately one additional week.
-5. •Evaluate the change in body weight 16 weeks after initiating SAXENDA and discontinue SAXENDA if the patient has not lost at least 4% of baseline body weight, since it is unlikely that the patient will achieve and sustain clinically meaningful weight loss with continued treatment.
-6. •In adult patients with type 2 diabetes, monitor blood glucose prior to starting SAXENDA and during SAXENDA treatment.
+- Adult Patients
 
-Pediatric Patients
-
+- •For adults, the recommended dosage of SAXENDA is 3 mg daily, lower dosages are for titration only.
+- •Discontinue SAXENDA if the patient cannot tolerate the 3 mg dosage.
+- •If patients do not tolerate an increased dose during dosage escalation, consider delaying dosage escalation for approximately one additional week.
+- •Evaluate the change in body weight 16 weeks after initiating SAXENDA and discontinue SAXENDA if the patient has not lost at least 4% of baseline body weight, since it is unlikely that the patient will achieve and sustain clinically meaningful weight loss with continued treatment.
+- •In adult patients with type 2 diabetes, monitor blood glucose prior to starting SAXENDA and during SAXENDA treatment.
+- Pediatric Patients
 - •For pediatric patients, the recommended maintenance dosage of SAXENDA is 3 mg daily.
   Pediatric patients who do not tolerate 3 mg daily may have their maintenance dose reduced to 2.4 mg daily.
   Discontinue SAXENDA if the patient cannot tolerate the 2.4 mg dose.

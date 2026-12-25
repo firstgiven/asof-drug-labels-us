@@ -58,10 +58,16 @@ Hypersensitivity Reactions
 Inform patients that serious hypersensitivity reactions have been reported during postmarketing use of SAXENDA.
 Advise patients on the symptoms of hypersensitivity reactions and instruct them to stop taking SAXENDA and seek medical advice promptly if such symptoms occur [see Warnings and Precautions (5.8)].
 
+Unilateral Decrease or Loss of Vision: NAION
+
+Advise patients that a rare eye condition called NAION, which can cause acute, painless decreased vision including permanent vision loss, has been reported in patients treated with GLP-1 receptor agonists.
+Instruct patients to contact their healthcare provider immediately if they experience sudden onset of acute, painless, decreased vision; visual field deficits; or other visual disturbance in one eye.
+Inform patients who have had NAION that they are at increased risk of recurrence [see Warnings and Precautions (5.9)].
+
 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 Inform patients that SAXENDA may cause their stomach to empty more slowly which may lead to complications with anesthesia or deep sedation during planned surgeries or procedures.
-Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking SAXENDA [see Warnings and Precautions (5.9)].
+Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking SAXENDA [see Warnings and Precautions (5.10)].
 
 Never Share a SAXENDA Pen Between Patients
 

@@ -107,8 +107,8 @@ Effect of SAXENDA on Anthropometry and Cardiometabolic Parameters in 56-week Tri
 Changes in waist circumference and cardiometabolic parameters with SAXENDA are shown in Table 6 for Study 1 (patients without diabetes mellitus) and Table 7 for Study 2 (patients with type 2 diabetes).
 Results from Study 3, which also enrolled patients without diabetes mellitus, were similar to Study 1.
 
-1. Table 6.
-   Mean Changes in Anthropometry and Cardiometabolic Parameters in Study 1 (Patients without Diabetes)
+- Table 6.
+  Mean Changes in Anthropometry and Cardiometabolic Parameters in Study 1 (Patients without Diabetes)
 
 |  | SAXENDA N=2487 |  | Placebo N=1244 |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -124,11 +124,13 @@ Results from Study 3, which also enrolled patients without diabetes mellitus, we
 | HDL Cholesterol (mg/dL)* | 51.4 | 2.3 | 50.9 | 0.5 | 1.9 |
 | Triglycerides (mg/dL)† | 125.7 | -13 | 128.3 | -4.1 | -7.1 |
 
-1. Based on last observation carried forward method while on study drug
-2. 1 Least squares mean adjusted for treatment, country, sex, pre-diabetes status at screening, baseline BMI stratum and an interaction between pre-diabetes status at screening and BMI stratum as fixed factors, and the baseline value as covariate.
-3. 2 See Warnings and Precautions (5.5)
-4. * Baseline value is the geometric mean
-5. † Values are baseline median, median % change, and the Hodges-Lehmann estimate of the median treatment difference.Table 7.
+- Based on last observation carried forward method while on study drug
+- 1 Least squares mean adjusted for treatment, country, sex, pre-diabetes status at screening, baseline BMI stratum and an interaction between pre-diabetes status at screening and BMI stratum as fixed factors, and the baseline value as covariate.
+- 2 See Warnings and Precautions (5.5)
+- * Baseline value is the geometric mean
+
+1. † Values are baseline median, median % change, and the Hodges-Lehmann estimate of the median treatment difference.
+2. Table 7.
    Mean Changes in Anthropometry and Cardiometabolic Parameters in Study 2 (Patients with Diabetes Mellitus)
 
 |  | SAXENDA N=423 |  | Placebo N=212 |  |  |
@@ -222,4 +224,4 @@ Full Analysis Set.
 Baseline values are means, changes from baseline at Week 56 are estimated means (least-squares) and treatment contrasts at Week 56 are estimated treatment differences.
 Missing observations were imputed from the placebo arm based on a jump to reference multiple (x100) imputation approach.
 
-1. ** Baseline values are geometric means.
+- ** Baseline values are geometric means.
