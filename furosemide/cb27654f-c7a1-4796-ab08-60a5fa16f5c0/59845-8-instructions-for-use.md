@@ -288,7 +288,7 @@ Confirm the Infusion Worked
 
 Step 22
 
-Look in the window on the back of the Infusor to check whether all the medicine was delivered.
+Look in the window on the back of the Lasix ONYU Infusor to check whether all the medicine was delivered.
 
 - If the middle of the window is all gray (whole gray stopper is visible with very little or no liquid), all of the medicine was delivered.
   If you see anything else (like a lot of liquid, a large bubble in the liquid, no gray stopper, or only part of the gray stopper), some of the medicine was not delivered.
@@ -427,7 +427,6 @@ The Reusable Unit should not be thrown away (disposed of) with household waste a
 Throw away the Reusable Unit according to local regulations for electronic devices with lithium batteries.
 
 Alternatively, the Reusable Unit may be returned to SQ Innovation, free of charge, for proper and safe recycling.
-Go to Chapter 4 for more information.
 
 The Status Light is Flashing Red
 
@@ -471,7 +470,7 @@ You Can See the Needle
 You may see the needle in one of these situations:
 
 - You press the Start/Stop Button before the Lasix ONYU Infusor is placed on the stomach, see Section A below for what to do.
-- You remove the Infusor before infusion is done or the Lasix ONYU Infusor falls off during the 5-hour infusion, see Section B below for what to do.
+- You remove the Lasix ONYU Infusor before infusion is done or the Lasix ONYU Infusor falls off during the 5-hour infusion, see Section B below for what to do.
 - The needle did not retract automatically after infusion, see Section C below for what to do.
 
 Do not touch the needle because you could get an injury.
@@ -490,7 +489,7 @@ Follow the steps below:
 
 B. If you see the needle because the Lasix ONYU Infusor fell off or it was removed before infusion was done, follow the steps below:
 
-You should not stick the Infusor back on the stomach because it may fall off again.
+You should not stick the Lasix ONYU Infusor back on the stomach because it may fall off again.
 
 1. Press and hold the Start/StopButton (4 seconds) until the Status Light flashes red and you hear the Alarm Tone (2 short beeps).
 2. Pull apart the white Reusable Unit and green Disposable Unit.
@@ -516,7 +515,7 @@ Follow these steps below if you need to stop the Lasix ONYU Infusor before the 5
 Do not remove the Lasix ONYU Infusor from the stomach before stopping it.
 Removing the Lasix ONYU Infusor from the body before stopping it will expose the needle, and you could get an injury if you touch it.
 
-1. Press and hold the Start/StopButton (4 seconds) until you hear the Alarm Tone (2 short beeps) and the Status Light is flashing red.
+1. Press and hold the Start/Stop Button (4 seconds) until you hear the Alarm Tone (2 short beeps) and the Status Light is flashing red.
 2. Confirm infusion was stopped.
    Check the Status Light:
    - If the Status Light is flashing red and you hear the Alarm Tone (2 short beeps), infusion has stopped.
@@ -609,7 +608,7 @@ A. If the infusion does not start, follow the steps below:
      The Lasix ONYU Infusor is ready to deliver infusion.
      If the Lasix ONYU Infusor is not on the body, go to Step 12 in Prepare the Application site.
      If the Lasix ONYU Infusor is on the body, go to Step 17 in Start the infusion.
-   - If the Status Light is flashing red and you hear the Alarm Tone (2 short beeps), there is a problem with the Infusor.
+   - If the Status Light is flashing red and you hear the Alarm Tone (2 short beeps), there is a problem with the Lasix ONYU Infusor.
      Go to Troubleshooting: The Status Light is Flashing Red to see what to do.
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.

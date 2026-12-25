@@ -23,4 +23,4 @@ Lasix® ONYU (furosemide injection 80 mg/2.67 mL) for subcutaneous use
 
 Manufactured for: SQ Innovation, Inc. 20 Burlington Mall Road, Suite 220 Burlington, MA 01803 USA
 
-Patent Protected ©2023
+Patent Protected ©2026

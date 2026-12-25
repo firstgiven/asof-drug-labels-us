@@ -9,7 +9,7 @@ The structural formula is as follows:
 
 Molecular Formula: C12H11ClN2O5S
 
-Molecular Weight: 330.75 g/mol
+Molecular Weight: 330.74 g/mol
 
 Lasix ONYU is a single-dose prefilled cartridge co-packaged with a single-use Disposable Unit of the Infusor.
 
