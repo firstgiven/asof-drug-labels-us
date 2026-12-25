@@ -1,4 +1,4 @@
-ERZOFRI ®(paliperidone palmitate) extended-release injectable suspension
+ERZOFRI®(paliperidone palmitate) extended-release injectable suspension
 
 Product of China.
 
@@ -8,6 +8,6 @@ Shandong Luye Pharmaceutical Co., Ltd. No.15 Chuangye Road Yantai, Shandong Prov
 
 Manufactured for: Luye Innomind Pharma Shijiazhuang Co., Ltd. Shijiazhuang, Hebei Province, China 050000
 
-For patent information: www.luyeusa.com/patents
+For patent information: luyepharmausa.com/patents/
 
-© 2024 Luye Innomind Pharma Shijiazhuang Co., Ltd.
+© 2026 Luye Innomind Pharma Shijiazhuang Co., Ltd.

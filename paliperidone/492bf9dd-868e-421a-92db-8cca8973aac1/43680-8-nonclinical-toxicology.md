@@ -20,8 +20,8 @@ The relevance of these tumor findings in rodents to human risk is unclear [see W
 
 Mutagenesis
 
-Paliperidone palmitate was not genotoxic in the in vitroAmes bacterial reverse mutation test or the mouse lymphoma assay.
-Paliperidone was not genotoxic in the in vitroAmes bacterial reverse mutation test, the mouse lymphoma assay, or the in vivorat bone marrow micronucleus test.
+Paliperidone palmitate was not genotoxic in thein vitroAmes bacterial reverse mutation test or the mouse lymphoma assay.
+Paliperidone was not genotoxic in thein vitroAmes bacterial reverse mutation test, the mouse lymphoma assay, or thein vivorat bone marrow micronucleus test.
 
 Impairment of Fertility
 

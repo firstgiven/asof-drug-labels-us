@@ -10,13 +10,13 @@ Although the causes of death were varied, most of the deaths appeared to be eith
 Observational studies suggest that, similar to atypical antipsychotic drugs, treatment with conventional antipsychotic drugs may increase mortality.
 The extent to which the findings of increased mortality in observational studies may be attributed to the antipsychotic drug as opposed to some characteristic(s) of the patients is not clear.
 
-ERZOFRI is not approved for the treatment of patients with dementia-related psychosis [see Boxed Warningand Warnings and Precautions (5.2)].
+ERZOFRI is not approved for the treatment of patients with dementia-related psychosis [see Boxed Warning and Warnings and Precautions (5.2)].
 
 ## 5.2 Cerebrovascular Adverse Reactions, Including Stroke, in Elderly Patients with Dementia-Related Psychosis
 
 In placebo-controlled trials with risperidone, aripiprazole, and olanzapine in elderly subjects with dementia, there was a higher incidence of cerebrovascular adverse reactions (cerebrovascular accidents and transient ischemic attacks) including fatalities compared to placebo-treated subjects.
 No studies have been conducted with oral paliperidone, 1-month or 3-month paliperidone palmitate extended-release injectable suspensions, or ERZOFRI, in elderly patients with dementia.
-ERZOFRI is not approved for the treatment of patients with dementia-related psychosis [see Boxed Warningand Warnings and Precautions (5.1)].
+ERZOFRI is not approved for the treatment of patients with dementia-related psychosis [see Boxed Warning and Warnings and Precautions (5.1)].
 
 ## 5.3 Neuroleptic Malignant Syndrome
 
@@ -38,8 +38,8 @@ Certain circumstances may increase the risk of the occurrence of Torsades de poi
 The effects of oral paliperidone on the QT interval were evaluated in a double-blind, active-controlled (moxifloxacin 400 mg single dose), multicenter QT study in adults with schizophrenia and schizoaffective disorder, and in three placebo- and active-controlled 6-week, fixed-dose efficacy trials in adults with schizophrenia.
 
 In the QT study (n=141) of oral paliperidone, the 8 mg dose of immediate-release oral paliperidone (n=50) showed a mean placebo-subtracted increase from baseline in QTcLD (QT interval corrected for heart rate using the population specified linear derived method) of 12.3 msec (90% CI: 8.9; 15.6) on Day 8 at 1.5 hours post-dose.
-The mean steady-state peak plasma concentration for this 8 mg oral dose of immediate release paliperidone (C max ss= 113 ng/mL) was more than 2-fold the exposure observed with the maximum recommended 234 mg maintenance dose of another once-a-month paliperidone extended-release injectable suspension administered in the deltoid muscle (predicted median C max-ss= 50 ng/mL).
-In this same study, a 4 mg dose of the immediate-release oral formulation of paliperidone, for which C max-ss= 35 ng/mL, showed an increased placebo-subtracted QTcLD of 6.8 msec (90% CI: 3.6; 10.1) on Day 2 at 1.5 hours post-dose.
+The mean steady-state peak plasma concentration for this 8 mg oral dose of immediate release paliperidone (Cmax ss= 113 ng/mL) was more than 2-fold the exposure observed with the maximum recommended 234 mg maintenance dose of another once-a-month paliperidone extended-release injectable suspension administered in the deltoid muscle (predicted median Cmax-ss= 50 ng/mL).
+In this same study, a 4 mg dose of the immediate-release oral formulation of paliperidone, for which Cmax-ss= 35 ng/mL, showed an increased placebo-subtracted QTcLD of 6.8 msec (90% CI: 3.6; 10.1) on Day 2 at 1.5 hours post-dose.
 
 In the three fixed-dose efficacy studies of oral paliperidone extended release in subjects with schizophrenia, electrocardiogram (ECG) measurements taken at various time points showed only one subject in the oral paliperidone 12 mg group had a change exceeding 60 msec at one time- point on Day 6 (increase of 62 msec).
 
@@ -217,11 +217,11 @@ In patients with a history of a clinically significant low WBC/ANC or a drug-ind
 In such patients, consider discontinuation of ERZOFRI at the first sign of a clinically significant decline in WBC in the absence of other causative factors.
 
 Monitor patients with clinically significant neutropenia for fever or other symptoms or signs of infection and treat promptly if such symptoms or signs occur.
-Discontinue ERZOFRI in patients with severe neutropenia (absolute neutrophil count < 1000/mm 3) and follow their WBC until recovery.
+Discontinue ERZOFRI in patients with severe neutropenia (absolute neutrophil count < 1000/mm3) and follow their WBC until recovery.
 
 ## 5.10 Hyperprolactinemia
 
-Like other drugs that antagonize dopamine D 2receptors, paliperidone elevates prolactin levels and the elevation persists during chronic administration.
+Like other drugs that antagonize dopamine D2receptors, paliperidone elevates prolactin levels and the elevation persists during chronic administration.
 Paliperidone has a prolactin-elevating effect similar to that seen with risperidone, a drug that is associated with higher levels of prolactin than other antipsychotic drugs.
 
 Hyperprolactinemia, regardless of etiology, may suppress hypothalamic GnRH, resulting in reduced pituitary gonadotrophin secretion.
@@ -248,7 +248,7 @@ Amenorrhea (2.5%) in females and no single potentially prolactin-related adverse
 
 Schizoaffective Disorder
 
-In a long-term maintenance trial of another PP1M in patients with schizoaffective disorder (Study SCA-3004) see Clinical Studies (14.2), elevations of prolactin to above the reference range (> 13.13 ng/mL in males and > 26.72 ng/mL in females) relative to open-label baseline at any time during the 15-month double-blind phase were noted in a higher percentage of patients in the PP1M group than those in the placebo group in males (55.6% versus 23.2%) and in females (44.3% versus 25.0%).
+In a long-term maintenance trial of another PP1M in patients with schizoaffective disorder (Study SCA-3004) [see Clinical Studies (14.2)], elevations of prolactin to above the reference range (> 13.13 ng/mL in males and > 26.72 ng/mL in females) relative to open-label baseline at any time during the 15-month double-blind phase were noted in a higher percentage of patients in the PP1M group than those in the placebo group in males (55.6% versus 23.2%) and in females (44.3% versus 25.0%).
 During the 15-month double-blind phase, 11 females (13.9%) in the PP1M group had 14 potentially prolactin-related adverse reactions (hyperprolactinemia N=3; blood prolactin increased N=4; libido decreased N=1; amenorrhea N=3; galactorrhea N=3), while 5 females (5.8%) in the placebo group had 6 potentially prolactin-related adverse reactions (hyperprolactinemia N=2; blood prolactin increased N=1; amenorrhea N=2; galactorrhea N=1).
 Six males (7.1%) in the PP1M group experienced 6 potentially prolactin-related adverse reactions (hyperprolactinemia N=4; libido decreased N=1; erectile dysfunction N=1), while 1 male (1.2%) in the placebo group experienced adverse reaction of blood prolactin increased.
 
