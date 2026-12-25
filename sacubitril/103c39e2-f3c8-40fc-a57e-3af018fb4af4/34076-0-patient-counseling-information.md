@@ -10,4 +10,4 @@ Advise patients to allow a 36-hour wash-out period if switching from or to an AC
 
 Manufactured for: Macleods Pharma USA, Inc. Princeton, NJ 08540
 
-Manufactured by: Macleods Pharmaceuticals Ltd. Baddi, Himachal Pradesh-174101 INDIA
+Manufactured by: Macleods Pharmaceuticals Ltd. INDIA

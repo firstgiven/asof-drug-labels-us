@@ -9,4 +9,4 @@ LVEF is a variable measure, so use clinical judgment in deciding whom to treat [
 ## 1.2 Pediatric Heart Failure
 
 Sacubitril and valsartan tablets are indicated for the treatment of symptomatic heart failure with systemic left ventricular systolic dysfunction in pediatric patients aged one year and older.
-Sacubitril and valsartan tablets reduces NT-proBNP and is expected to improve cardiovascular outcomes.
+Sacubitril and valsartan tablets reduces N-terminal pro-brain natriuretic peptide (NT-pro BNP)and is expected to improve cardiovascular outcomes.

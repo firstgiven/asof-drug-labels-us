@@ -20,12 +20,12 @@ Table 1: Recommended Dose and Titration for Pediatric Patients Using Tablets
 | Weight (kg) | Titration Step Dose (twice daily) |  |  |
 | --- | --- | --- | --- |
 | Starting | Second | Final |  |
-| Less than 40 kg† | 1.6 mg/kg | 2.3 mg/kg | 3.1 mg/kg |
-| At least 40 kg, less than 50 kg | 24 mg/26 mg | 49 mg/51 mg | 72 mg/78 mg‡ |
-| At least 50 kg | 49 mg/51 mg | 72 mg/78 mg‡ | 97 mg/103 mg |
+| Less than 40 kga | 1.6 mg/kg | 2.3 mg/kg | 3.1 mg/kg |
+| At least 40 kg, less than 50 kg | 24 mg/26 mg | 49 mg/51 mg | 72 mg/78 mgb |
+| At least 50 kg | 49 mg/51 mg | 72 mg/78 mgb | 97 mg/103 mg |
 
-† Use of the oral suspension is recommended in these patients.
-Recommended mg/kg doses are of the combined amount of both sacubitril and valsartan [see Dosage and Administration (2.4)]. ‡ Doses of 72 mg/78 mg can be achieved using three 24 mg/26 mg tablets [see Dosage Forms and Strengths (3)].
+aUse of the oral suspension is recommended in these patients.
+Recommended mg/kg doses are of the combined amount of both sacubitril and valsartan [see Dosage and Administration (2.4)]. bDoses of 72 mg/78 mg can be achieved using three 24 mg/26 mg tablets [see Dosage Forms and Strengths (3)].
 
 ## 2.4 Preparation of Oral Suspension Using Tablets
 

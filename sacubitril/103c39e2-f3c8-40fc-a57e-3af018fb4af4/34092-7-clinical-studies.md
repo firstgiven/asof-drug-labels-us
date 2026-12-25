@@ -30,12 +30,12 @@ Table 4: Treatment Effect for the Primary Composite Endpoint, Its Components, an
 | Primary composite endpoint of cardiovascular death or heart failure hospitalization | 914 (21.8) | 1,117 (26.5) | 0.80 (0.73, 0.87) | <0.0001 |
 | Cardiovascular death as first event | 377 (9.0) | 459 (10.9) |  |  |
 | Heart failure hospitalization as first event | 537 (12.8) | 658 (15.6) |  |  |
-| Number of patients with events:* |  |  |  |  |
-| Cardiovascular death** | 558 (13.3) | 693 (16.5) | 0.80 (0.71, 0.89) |  |
+| Number of patients with events:a |  |  |  |  |
+| Cardiovascular deathb | 558 (13.3) | 693 (16.5) | 0.80 (0.71, 0.89) |  |
 | Heart failure hospitalizations | 537 (12.8) | 658 (15.6) | 0.79 (0.71, 0.89) |  |
 | All-cause mortality | 711 (17.0) | 835 (19.8) | 0.84 (0.76, 0.93) | 0.0009 |
 
-*Analyses of the components of the primary composite endpoint were not prospectively planned to be adjusted for multiplicity. **Includes patients who had heart failure hospitalization prior to death.
+aAnalyses of the components of the primary composite endpoint were not prospectively planned to be adjusted for multiplicity. bIncludes patients who had heart failure hospitalization prior to death.
 The Kaplan-Meier curves presented below (Figure 3) show time to first occurrence of the primary composite endpoint (3A), and time to occurrence of cardiovascular death at any time (3B) and first heart failure hospitalization (3C).
 Figure 3: Kaplan-Meier Curves for the Primary Composite Endpoint (A), Cardiovascular Death (B), and Heart Failure Hospitalization (C) A wide range of demographic characteristics, baseline disease characteristics, and baseline concomitant medications were examined for their influence on outcomes.
 The results of the primary composite endpoint were consistent across the subgroups examined (Figure 4).
@@ -45,7 +45,7 @@ Apparent homogeneity or heterogeneity among groups should not be over-interprete
 PARAGON-HF PARAGON-HF, was a multicenter, randomized, double-blind trial comparing sacubitril and valsartan tablets in 4,796 adult patients with symptomatic heart failure with left ventricular ejection fraction greater than or equal to 45%, and structural heart disease [either left atrial enlargement (LAE) or left ventricular hypertrophy (LVH)].
 Patients with a systolic blood pressure of less than 110 mmHg and patients with any prior echocardiographic LVEF less than 40% at screening were excluded.
 The primary objective of PARAGON-HF was to determine whether sacubitril and valsartan tablets reduced the rate of the composite endpoint of total (first and recurrent) heart failure (HF) hospitalizations and cardiovascular (CV) death.
-After discontinuing their existing ACE inhibitor or ARB therapy, patients entered sequential single-blind run-in periods during which they received valsartan 80 mg twice-daily, followed by sacubitril and valsartan tablets 100 mg twice-daily.
+After discontinuing their existing ACE inhibitor or ARB therapy, patients entered sequential single-blind run-in periods during which they received valsartan 80 mg twice-daily, followed bysacubitril and valsartan tablets 100 mg twice-daily.
 Patients on prior low doses of an ACEi or ARB began the run-in period receiving valsartan 40 mg twice-daily for 1 to 2 weeks.
 Patients who successfully completed the sequential run-in periods were randomized to receive either sacubitril and valsartan tablets 200 mg (N =2,419) twice-daily or valsartan 160 mg (N = 2,403) twice-daily.
 The median follow-up duration was 35 months and patients were treated for up to 4.7 years.

@@ -1,25 +1,23 @@
 # SPL PATIENT PACKAGE INSERT SECTION
 
 Patient Information Sacubitril and valsartan tablets (sakueʹ bi tril and valsarʹ tan) What is the most important information I should know about sacubitril and valsartan tablets?
-Sacubitril and valsartan tablets can harm or cause death to your unborn baby.
+Sacubitril and valsartantablets can harm or cause death to your unborn baby.
 Talk to your doctor about other ways to treat heart failure if you plan to become pregnant.
 Tell your doctor right away if you become pregnant during treatment with sacubitril and valsartan tablets.
-What is sacubitril and valsartan tablet?
+What is sacubitril and valsartantablet?
 Sacubitril and valsartan tablet is a prescription medicine used to treat: • adults with long-lasting (chronic) heart failure to help reduce the risk of death and hospitalization.
 Sacubitril and valsartan tablets works better when the heart cannot pump a normal amount of blood to the body. • certain children 1 year of age and older who have symptomatic heart failure.
 It is not known if sacubitril and valsartan tablet is safe and effective in children under 1 year of age.
 Do not take sacubitril and valsartan tablets if you: • are allergic to any of the ingredients in sacubitril and valsartan tablets.
 See the end of this Patient Information leaflet for a complete list of ingredients in sacubitril and valsartan tablets. • have had an allergic reaction, including swelling of your face, lips, tongue, throat, or trouble breathing while taking a type of medicine called an angiotensin-converting enzyme (ACE) inhibitor or angiotensin II receptor blocker (ARB). • take an ACE inhibitor medicine.
 Do not take sacubitril and valsartan tablets for at least 36 hours before or after you take an ACE inhibitor medicine.
-Talk with your doctor or pharmacist before taking sacubitril and valsartan tablet sif you are not sure if you take an ACE inhibitor medicine. • have diabetes and take a medicine that contains aliskiren.
+Talk with your doctor or pharmacist before taking sacubitril and valsartan tablets if you are not sure if you take an ACE inhibitor medicine. • have diabetes and take a medicine that contains aliskiren.
 Before taking sacubitril and valsartan tablets, tell your doctor about all of your medical conditions, including if you: • have a history of hereditary angioedema • have kidney or liver problems • have diabetes • are pregnant or plan to become pregnant.
 See “What is the most important information I should know about sacubitril and valsartan tablets?” • are breastfeeding or plan to breastfeed.
-It is not known if sacubitril and valsartan passes into your breast milk.
 You should not breastfeed during treatment with sacubitril and valsartan tablets.
 You and your doctor should decide if you will take sacubitril and valsartan tablets or breastfeed.
-
 Tell your doctor about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.
-Taking sacubitril and valsartan tablets with certain other medicines may affect each other.
+Taking sacubitril and valsartantabletswith certain other medicines may affect each other.
 Taking sacubitril and valsartan tablets with other medicines can cause serious side effects.
 Especially tell your doctor if you take: • potassium supplements or a salt substitute • nonsteroidal anti-inflammatory drugs (NSAIDs) • lithium • other medicines for high blood pressure or heart problems, such as an ACE inhibitor, ARB, or aliskiren Keep a list of your medicines to show your doctor and pharmacist when you get a new medicine.
 How should I take sacubitril and valsartan tablets? • Take sacubitril and valsartan tablets exactly as your doctor tells you to take it. • Take sacubitril and valsartan tablets 2 times each day.
@@ -52,8 +50,7 @@ General information about the safe and effective use of sacubitril and valsartan
 Medicines are sometimes prescribed for purposes other than those listed in a Patient Information leaflet.
 Do not use sacubitril and valsartan tablets for a condition for which it was not prescribed.
 Do not give sacubitril and valsartan tablets to other people, even if they have the same symptoms that you have.
-It may harm them.
-You can ask your pharmacist or doctor for information about sacubitril and valsartan tablets that is written for health professionals.
+It may harm them.You can ask your pharmacist or doctor for information about sacubitril and valsartan tablets that is written for health professionals.
 What are the ingredients in sacubitril and valsartan tablets?
 Active ingredient: sacubitril and valsartan Sacubitril and valsartan tablets inactive ingredients: microcrystalline cellulose, low-substituted hydroxyl propylcellulose, colloidal silicon dioxide, Magnesium stearate, Crospovidone.
 Film-coat: polyvinyl alcohol-part hydrolysed, titanium dioxide, Macrogol/PEG 4000, talc.
@@ -61,10 +58,10 @@ The film-coat for the 49 mg of sacubitril and 51 mg of valsartan tablet contains
 
 Prepared sacubitril and valsartan oral suspension also contains Ora-Sweet SF® and Ora-Plus®.
 
-Manufactured for: Macleods Pharma USA, Inc. Princeton, NJ 08540 Manufactured by: Macleods Pharmaceuticals Ltd. Baddi, Himachal Pradesh-174101 INDIA The brands listed are trademarks of their respective owners
+Manufactured for: Macleods Pharma USA, Inc. Princeton, NJ 08540 Manufactured by: Macleods Pharmaceuticals Ltd. INDIA The brands listed are trademarks of their respective owners
 
-For more information, Macleods Pharma USA, Inc., at 1-888-943-3210 or 1-855-926-3384 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.
+For more information,Macleods Pharma USA, Inc., at 1-888-943-3210 or 1-855-926-3384 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.
 
 This patient information has been approved by the U.S. Food and Drug Administration.
 
-Revised: 06/2025
+Revised: 12/2026

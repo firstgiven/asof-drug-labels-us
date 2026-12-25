@@ -22,7 +22,7 @@ In the double-blind period, the incidence of angioedema was higher in patients t
 The incidence of angioedema in Black patients was 2.4% with sacubitril and valsartan tablets and 0.5% with enalapril [see Warnings and Precautions (5.2)].
 Orthostasis was reported in 2.1% of patients treated with sacubitril and valsartan compared to 1.1% of patients treated with enalapril during the double-blind period of PARADIGM-HF.
 Falls were reported in 1.9% of patients treated with sacubitril and valsartan tablets compared to 1.3% of patients treated with enalapril.
-Table 3: Adverse Reactions Reported in greater than or equal to 5% of Patients Treated with Sacubitril and valsartan tablets in the Double-Blind Period of PARADIGM-HF
+Table 3: Adverse Reactions Reported in greater than or equal to 5% of Patients Treated with Sacubitril and valsartan tabletsin the Double-Blind Period of PARADIGM-HF
 
 |  | Sacubitril and valsartan tablets (n = 4,203) % | Enalapril (n = 4,229) % |
 | --- | --- | --- |
@@ -33,11 +33,11 @@ Table 3: Adverse Reactions Reported in greater than or equal to 5% of Patients T
 | Renal failure/acute renal failure | 5 | 5 |
 
 In PARAGON-HF, no new adverse reactions were identified.
-Pediatric Heart Failure The adverse reactions observed in pediatric patients 1 year to less than 18 years old who received treatment with sacubitril and valsartan tablets were consistent with those observed in adult patients.
-Laboratory Abnormalities Hemoglobin and Hematocrit Decreases in hemoglobin/hematocrit of greater than 20% were observed in approximately 5% of both sacubitril and valsartan tablets-and enalapril-treated patients in the double-blind period in PARADIGM-HF.
+Pediatric Heart Failure The adverse reactions observed in pediatric patients 1 year to less than 18 years old who received treatment with sacubitril and valsartan tablets were consistent with those observed in adult patients[see Use in Specific Populations (8.4)].
+Laboratory Abnormalities Hemoglobin and Hematocrit Decreases in hemoglobin/hematocrit of greater than 20% were observed in approximately 5% ofboth sacubitril and valsartan tablets-and enalapril-treated patients in the double-blind period in PARADIGM-HF.
 Decreases in hemoglobin/hematocrit of greater than 20% were observed in approximately 7% of sacubitril and valsartan tablets-treated patients and 9% of valsartan-treated patients in the double-blind period in PARAGON-HF.
 Serum Creatinine During the double-blind period in PARADIGM-HF, approximately 16% of both sacubitril and valsartan tablets- and enalapril-treated patients had increases in serum creatinine of greater than 50%.
-During the double-blind period in PARAGON-HF, approximately 17% of sacubitril and valsartan tablets -treated patients and 21% of valsartan-treated patients had increases in serum creatinine of greater than 50%.
+During the double-blind period in PARAGON-HF, approximately 17% of sacubitril and valsartan tablets -treated patients and 21% of valsartan-treated patients had increases in serum creatinine of greater than50%.
 Serum Potassium During the double-blind period of PARADIGM-HF, approximately 16% of both sacubitril and valsartan tablets- and enalapril-treated patients had potassium concentrations greater than 5.5 mEq/L.
 During the double-blind period of PARAGON-HF, approximately 18% of sacubitril and valsartan tablets -treated patients and 20% of valsartan-treated patients had potassium concentrations greater than 5.5 mEq/L.
 
