@@ -1,7 +1,8 @@
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 1.5 mg tablets
 
-1. NDC 0169-1715-30List 171530
-2. OZEMPIC® 1.5 mg
+NDC 0169-1715-30List 171530
+
+OZEMPIC® 1.5 mg
 
 (semaglutide) Tablets
 
@@ -19,8 +20,9 @@ New Formulation of semaglutide
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 4 mg tablets
 
-1. NDC 0169-1704-30List 170430
-2. OZEMPIC® 4 mg
+NDC 0169-1704-30List 170430
+
+OZEMPIC® 4 mg
 
 (semaglutide) Tablets
 
@@ -38,8 +40,9 @@ New Formulation of semaglutide
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 9 mg tablets
 
-1. NDC 0169-1709-30List 170930
-2. OZEMPIC® 9 mg
+NDC 0169-1709-30List 170930
+
+OZEMPIC® 9 mg
 
 (semaglutide) Tablets
 
@@ -55,10 +58,31 @@ New Formulation of semaglutide
 
 30 tablets
 
+# PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – OZEMPIC 25 mg tablets
+
+NDC 0169-1725-30List 172530
+
+OZEMPIC® 25 mg
+
+(semaglutide) Tablets
+
+25 mg
+
+Rx only
+
+DISPENSE WITH MEDICATION GUIDE
+
+Note to Pharmacist: Individual strengths of semaglutide are not substitutable on a mg-to-mg basis
+
+New Formulation of semaglutide
+
+30 tablets
+
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 3 mg bottle
 
-1. NDC 0169-4303-30List 430330
-2. RYBELSUS® 3 mg
+NDC 0169-4303-30List 430330
+
+RYBELSUS® 3 mg
 
 (semaglutide) Tablets
 
@@ -76,8 +100,9 @@ DISPENSE WITH MEDICATION GUIDE
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 7 mg bottle
 
-1. NDC 0169-4307-30List 430730
-2. RYBELSUS® 7 mg
+NDC 0169-4307-30List 430730
+
+RYBELSUS® 7 mg
 
 (semaglutide) Tablets
 
@@ -95,8 +120,9 @@ DISPENSE WITH MEDICATION GUIDE
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 14 mg bottle
 
-1. NDC 0169-4314-30List 431430
-2. RYBELSUS® 14 mg
+NDC 0169-4314-30List 431430
+
+RYBELSUS® 14 mg
 
 (semaglutide) Tablets
 
@@ -114,8 +140,9 @@ DISPENSE WITH MEDICATION GUIDE
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 3 mg blister
 
-1. NDC 0169-4303-13List 430313
-2. RYBELSUS®3 mg
+NDC 0169-4303-13List 430313
+
+RYBELSUS®3 mg
 
 (semaglutide) Tablets
 
@@ -140,8 +167,9 @@ Open Here
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 7 mg blister
 
-1. NDC 0169-4307-13List 430713
-2. RYBELSUS®7 mg
+NDC 0169-4307-13List 430713
+
+RYBELSUS®7 mg
 
 (semaglutide) Tablets
 
@@ -166,8 +194,9 @@ Open Here
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – RYBELSUS 14 mg blister
 
-1. NDC 0169-4314-13List 431413
-2. RYBELSUS®14 mg
+NDC 0169-4314-13List 431413
+
+RYBELSUS®14 mg
 
 (semaglutide) Tablets
 
@@ -192,8 +221,9 @@ Open Here
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – R2 1.5 mg bottle
 
-1. NDC 0169-4815-30List 481530
-2. RYBELSUS® 1.5 mg
+NDC 0169-4815-30List 481530
+
+RYBELSUS® 1.5 mg
 
 (semaglutide) Tablets
 
@@ -211,8 +241,9 @@ New Formulation (Formulation R2)
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – R2 4 mg bottle
 
-1. NDC 0169-4804-30List 480430
-2. RYBELSUS® 4 mg
+NDC 0169-4804-30List 480430
+
+RYBELSUS® 4 mg
 
 (semaglutide) Tablets
 
@@ -230,8 +261,9 @@ New Formulation (Formulation R2)
 
 # PACKAGE/LABEL PRINCIPAL DISPLAY PANEL – R2 9 mg bottle
 
-1. NDC 0169-4809-30List 480930
-2. RYBELSUS® 9 mg
+NDC 0169-4809-30List 480930
+
+RYBELSUS® 9 mg
 
 (semaglutide) Tablets
 
