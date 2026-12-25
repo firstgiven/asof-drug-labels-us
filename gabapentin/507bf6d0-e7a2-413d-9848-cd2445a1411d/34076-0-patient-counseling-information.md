@@ -28,6 +28,11 @@ Advise patients of the need to be alert for the emergence or worsening of sympto
 Instruct patients to report behaviors of concern immediately to healthcare providers [see Warnings and Precautions (5.5)].
 Also, inform patients who plan to or have discontinued gabapentin that suicidal thoughts and behavior can appear even after the drug is stopped.
 
+Increased Risk of Seizures and Other Adverse Reactions with Abrupt or Rapid Discontinuation
+
+Advise patients to take gabapentin as prescribed.
+Abrupt or rapid discontinuation may result in symptoms such as seizures, insomnia, nausea, headache, anxiety, or sweating [see Warnings and Precautions (5.6) and Drug Abuse and Dependence (9.3)].
+
 Respiratory Depression
 
 Inform patients about the risk of respiratory depression.
@@ -56,4 +61,4 @@ Ltd. Oral Solid Dosage Unit Ahmedabad 382213, INDIA
 Distributed by: Amneal Pharmaceuticals LLC Bridgewater, NJ 08807
 
 Rev.
-05-2026-15
+11-2026-16

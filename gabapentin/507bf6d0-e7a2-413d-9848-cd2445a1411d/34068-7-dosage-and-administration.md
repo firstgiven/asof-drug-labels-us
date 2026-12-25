@@ -1,12 +1,24 @@
 # 2 DOSAGE AND ADMINISTRATION
 
-## 2.1 Dosage for Postherpetic Neuralgia
+## 2.1 Important Dosage and Administration Instructions
+
+Administer gabapentin orally with or without food.
+
+Gabapentin should be swallowed whole with water.
+
+## 2.2 Safe Reduction or Discontinuation of Gabapentin capsules
+
+Gabapentin should not be discontinued abruptly.
+
+If the gabapentin dose is reduced, discontinued, or substituted with an alternative medication, individualize the reduction schedule and modify as needed to minimize withdrawal symptoms before making the next dose reduction [see Warnings and Precautions (5.6)].
+
+## 2.3 Dosage for Postherpetic Neuralgia
 
 In adults with postherpetic neuralgia, gabapentin may be initiated on Day 1 as a single 300 mg dose, on Day 2 as 600 mg/day (300 mg two times a day), and on Day 3 as 900 mg/day (300 mg three times a day).
 The dose can subsequently be titrated up as needed for pain relief to a dose of 1,800 mg/day (600 mg three times a day).
 In clinical studies, efficacy was demonstrated over a range of doses from 1,800 mg/day to 3,600 mg/day with comparable effects across the dose range; however, in these clinical studies, the additional benefit of using doses greater than 1,800 mg/day was not demonstrated.
 
-## 2.2 Dosage for Epilepsy with Partial Onset Seizures
+## 2.4 Dosage for Epilepsy with Partial Onset Seizures
 
 Patients 12 Years of Age and Above
 
@@ -26,7 +38,7 @@ Gabapentin may be administered as the oral solution, capsule, or tablet, or usin
 Dosages up to 50 mg/kg/day have been administered in a long-term clinical study.
 The maximum time interval between doses should not exceed 12 hours.
 
-## 2.3 Dosage Adjustment in Patients with Renal Impairment
+## 2.5 Dosage Adjustment in Patients with Renal Impairment
 
 Dosage adjustment in patients 12 years of age and older with renal impairment or undergoing hemodialysis is recommended, as follows (see dosing recommendations above for effective doses in each indication):
 
@@ -47,14 +59,6 @@ In patients with stable renal function, creatinine clearance can be reasonably w
 
 The use of gabapentin in patients less than 12 years of age with compromised renal function has not been studied.
 
-## 2.4 Dosage in Elderly
+## 2.6 Dosage in Elderly
 
 Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and dose should be adjusted based on creatinine clearance values in these patients.
-
-## 2.5 Administration Information
-
-Administer gabapentin capsules orally with or without food.
-
-Gabapentin capsules should be swallowed whole with water.
-
-If the gabapentin dose is reduced, discontinued, or substituted with an alternative medication, this should be done gradually over a minimum of 1 week (a longer period may be needed at the discretion of the prescriber).
