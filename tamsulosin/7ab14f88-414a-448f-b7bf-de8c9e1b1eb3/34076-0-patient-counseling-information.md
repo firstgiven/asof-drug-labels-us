@@ -31,4 +31,4 @@ Manufactured for: Northstar Rx LLC Memphis, TN 38141.
 Manufactured by: Aurobindo Pharma Limited Unit-VII (SEZ) Mahabubnagar (Dt)-509302 India.
 M.L.No.: 22/MN/AP/2009/F/R
 
-Issued: 08/2022
+Revised: 10/2026
