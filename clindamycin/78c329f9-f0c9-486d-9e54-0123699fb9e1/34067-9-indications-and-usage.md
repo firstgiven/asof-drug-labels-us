@@ -1,3 +1,3 @@
 # 1 INDICATIONS AND USAGE
 
-ZIANA Gel is indicated for the topical treatment of acne vulgaris in patients 12 years or older.
+ZIANA® is indicated for the topical treatment of acne vulgaris in adults and pediatric patients 12 years of age or older.

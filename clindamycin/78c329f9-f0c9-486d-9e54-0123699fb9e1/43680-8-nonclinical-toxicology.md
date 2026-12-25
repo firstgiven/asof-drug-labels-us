@@ -2,28 +2,20 @@
 
 ## 13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility
 
-Carcinogenicity, mutagenicity and impairment of fertility testing of ZIANA Gel have not been performed in any species.
+ZIANA Carcinogenicity, mutagenicity, and impairment of fertility testing of ZIANA have not been performed in any species.
 
-Clindamycin
+Clindamycin Daily dermal administration of 1% clindamycin phosphate gel (32 mg/kg/day, 13 times the MRHD based on BSA comparison) to mice for up to 2 years did not produce evidence of tumorigenicity.
 
-The carcinogenicity of a 1% clindamycin phosphate gel similar to ZIANA Gel was evaluated by daily application to mice for 2 years.
-The daily doses used in this study were approximately 13 and 72 times higher than the human dose of clindamycin phosphate from ZIANA Gel, assuming complete absorption and based on body surface area comparison.
-No significant increase in tumors was noted in the treated animals.
-For purposes of comparisons of the animal exposure to human exposure, the recommended human topical clinical dose is defined as 1 g of ZIANA Gel applied daily to a 60 kg person.
+Fertility studies in rats treated orally with up to 300 mg/kg/day of clindamycin palmitate (175 times the MRHD based on BSA comparison) revealed no effects on fertility or mating ability.
 
-Fertility (Segment 1) studies in rats treated orally with up to 300 mg/kg/day of clindamycin (approximately 290 times the amount of clindamycin delivered from the recommended clinical dose for ZIANA Gel, based on body surface area comparison) revealed no effects on fertility or mating ability.
+Tretinoin Dermal administration of tretinoin to mice 3 times per week for up to 2 years at 10 times the MRHD based on BSA comparison was not carcinogenic, but dermal amyloidosis was observed in this study.
+However, in a two-stage mouse skin tumorigenesis assay, dermal administration of tretinoin 3 times per week for 20 weeks at 1.7 times the MRHD based on BSA comparison acted as a weak promoter of skin tumor formation following a single application of dimethylbenz[α]anthracene (DMBA).
 
-Tretinoin
+In a study in female SENCAR mice, papillomas were induced by topical exposure to DMBA followed by promotion with 12-O-tetradecanoylphorbol-13-acetate or mezerein for up to 20 weeks.
+Topical application of tretinoin prior to each application of promoting agent resulted in a reduction in the number of papillomas per mouse.
+However, papillomas resistant to topical tretinoin suppression were at higher risk for pre-malignant progression.
 
-In two independent studies with long-term topical application of tretinoin in mice, carcinogenicity was not observed.
-In both studies, tretinoin was administered topically (0.025% or 0.1%) three times per week for up to 2 years.
-No carcinogenicity was observed with maximum effects of dermal amyloidosis in the basal layer of the skin.
-
-Tretinoin has been shown to enhance photo co-carcinogenicity in properly performed specific studies, employing concurrent or intercurrent exposure to the drug and UV radiation.
-The contribution of clindamycin to that effect is unknown.
-Although the significance of these studies to humans is not clear, patients should minimize exposure to sun.
-
-The genotoxic potential of tretinoin was evaluated in an in vitro Ames Salmonella reversion test and an in vitro chromosomal aberration assay in Chinese hamster ovary cells.
+The genotoxic potential of tretinoin was evaluated in an Ames assay and an in vitro chromosomal aberration assay in Chinese hamster ovary cells.
 Both tests were negative.
 
-In oral Segment 1 studies in rats treated with tretinoin, the no-observed-effect-level was 2 mg/kg/day (~78 times the recommended clinical dose assuming 100% absorption and based on body surface area comparison).
+In oral fertility studies in rats treated with tretinoin, the no-observed-effect-level was 2 mg/kg/day (77 times the MRHD based on BSA comparison).
