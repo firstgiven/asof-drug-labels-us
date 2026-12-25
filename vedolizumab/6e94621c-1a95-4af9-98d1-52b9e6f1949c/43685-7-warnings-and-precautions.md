@@ -3,14 +3,16 @@
 ## 5.1 Infusion-Related Reactions and Hypersensitivity Reactions
 
 Infusion-related reactions and hypersensitivity reactions have been reported, including anaphylaxis, dyspnea, bronchospasm, urticaria, flushing, rash, and increased blood pressure and heart rate [see Adverse Reactions (6.1, 6.2)].
-These reactions may occur with the first or subsequent infusions of ENTYVIO and may vary in their time of onset from during infusion or up to several hours post-infusion.
+These reactions may occur with the first or subsequent infusions of ENTYVIO, including in patients who switched from subcutaneous to intravenous ENTYVIO, despite having previously tolerated the intravenous formulation.
+Time of onset varied from during infusion or up to several hours post-infusion.
 
 If anaphylaxis or other serious infusion-related or hypersensitivity reactions occur, discontinue administration of ENTYVIO immediately and initiate appropriate treatment.
 
 ## 5.2 Infections
 
 Patients treated with ENTYVIO are at increased risk for developing infections [see Adverse Reactions (6.1)].
-Serious infections reported in clinical trials include anal abscess, sepsis (some fatal), tuberculosis (TB), salmonella sepsis, Listeria meningitis, giardiasis, and cytomegaloviral colitis.
+Serious infections reported in adult clinical trials include anal abscess, sepsis (some fatal), tuberculosis (TB), salmonella sepsis, Listeria meningitis, giardiasis, and cytomegaloviral colitis.
+Serious or otherwise clinically significant adverse reactions reported in pediatric clinical trials include systemic cytomegalovirus infections, upper respiratory tract infections, and limb abscess.
 Postmarketing cases of systemic bacterial, fungal, viral, and parasitic opportunistic infections have been reported.
 
 Treatment with ENTYVIO should not be initiated in patients with a clinically important active infection until the infection resolves or is adequately treated.

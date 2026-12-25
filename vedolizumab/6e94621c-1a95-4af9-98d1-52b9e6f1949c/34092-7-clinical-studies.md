@@ -25,11 +25,11 @@ Thirty-nine percent of patients had an inadequate response, loss of response, or
 Eighteen percent of patients had an inadequate response, inability to taper or intolerance to prior corticosteroid treatment only (i.e., had not received prior immunomodulators or TNF blockers).
 The median baseline Mayo score was 9 in the ENTYVIO group and 8 in the placebo group.
 
-In UC Trial I, a greater percentage of patients treated with intravenous ENTYVIO compared to patients treated with placebo achieved clinical response at Week 6 (defined in Table 4).
-A greater percentage of patients treated with intravenous ENTYVIO compared to patients treated with placebo also achieved clinical remission at Week 6 (defined in Table 4).
-In addition, a greater percentage of patients treated with ENTYVIO had improvement of endoscopic appearance of the mucosa at Week 6 (defined in Table 4).
+In UC Trial I, a greater percentage of patients treated with intravenous ENTYVIO compared to patients treated with placebo achieved clinical response at Week 6 (defined in Table 6).
+A greater percentage of patients treated with intravenous ENTYVIO compared to patients treated with placebo also achieved clinical remission at Week 6 (defined in Table 6).
+In addition, a greater percentage of patients treated with ENTYVIO had improvement of endoscopic appearance of the mucosa at Week 6 (defined in Table 6).
 
-Table 4.
+Table 6.
 Proportion of Patients Meeting Efficacy Endpoints at Week 6 (UC Trial I)
 
 | Endpoint | Placebo N=149 | ENTYVIO IV N=225 | p-value | Treatment Difference and 95% CI |
@@ -53,14 +53,14 @@ Thirty-two percent of patients had an inadequate response, loss of response or i
 At Week 6, the median Mayo score was 8 in the ENTYVIO every eight week group, the ENTYVIO every four week group, and the placebo group.
 Patients who had achieved clinical response at Week 6 and were receiving corticosteroids were required to begin a corticosteroid-tapering regimen at Week 6.
 
-In UC Trial II, a greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo achieved clinical remission at Week 52, and maintained clinical response (clinical response at both Weeks 6 and 52) (Table 5).
-In addition, a greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo were in clinical remission at both Weeks 6 and 52, and had improvement of endoscopic appearance of the mucosa at Week 52 (Table 5).
-In the subgroup of patients who achieved clinical response at Week 6 and were receiving corticosteroid medication at baseline, a greater proportion of patients in groups treated with intravenous ENTYVIO as compared to placebo discontinued corticosteroids and were in clinical remission at Week 52 (Table 5).
+In UC Trial II, a greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo achieved clinical remission at Week 52, and maintained clinical response (clinical response at both Weeks 6 and 52) (Table 7).
+In addition, a greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo were in clinical remission at both Weeks 6 and 52, and had improvement of endoscopic appearance of the mucosa at Week 52 (Table 7).
+In the subgroup of patients who achieved clinical response at Week 6 and were receiving corticosteroid medication at baseline, a greater proportion of patients in groups treated with intravenous ENTYVIO as compared to placebo discontinued corticosteroids and were in clinical remission at Week 52 (Table 7).
 
 The ENTYVIO every four week dosing regimen did not demonstrate additional clinical benefit over the every eight dosing week regimen.
-The every four week dosing regimen is not the recommended dosing regimen [see Dosage and Administration (2.2)].
+The every four week dosing regimen is not the recommended dosage regimen [see Dosage and Administration (2.2)].
 
-Table 5.
+Table 7.
 Proportion of Patients Meeting Efficacy Endpoints at Week 52Patients must have achieved clinical response at Week 6 to continue into UC Trial II.
 This group includes patients that were not in clinical remission at Week 6.
 (UC Trial II)
@@ -72,6 +72,43 @@ This group includes patients that were not in clinical remission at Week 6.
 | Improvement of Endoscopic Appearance of the MucosaImprovement of endoscopic appearance of the mucosa: Mayo endoscopy subscore of 0 (normal or inactive disease) or 1 (erythema, decreased vascular pattern, mild friability) at Week 52. at Week 52 | 20% | 52% | <0.001 | 32% (20%, 44%) |
 | Clinical Remission at both Weeks 6 and 52 | 9% | 21% | 0.008 | 12% (3%, 21%) |
 | Corticosteroid-free Clinical RemissionCorticosteroid-free clinical remission: Assessed in the subgroup of patients who were receiving corticosteroids at baseline and who were in clinical response at Week 6 (n=72 for placebo and n=70 for ENTYVIO every eight weeks). Corticosteroid-free clinical remission was defined as the proportion of patients in this subgroup that discontinued corticosteroids by Week 52 and were in clinical remission at Week 52. | 14% | 31% | 0.012 | 18% (4%, 31%) |
+
+Pediatric UC Trial – Intravenous
+
+The safety and efficacy of intravenous ENTYVIO was evaluated in pediatric patients aged 2 to 17 years with moderately to severely active ulcerative colitis, defined as a modified Mayo score 5 to 9 with endoscopic subscore ≥2, who had failed, lost response to, or were intolerant to treatment with at least one of the following agents: corticosteroids, immunomodulators (e.g., azathioprine, 6-mercaptopurine, methotrexate), and/or TNF blockers (e.g., infliximab, adalimumab).
+The trial consisted of a 14-week, open-label induction period followed by a 40-week double-blind maintenance period, for a total of 54 weeks of therapy (NCT04779307).
+
+Of the 114 patients included in the efficacy analyses, the mean age was 12 years, the median weight was 44 kg, and 54% were female.
+Additionally, 97% identified as not Hispanic or Latino; 66% identified as White, 32% as Asian, 2% as Black or African American, and less than 1% as not reported.
+At baseline, 45% of these patients received corticosteroids, and 39% had been exposed to or failed prior TNF blocker therapy.
+
+Patients who achieved clinical response at Week 14, defined as a reduction of ≥2 points and ≥30% from the baseline modified Mayo score with an accompanying decrease in rectal bleeding subscore of ≥1 point or absolute rectal bleeding subscore of ≤1 point, were randomized 1:1 to one of two dosage regimens for the double-blind maintenance period.
+The recommended induction dosage regimen for pediatric patients weighing 15 to less than 20 kg differs from the dosing regimen in the trial.
+There are no anticipated clinically relevant differences in safety or efficacy between the recommended dosage and studied induction dosing regimens of ENTYVIO for this cohort.
+Safety and efficacy were similar across the dosing regimens evaluated during the maintenance period in all weight cohorts.
+The recommended dosage regimens for pediatric patients provide comparable serum ENTYVIO exposures to the recommended dosage in adults [see Dosage and Administration (2.2), and Clinical Pharmacology (12.3)].
+
+The primary endpoint was the proportion of patients in clinical remission at Week 54.
+Clinical remission was based on modified Mayo subscores and defined as stool frequency subscore of 0 to 1 and a reduction of ≥1 from baseline, rectal bleeding subscore of 0, and endoscopy subscore 0 to 1 (excluding friability).
+
+At Week 14, the proportion of patients who achieved clinical response was 77% (88 of 114).
+Of the 88 patients who achieved clinical response at Week 14, 44 patients received the recommended dosage during the maintenance period and were included in the Week 54 efficacy assessments.
+
+Table 8 shows the results from the primary and secondary endpoints evaluated at Week 54 in the pediatric ulcerative colitis trial.
+
+Table 8.
+Proportion of Pediatric Patients with Moderately to Severely Active Ulcerative Colitis Meeting Efficacy Endpoints at Week 54
+
+| Endpoint | ENTYVIO IV % (95% CI) |
+| --- | --- |
+| Clinical remissionClinical remission: modified Mayo score defined as stool frequency subscore of 0 to 1 and a reduction of ≥1 from baseline, rectal bleeding subscore of 0, and endoscopy subscore 0 to 1 (excluding friability) | N=44 50 (35, 65) |
+| Maintenance of clinical remission at Week 54 in patients who achieved clinical remission at Week 14 | N=20 70 (46, 88) |
+| Maintenance of endoscopic improvement at Week 54 in patients who achieved endoscopic improvement at Week 14Endoscopic improvement: Mayo endoscopic subscore of ≤1 point | N=22 68 (45, 86) |
+| Corticosteroid-free remissionCorticosteroid-free remission defined as: in clinical remission and not receiving corticosteroids at least 12 weeks prior to and at Week 54, evaluated among patients with baseline corticosteroid use | N=18 39 (17, 64) |
+
+The proportion of patients who achieved clinical response at Week 14 and maintained clinical response at Week 54 was 73% (32 of 44).
+
+The proportion of patients who achieved improved endoscopic appearance of the mucosa, defined as a decrease from baseline in the Mayo endoscopic subscore ≥1 point, at Week 54 was 55% (24 of 44).
 
 Subcutaneous Administration
 
@@ -91,15 +128,15 @@ Efficacy assessments were at Week 52.
 
 Beginning at Week 6, patients who were receiving corticosteroids were required to begin a corticosteroid tapering regimen.
 
-At the time of randomization into the double-blind phase (Week 6), patients were receiving corticosteroids (51%), immunomodulators (azathioprine or 6-mercaptopurine) (33%), and aminosalicylates (80%).
+At the time of randomization into the double-blind phase (Week 9), patients were receiving corticosteroids (51%), immunomodulators (azathioprine or 6-mercaptopurine) (33%), and aminosalicylates (80%).
 Thirty-seven percent of patients had an inadequate response, loss of response, or intolerance to a TNF blocker therapy prior to enrollment.
 
 Patients in the double-blind phase had a mean age of 39 years (range 18 to 69 years); 61% were male; 83% identified as White, 17% as Asian, and <1% identified as another racial group.
 
 The primary endpoint was the proportion of patients in clinical remission defined as a Mayo score of ≤2 points and no individual subscore >1 point at Week 52.
-Secondary endpoints included the proportion of patients with improvement of endoscopic appearance of the mucosa at Week 52 and clinical response at both Weeks 6 and 52 (see Table 6).
+Secondary endpoints included the proportion of patients with improvement of endoscopic appearance of the mucosa at Week 52 and clinical response at both Weeks 6 and 52 (see Table 9).
 
-Table 6.
+Table 9.
 Proportion of Patients Meeting Efficacy Endpoints at Week 52Patients must have achieved clinical response at Week 6 to continue into SC UC Trial.
 (SC UC Trial)
 
@@ -107,25 +144,25 @@ Proportion of Patients Meeting Efficacy Endpoints at Week 52Patients must have a
 | --- | --- | --- | --- |
 | Clinical RemissionClinical remission: Complete Mayo score of ≤2 points and no individual subscore >1 point at Week 52. at Week 52 |  |  |  |
 | Total Population | N=56 14% | N=106 46% | 32 (20, 45)p <0.001 |
-| Prior TNF blocker failure | N=20 10% | N=40 35% |  |
+| Prior TNF blocker failure | N=20 10% | N=40 35% | - - |
 | Without prior TNF blocker failure | N=36 17% | N=66 53% |  |
 | Improvement of Endoscopic Appearance of the Mucosa at Week 52Improvement of endoscopic appearance of the mucosa: Mayo endoscopic subscore of ≤1 point. |  |  |  |
 | Total Population | N=56 21% | N=106 57% | 36 (22, 49) |
-| Prior TNF blocker failure | N=20 10% | N=40 48% |  |
+| Prior TNF blocker failure | N=20 10% | N=40 48% | - - |
 | Without prior TNF blocker failure | N=36 28% | N=66 62% |  |
 | Clinical Response at both Weeks 6 and 52Clinical response: reduction in complete Mayo score of ≥3 points and ≥30% from baseline with an accompanying decrease in rectal bleeding subscore of ≥1 point or absolute rectal bleeding subscore of ≤1 point. |  |  |  |
 | Total Population | N=56 29% | N=106 64% | 36 (21, 51) |
-| Prior TNF blocker failure | N=20 20% | N=40 68% |  |
+| Prior TNF blocker failure | N=20 20% | N=40 68% | - - |
 | Without prior TNF blocker failure | N=36 33% | N=66 62% |  |
 
 Maintenance of remission at Week 52 in the subgroup of patients who were in remission at Week 6, was 64% (16/25) in the ENTYVIO-treated group compared to 20% (3/15) in the placebo group.
 The treatment difference was 44% (95% CI: 9%, 69%).
 
-## 14.2 Clinical Studies in Crohn's Disease
+## 14.2 Clinical Studies in Crohn’s Disease
 
 Intravenous Administration
 
-The safety and efficacy of intravenous ENTYVIO were evaluated in three randomized, double-blind, placebo-controlled clinical trials (CD Trials I, II, and III) in adult patients with moderately to severely active Crohn's disease (CD) (Crohn's Disease Activity Index [CDAI] score of 220 to 450).
+The safety and efficacy of intravenous ENTYVIO were evaluated in three randomized, double-blind, placebo-controlled clinical trials (CD Trials I, II, and III) in adult patients with moderately to severely active Crohn’s disease (CD) (Crohn’s Disease Activity Index [CDAI] score of 220 to 450).
 
 Enrolled patients in the U.S. had over the previous five-year period an inadequate response or intolerance to immunomodulator therapy (i.e., azathioprine, 6-mercaptopurine, or methotrexate) and/or an inadequate response, loss of response, or intolerance to one or more TNF blockers.
 Outside the U.S., prior treatment with corticosteroids was sufficient for entry if over the previous five-year period the patients were corticosteroid dependent (i.e., unable to successfully taper corticosteroids without a return of the symptoms of CD) or had an inadequate response or intolerance to corticosteroids.
@@ -144,7 +181,7 @@ Forty-eight percent of the patients had an inadequate response, loss of response
 Seventeen percent of patients had inadequate response, inability to taper, or intolerance to prior corticosteroid treatment only (i.e., had not received prior immunomodulators or TNF blockers).
 The median baseline CDAI score was 324 in the intravenous ENTYVIO group and 319 in the placebo group.
 
-In CD Trial I, a statistically significantly higher percentage of patients treated with intravenous ENTYVIO achieved clinical remission (defined as CDAI ≤150) as compared to placebo at Week 6 (Table 7).
+In CD Trial I, a statistically significantly higher percentage of patients treated with intravenous ENTYVIO achieved clinical remission (defined as CDAI ≤150) as compared to placebo at Week 6 (Table 10).
 The difference in the percentage of patients who demonstrated clinical response (defined as a ≥100-point decrease in CDAI score from baseline), was however, not statistically significant at Week 6.
 
 CD Trial II - Intravenous
@@ -157,10 +194,10 @@ Concomitant aminosalicylates, corticosteroids, and immunomodulators (azathioprin
 At baseline, patients were receiving corticosteroids (54%), immunomodulators (azathioprine, 6-mercaptopurine, or methotrexate) (34%), and aminosalicylates (31%).
 The median baseline CDAI score was 317 in the ENTYVIO group and 301 in the placebo group.
 
-For the primary endpoint (clinical remission at Week 6), treatment with intravenous ENTYVIO did not result in statistically significant improvement over placebo (Table 7).
+For the primary endpoint (clinical remission at Week 6), treatment with intravenous ENTYVIO did not result in statistically significant improvement over placebo (Table 10).
 Secondary endpoints including assessments at Week 10 were not tested because the primary endpoint was not statistically significant.
 
-Table 7.
+Table 10.
 Proportion of Patients in Clinical Remission at Week 6 (CD Trials I and II)
 
 | Endpoint | Placebo | ENTYVIO IV | p-value | Treatment Difference and 95% CI |
@@ -184,22 +221,58 @@ At Week 6, the median CDAI score was 322 in the intravenous ENTYVIO every eight 
 Patients who had achieved clinical response (≥70 decrease in CDAI score from baseline) at Week 6 and were receiving corticosteroids were required to begin a corticosteroid-tapering regimen at Week 6.
 
 In CD Trial III a greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo were in clinical remission (defined as CDAI score ≤150) at Week 52.
-A greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo had a clinical response (defined as ≥100 decrease in CDAI score from baseline) at Week 52 (Table 8).
-In the subgroup of patients who were receiving corticosteroids at baseline and who were in clinical response at Week 6 (defined as ≥70 decrease in CDAI score from baseline), a greater proportion of patients in groups treated with intravenous ENTYVIO as compared to placebo discontinued corticosteroids by Week 52 and were in clinical remission at Week 52 (Table 8).
+A greater percentage of patients in groups treated with intravenous ENTYVIO as compared to placebo had a clinical response (defined as ≥100 decrease in CDAI score from baseline) at Week 52 (Table 11).
+In the subgroup of patients who were receiving corticosteroids at baseline and who were in clinical response at Week 6 (defined as ≥70 decrease in CDAI score from baseline), a greater proportion of patients in groups treated with intravenous ENTYVIO as compared to placebo discontinued corticosteroids by Week 52 and were in clinical remission at Week 52 (Table 11).
 
 The ENTYVIO every four week dosing regimen did not demonstrate additional clinical benefit over the every eight dosing week regimen.
-The every four week dosing regimen is not the recommended dosing regimen [see Dosage and Administration (2.2)].
+The every four week dosing regimen is not the recommended dosage regimen [see Dosage and Administration (2.2)].
 
-Table 8.
+Table 11.
 Proportion of Patients Meeting Efficacy Endpoints at Week 52This group includes patients that were not in clinical remission at Week 6.
 Patients must have achieved clinical response (defined as ≥70 decrease in CDAI from baseline) at Week 6 to continue into CD Trial III.
 (CD Trial III)
 
-| Endpoint | PlaceboThe placebo group includes those patients who received ENTYVIO at Week 0 and Week 2, and were randomized to receive placebo from Week 6 through Week 52. N=153 | ENTYVIO IV Every 8 Weeks N=154 | p-value | Treatment Difference and 95% CI |
+| Endpoint | PlaceboThe placebo group includes those patients who received ENTYVIO at Week 0 and Week 2 and were randomized to receive placebo from Week 6 through Week 52. N=153 | ENTYVIO IV Every 8 Weeks N=154 | p-value | Treatment Difference and 95% CI |
 | --- | --- | --- | --- | --- |
 | Clinical RemissionClinical remission: CDAI ≤150. at Week 52 | 22% | 39% | 0.001 | 17% (7%, 28%) |
 | Clinical ResponseClinical response: ≥100 decrease in CDAI from baseline. at Week 52 | 30% | 44% | 0.013 | 13% (3%, 24%) |
 | Corticosteroid-free Clinical RemissionCorticosteroid-free clinical remission: Assessed in the subgroup of patients who were receiving corticosteroids at baseline and who were in clinical response (defined as ≥70 decrease in CDAI from baseline) at Week 6 (n=82 for placebo and n=82 for ENTYVIO every eight weeks). Corticosteroid-free clinical remission was defined as the proportion of patients in this subgroup that discontinued corticosteroids by Week 52 and were in clinical remission at Week 52. | 16% | 32% | 0.015 | 16% (3%, 29%) |
+
+Pediatric CD Trial - Intravenous
+
+The safety and efficacy of intravenous ENTYVIO was evaluated in pediatric patients aged 2 to 17 years with moderately to severely active Crohn’s disease, defined as Pediatric Crohn’s Disease Activity Index (PCDAI) >30 and a Simple Endoscopic Score for Crohn’s disease (SES-CD) >6, who had failed, lost response to, or were intolerant to treatment with at least one of the following agents: corticosteroids, immunomodulators (e.g., azathioprine, 6-mercaptopurine, methotrexate), and/or TNF blockers (e.g., infliximab, adalimumab).
+The trial consisted of a 14-week, open-label induction period followed by a 40-week, randomized, double-blind maintenance period, for a total of 54 weeks of therapy (NCT04779320).
+
+Of the 91 patients included in the efficacy analyses, the mean age was 13 years, the median weight was 46 kg, and 42% were female.
+Additionally, 100% identified as not Hispanic or Latino; 74% identified as White, 25% as Asian, and 1% as Black or African American.
+At baseline, 19% of these patients received corticosteroids, and 54% had been exposed to or failed prior TNF blocker therapy.
+
+Patients who achieved clinical response at Week 14, defined as a PCDAI score ≤30 with a reduction in the PCDAI of ≥15 points from baseline, were randomized 1:1 to one of two dosage regimens for the double-blind maintenance period.
+The recommended induction dosage regimen for pediatric patients weighing 15 to less than 20 kg differs from the dosing regimen in the trial.
+There are no anticipated clinically relevant differences in safety or efficacy between the recommended dosage and studied induction dosage regimens of ENTYVIO for this cohort.
+Safety and efficacy were similar across the dosing regimens evaluated during the maintenance period in all weight cohorts.
+The recommended dosage regimens for pediatric patients provide comparable serum ENTYVIO exposures to the recommended dosage in adults [see Dosage and Administration (2.2), and Clinical Pharmacology (12.3)].
+
+The co-primary endpoints were the proportion of patients in clinical remission at Week 54 and endoscopic response at Week 54.
+Clinical remission was defined as PCDAI ≤10 and endoscopic response was defined as at least a 50% reduction in SES CD score from baseline.
+
+At Week 14, the proportion of patients who achieved clinical response was 79% (72 of 91).
+The proportion of patients who achieved both clinical and endoscopic remission at Week 14 was 20% (18 of 91).
+Of the 72 patients who achieved clinical response at Week 14, 35 received the recommended dosage during the maintenance period and were included in the Week 54 efficacy assessments.
+
+Table 12 shows the results from the primary and secondary endpoints evaluated at Week 54 in the pediatric Crohn’s disease trial.
+
+Table 12.
+Proportion of Pediatric Patients with Moderately to Severely Active Crohn’s Disease Meeting Efficacy Endpoints at Week 54
+
+| Endpoint | ENTYVIO IV % (95% CI) |
+| --- | --- |
+| Clinical remissionClinical remission: PCDAI ≤10 | N=35 54 (37, 71) |
+| Endoscopic responseEndoscopic response: a greater than 50% reduction in SES-CD score from baseline | N=35 40 (24, 58) |
+| Maintenance of clinical remission at Week 54 in patients who achieved clinical remission at Week 14 | N=26 69 (48, 86) |
+| Corticosteroid-free clinical remissionCorticosteroid-free clinical remission defined as: in clinical remission and not receiving corticosteroids at least 12 weeks prior to and at Week 54, evaluated among patients with baseline corticosteroid use | N=5 40 (5, 85) |
+
+The proportion of patients who achieved clinical response at Week 14 and maintained clinical response at Week 54 was 69% (24 of 35).
 
 Subcutaneous Administration
 
@@ -224,18 +297,18 @@ Fifty-one percent of patients had an inadequate response, loss of response, or i
 
 Patients in the double-blind phase had a mean age of 38 years (range 18 to 76 years); 55% were male; 91% identified as White, 6% as Asian, and 3% identified as another racial group.
 
-The primary endpoint was the proportion of patients with clinical remission (CDAI score ≤150) at Week 52 (see Table 9).
+The primary endpoint was the proportion of patients with clinical remission (CDAI score ≤150) at Week 52 (see Table 13).
 
-Table 9.
+Table 13.
 Proportion of Patients in Clinical Remission at Week 52Patients must have achieved clinical response at Week 6 to continue into SC CD Trial.
 (SC CD Trial)
 
 | Clinical RemissionClinical remission: CDAI score ≤150, at Week 52. at Week 52 |  |  |  |
 | --- | --- | --- | --- |
-| Endpoint | PlaceboThe placebo group includes those subjects who received intravenous vedolizumab at Week 0 and Week 2, and were randomized to receive placebo from Week 6 through Week 52. | ENTYVIO SC 108 mg Every 2 Weeks | EstimateEstimate of treatment difference and the p-value are based on the Cochran-Mantel-Haenszel method. of Treatment Difference (95% CI) Vedolizumab SC vs. Placebo |
+| Endpoint | PlaceboThe placebo group includes those subjects who received intravenous vedolizumab at Week 0 and Week 2 and were randomized to receive placebo from Week 6 through Week 52. | ENTYVIO SC 108 mg Every 2 Weeks | EstimateEstimate of treatment difference and the p-value are based on the Cochran-Mantel-Haenszel method. of Treatment Difference (95% CI) Vedolizumab SC vs. Placebo |
 | Total Population | N=134 34% | N=275 48% | 14 (4, 24)p <0.01 |
-| Prior TNF blocker failure /exposure | N=71 27% | N=168 48% |  |
-| Without prior TNF blocker failure /exposure | N=63 43% | N=107 49% |  |
+| Prior TNF blocker failure /exposure | N=71 27% | N=168 48% | - |
+| Without prior TNF blocker failure /exposure | N=63 43% | N=107 49% | - |
 
 Among patients using oral corticosteroids at baseline (Week 0) and achieving clinical response at Week 6, 45% (43/95) treated with subcutaneous ENTYVIO compared to 18% (8/44) treated with placebo discontinued corticosteroids and were in clinical remission at Week 52.
 This result was not statistically significant under the prespecified multiple testing procedure.

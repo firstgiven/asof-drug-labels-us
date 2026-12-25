@@ -21,16 +21,16 @@ In a study of 14 healthy subjects, ENTYVIO did not affect the CD4+ lymphocyte ce
 
 ## 12.3 Pharmacokinetics
 
-Similar pharmacokinetics were observed in ulcerative colitis and Crohn's disease patients administered 300 mg ENTYVIO as a 30-minute intravenous infusion on Weeks 0, 2, and 6, and then every eight weeks up to Week 52 (Table 3).
+Similar pharmacokinetics were observed in ulcerative colitis and Crohn’s disease patients administered 300 mg ENTYVIO as a 30-minute intravenous infusion on Weeks 0, 2, and 6, and then every eight weeks up to Week 52 (Table 5).
 
-Table 3.
-Mean ± SD Vedolizumab Concentrations in PatientsData from patients in UC Trials I and II and CD Trials I and III with pharmacokinetic data available; data from patients with anti-vedolizumab antibody were excluded. with Ulcerative Colitis and Crohn's Disease
+Table 5.
+Mean ± SD Vedolizumab Concentrations in PatientsData from patients in UC Trials I and II and CD Trials I and III with pharmacokinetic data available; data from patients with anti-vedolizumab antibody were excluded. with Ulcerative Colitis and Crohn’s Disease
 
 | Trough Serum Concentration at Week 6 (mcg/mL) | Trough Serum Concentration at Week 46Steady-state trough serum concentration. (mcg/mL) |  |
 | --- | --- | --- |
 | Patient Population | Weeks 0, 2, and 6 ENTYVIO 300 mg Intravenously | After Week 6 to 52 ENTYVIO 300 mg Intravenously Every 8 Weeks |
 | Ulcerative Colitis | 26.3 ± 12.9 (N=210) | 11.2 ± 7.2 (N=77) |
-| Crohn's Disease | 27.4 ± 19.2 (N=198) | 13.0 ± 9.1 (N=72) |
+| Crohn’s Disease | 27.4 ± 19.2 (N=198) | 13.0 ± 9.1 (N=72) |
 
 In ulcerative colitis and Crohn’s disease patients, administered 300 mg ENTYVIO as a 30-minute intravenous infusion on Weeks 0 and 2, followed by 108 mg ENTYVIO as a subcutaneous injection every 2 weeks starting from Week 6, the mean steady state serum trough concentrations were 35.8 mcg/mL (SD ± 15.2) and 31.4 mcg/mL (SD ± 14.7), respectively.
 
@@ -48,6 +48,11 @@ Population pharmacokinetic analysis showed that the severity of disease state, b
 
 Pharmacokinetics of vedolizumab in patients with renal or hepatic insufficiency have not been studied.
 
+Pediatric Patients
+
+The pharmacokinetics of vedolizumab has been studied in pediatric patients with ulcerative colitis or Crohn’s disease aged 2 to 17 years, weighing at least 10 kg.
+With the recommended dosage regimens, clinically significant differences are not expected in the pharmacokinetics of vedolizumab in pediatric patients with ulcerative colitis or Crohn’s disease compared to adult patients with ulcerative colitis or Crohn’s disease.
+
 ## 12.6 Immunogenicity
 
 The observed incidence of anti-drug antibodies is highly dependent on the sensitivity and specificity of the assay.
@@ -60,6 +65,14 @@ Of the 86 patients who tested positive for anti-vedolizumab antibodies, 20 patie
 
 Among the ENTYVIO-treated patients who developed persistent anti-vedolizumab antibodies, 14/20 patients had serum vedolizumab trough concentrations that were markedly reduced or undetectable and 15/20 patients did not achieve clinical remission at Week 52 in UC Trials I and II and CD Trials I and III.
 Because of the low occurrence of persistent anti-vedolizumab antibodies (1%; 20/1,427), the effect of these antibodies on the safety and effectiveness of ENTYVIO in these studies has not been fully characterized.
+
+Pediatric Patients Treated with Intravenous ENTYVIO
+
+The incidence of antibodies to ENTYVIO was comparable between pediatric and adult patients with ulcerative colitis and Crohn’s disease.
+The incidence of anti-drug antibodies to intravenous ENTYVIO using a drug-tolerant electrochemiluminescence (ECL) method in a pediatric UC Trial and a pediatric CD Trial was 5.3% (12 out of 227 total ENTYVIO-treated patients).
+Of the 12 patients who tested positive for anti-vedolizumab antibodies, 4 patients were persistently positive (at two or more consecutive study visits) and 7 developed neutralizing antibodies to vedolizumab.
+The patients who developed persistent anti-vedolizumab antibodies had lower serum concentrations of vedolizumab.
+Because of the low occurrence of persistent anti-vedolizumab antibodies (1.8%; 4/227), the effect of these antibodies on the safety and effectiveness of ENTYVIO in these studies has not been fully characterized.
 
 Adults Treated with Subcutaneous ENTYVIO
 

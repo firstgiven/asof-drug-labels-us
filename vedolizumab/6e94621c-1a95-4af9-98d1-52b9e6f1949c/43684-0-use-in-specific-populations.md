@@ -53,7 +53,7 @@ Data from a clinical lactation study show the presence of vedolizumab in human m
 The mean calculated daily infant dosage was 0.02 mg/kg/day orally (see Data).
 Systemic exposure in a breastfed infant is expected to be low because monoclonal antibodies are largely degraded in the gastrointestinal tract.
 There are no data on the effects of vedolizumab on the breastfed infant, or the effects on milk production.
-The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for ENTYVIO and any potential adverse effects on the breastfed infant from ENTYVIO or from the underlying maternal condition.
+The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for ENTYVIO and any potential adverse effects on the breastfed infant from ENTYVIO or from the underlying maternal condition.
 
 Data
 
@@ -63,7 +63,24 @@ The mean calculated daily infant oral dosage was 0.02 mg/kg/day calculated as a 
 
 ## 8.4 Pediatric Use
 
-Safety and effectiveness of ENTYVIO in pediatric patients have not been established.
+Pediatric Ulcerative Colitis
+
+The safety and effectiveness of ENTYVIO have been established for the treatment of moderately to severely active ulcerative colitis in pediatric patients 2 years of age and older.
+Use of ENTYVIO is supported by evidence from adequate and well-controlled trials in adults with additional safety, efficacy, and pharmacokinetic data from a 54-week clinical trial in pediatric patients 2 to 17 years of age [see Clinical Pharmacology (12.3), and Clinical Studies (14.1)].
+
+In general, adverse reactions reported in the clinical trial of pediatric patients with ulcerative colitis were similar to those reported in adults with ulcerative colitis in UC Trials I and II [see Adverse Reactions (6.1)].
+
+The safety and effectiveness of ENTYVIO have not been established for the treatment of moderately to severely active ulcerative colitis in pediatric patients less than 2 years of age.
+
+Pediatric Crohn’s Disease
+
+The safety and effectiveness of ENTYVIO have been established for the treatment of moderately to severely active Crohn’s disease in pediatric patients 2 years of age and older.
+Use of ENTYVIO is supported by evidence from adequate and well-controlled studies in adults with additional safety, efficacy, and pharmacokinetic data from a 54-week clinical trial in pediatric patients 2 to 17 years of age [see Clinical Pharmacology (12.3), and Clinical Studies (14.2)].
+
+In general, adverse reactions reported in the clinical trial of pediatric patients with Crohn’s disease were similar to those reported in adults with Crohn’s disease in CD Trials I and III.
+In addition, acute pancreatitis was reported in 3 pediatric patients, including one serious case [see Adverse Reactions (6.1)].
+
+The safety and effectiveness of ENTYVIO have not been established for the treatment of moderately to severely active Crohn’s disease in pediatric patients less than 2 years of age.
 
 ## 8.5 Geriatric Use
 

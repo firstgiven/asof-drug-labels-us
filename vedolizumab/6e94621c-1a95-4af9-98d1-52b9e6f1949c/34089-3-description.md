@@ -1,7 +1,7 @@
 # 11 DESCRIPTION
 
 Vedolizumab, an integrin receptor antagonist, is a humanized IgG1 monoclonal antibody produced in Chinese hamster ovary cells that binds to the human α4β7 integrin.
-ENTYVIO has an approximate molecular weight of 147 kilodaltons.
+Vedolizumab has an approximate molecular weight of 147 kilodaltons.
 
 Intravenous ENTYVIO
 
