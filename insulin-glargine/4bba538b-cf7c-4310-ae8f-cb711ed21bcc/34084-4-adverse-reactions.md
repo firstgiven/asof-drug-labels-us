@@ -9,7 +9,8 @@ The following adverse reactions are discussed elsewhere:
 - Severe Gastrointestinal Adverse Reactions [see Warnings and Precautions (5.8)]
 - Hypokalemia [see Warnings and Precautions (5.10)]
 - Acute Gallbladder Disease [see Warnings and Precautions (5.12)]
-- Pulmonary Aspiration During General Anesthesia or Deep Sedation [see Warnings and Precautions (5.13)]
+- Unilateral Decrease or Loss of Vision: NAION [see Warnings and Precautions (5.13)]
+- Pulmonary Aspiration During General Anesthesia or Deep Sedation [see Warnings and Precautions (5.14)]
 
 ## 6.1 Clinical Trials Experience
 
@@ -70,7 +71,7 @@ Symptoms such as hypotension, laryngeal edema or severe bronchospasm could be pr
 More cases adjudicated as meeting the definition for anaphylaxis occurred in lixisenatide-treated patients (incidence rate of 0.2% or 16 cases per 10,000 patient years) than placebo-treated patient (incidence rate of 0.1% or 7 cases per 10,000 patient years).
 
 Allergic reactions (such as anaphylactic reaction, angioedema, and urticaria) adjudicated as possibly related to the study medication were observed more frequently in lixisenatide-treated patients (0.4%) than placebo-treated patients (0.2%) [see Warnings and Precautions (5.1)].
-A higher incidence of allergic reactions occurred in anti-lixisenatide antibody positive patients [see Warnings and Precautions (5.7) and Clinical Pharmacology (12.6)].
+A higher incidence of allergic reactions occurred in anti-lixisenatide antibody positive patients [see Warnings and Precautions (5.9) and Clinical Pharmacology (12.6)].
 
 Insulin glargine
 
@@ -91,7 +92,7 @@ Injection-Site Reactions
 As with any insulin or GLP-1 receptor agonist–containing product, patients taking SOLIQUA 100/33 may experience injection-site reactions, including injection-site hematoma, pain, hemorrhage, erythema, nodules, swelling, discoloration, pruritus, warmth, and injection-site mass.
 In the clinical program the proportion of injection-site reactions occurring in patients treated with SOLIQUA 100/33 was 1.7%.
 
-A higher incidence of injection site reactions occurred in anti-lixisenatide antibody positive patients [see Warnings and Precautions (5.7) and Clinical Pharmacology (12.6)].
+A higher incidence of injection site reactions occurred in anti-lixisenatide antibody positive patients [see Warnings and Precautions (5.9) and Clinical Pharmacology (12.6)].
 
 Insulin Initiation and Intensification of Glucose Control
 
