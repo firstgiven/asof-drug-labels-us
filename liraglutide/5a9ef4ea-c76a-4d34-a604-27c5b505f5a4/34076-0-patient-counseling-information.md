@@ -42,10 +42,16 @@ Acute Gallbladder Disease
 Inform patients of the potential risk for cholelithiasis or cholecystitis.
 Instruct patients to contact their physician if cholelithiasis or cholecystitis is suspected for appropriate clinical follow-up [see Warnings and Precautions (5.8)].
 
+Unilateral Decrease or Loss of Vision: NAION
+
+Advise patients that a rare eye condition called NAION, which can cause acute, painless decreased vision including permanent vision loss, has been reported in patients treated with GLP-1 receptor agonists.
+Instruct patients to contact their healthcare provider immediately if they experience sudden onset of acute, painless, decreased vision; visual field deficits; or other visual disturbance in one eye.
+Inform patients who have had NAION that they are at increased risk of recurrence [see Warnings and Precautions (5.9)].
+
 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 Inform patients that VICTOZA may cause their stomach to empty more slowly which may lead to complications with anesthesia or deep sedation during planned surgeries or procedures.
-Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking VICTOZA [see Warnings and Precautions (5.9)].
+Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking VICTOZA [see Warnings and Precautions (5.10)].
 
 Missed Dose
 
@@ -64,7 +70,7 @@ VICTOZA® is a registered trademark of Novo Nordisk A/S.
 
 PATENT Information: http://novonordisk-us.com/products/product-patents.html
 
-© 2025 Novo Nordisk
+© 2026 Novo Nordisk
 
 For information about VICTOZA contact:
 

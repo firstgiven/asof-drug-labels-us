@@ -19,7 +19,7 @@ Patients with thyroid nodules noted on physical examination or neck imaging shou
 
 ## 5.2 Acute Pancreatitis
 
-Acute pancreatitis, including fatal and non-fatal hemorrhagic or necrotizing pancreatitis, has been observed in patients treated with GLP-1 receptor agonists, including liraglutide [see Adverse Reactions (6)].
+Acute pancreatitis, including fatal and non-fatal hemorrhagic or necrotizing pancreatitis, has been observed in patients treated with glucagon-like peptide-1 (GLP-1) receptor agonists, including liraglutide [see Adverse Reactions (6)].
 
 After initiation of VICTOZA, observe patients carefully for signs and symptoms of acute pancreatitis which may include persistent or severe abdominal pain (sometimes radiating to the back) and which may or may not be accompanied by nausea or vomiting.
 If pancreatitis is suspected, discontinue VICTOZA and initiate appropriate management.
@@ -32,8 +32,7 @@ Pen-sharing poses a risk for transmission of blood-borne pathogens.
 ## 5.4 Hypoglycemia
 
 Adult patients receiving VICTOZA in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia, including severe hypoglycemia.
-In pediatric patients 10 years of age and older, the risk of hypoglycemia was higher with VICTOZA regardless of insulin and/or metformin use.
-[see Adverse Reactions (6.1), Drug Interactions (7.2)].
+In pediatric patients 10 years of age and older, the risk of hypoglycemia was higher with VICTOZA regardless of insulin and/or metformin use [see Adverse Reactions (6.1), Drug Interactions (7.2)].
 
 The risk of hypoglycemia may be lowered by a reduction in the dose of sulfonylurea (or other concomitantly administered insulin secretagogues) or insulin.
 Inform patients using these concomitant medications and pediatric patients of the risk of hypoglycemia and educate them on the signs and symptoms of hypoglycemia.
@@ -42,8 +41,7 @@ Inform patients using these concomitant medications and pediatric patients of th
 
 There have been postmarketing reports of acute kidney injury, in some cases requiring hemodialysis, in patients treated with VICTOZA [see Adverse Reactions (6.2)].
 The majority of the reported events occurred in patients who experienced gastrointestinal reactions leading to dehydration such as nausea, vomiting, or diarrhea [see Adverse Reactions (6.1)].
-Monitor renal function in patients reporting adverse reactions to VICTOZA that could lead to volume depletion, especially during dosage initiation and escalation of VICTOZA.
-[see Use in Specific Populations (8.6)].
+Monitor renal function in patients reporting adverse reactions to VICTOZA that could lead to volume depletion, especially during dosage initiation and escalation of VICTOZA [see Use in Specific Populations (8.6)].
 
 ## 5.6 Severe Gastrointestinal Adverse Reactions
 
@@ -69,7 +67,19 @@ In the LEADER trial [see Clinical Studies (14.3)], 3.1% of VICTOZA-treated patie
 [see Adverse Reactions (6.1)].
 If cholelithiasis is suspected, gallbladder studies and appropriate clinical follow-up are indicated.
 
-## 5.9 Pulmonary Aspiration During General Anesthesia or Deep Sedation
+## 5.9 Unilateral Decrease or Loss of Vision: Non-arteritic Anterior Ischemic Optic Neuropathy
+
+Non-arteritic anterior ischemic optic neuropathy (NAION), a rare condition that can result in acute, painless decreased vision in one eye, including permanent loss of vision, has been reported in patients treated with GLP-1 receptor agonists.
+Based on published literature, the annual incidence of NAION is 2.3 to 10.2 cases per 100,000 persons in adults older than 50 years of age.
+Data from an analysis of randomized controlled clinical trials for multiple GLP-1 receptor agonists showed an occurrence of 6.4 NAION cases per 100,000 person-years in GLP-1 receptor agonist-treated patients versus 3.8 NAION cases per 100,000 person-years in placebo- or non-GLP-1 receptor agonist comparator-treated patients.
+The available data have not established a causal relationship between GLP-1 receptor agonist treatment and NAION.
+
+Patients with a history of NAION are at increased risk of another NAION event in either eye.
+Instruct patients to immediately report sudden onset of acute, painless decreased vision; visual field deficits; or other visual disturbance in one eye.
+If NAION is suspected, promptly refer the patient to an ophthalmologist for evaluation.
+Consider discontinuing VICTOZA in patients who develop NAION, unless the benefits of treatment clearly outweigh the risks.
+
+## 5.10 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 VICTOZA delays gastric emptying [see Clinical Pharmacology (12.2)].
 There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.

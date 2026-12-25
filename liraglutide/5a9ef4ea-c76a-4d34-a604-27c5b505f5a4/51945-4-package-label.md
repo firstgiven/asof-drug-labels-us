@@ -8,13 +8,13 @@ VICTOZA®
 
 (liraglutide) injection
 
-For Single Patient Use Only
+For Single-Patient-Use Only
 
 18 mg/3 mL (6 mg/mL)
 
-Each pen delivers doses of 0.6 mg, 1.2 mg or 1.8 mg
+Each pen delivers doses of 0.6 mg, 1.2 mg or 1.8 mg.
 
-Subcutaneous use only
+For subcutaneous use only
 
 Discard pen 30 days after first use
 
@@ -40,13 +40,13 @@ VICTOZA®
 
 (liraglutide) injection
 
-For Single Patient Use Only
+For Single-Patient-Use Only
 
 18 mg/3 mL (6 mg/mL)
 
-Each pen delivers doses of 0.6 mg, 1.2 mg or 1.8 mg
+Each pen delivers doses of 0.6 mg, 1.2 mg or 1.8 mg.
 
-Subcutaneous use only
+For subcutaneous use only
 
 Discard pen 30 days after first use
 
